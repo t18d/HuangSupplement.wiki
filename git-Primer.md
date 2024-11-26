@@ -7,7 +7,7 @@
 [A Brief History of the Pull Request](https://rdnlsmith.com/posts/2023/004/pull-request-origins/)
 
 ## Book
-[Ponuthorai and Loeliger](https://www.oreilly.com/library/view/version-control-with/9781492091189/) (2022)
+[Ponuthorai and Loeliger (2022)](https://www.oreilly.com/library/view/version-control-with/9781492091189/)
 
 ## Other readables
 Larry ‘BK’ McVoy: [My issues with Git](https://news.ycombinator.com/item?id=40870840)
