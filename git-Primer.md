@@ -19,3 +19,5 @@ D. Richard Hipp: [Rebase Considered Harmful](https://fossil-scm.org/home/doc/004
 [Elijah Newren](https://git.github.io/rev_news/2018/11/21/edition-45/#:~:text=spotlight): Optimizing Git’s Merge Machinery ([1](https://blog.palantir.com/optimizing-gits-merge-machinery-1-127ceb0ef2a1)..[6](https://blog.palantir.com/optimizing-gits-merge-machinery-6-7bf887a131d8))
 
 [Derrick Stolee](https://git.github.io/rev_news/2018/08/22/edition-42/#:~:text=spotlight): Git's Database Internals ([1](https://github.blog/open-source/git/gits-database-internals-i-packed-object-store/)..[5](https://github.blog/2022-09-02-gits-database-internals-v-scalability/))
+
+[PR adding `.mailmap` support to jj](https://github.com/martinvonz/jj/pull/3951/commits/9b265b50e521b4a74c1ccf38c5e8b3a4dcfdd7e4)
