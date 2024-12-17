@@ -1,7 +1,8 @@
 Navigate to the relevant section:
 
 
-- [Pitfalls in historical lexicography](https://t18d.github.io/HuangSupplement/pitfalls/)
-- [Clone the repo](https://github.com/t18d/HuangSupplement/wiki/Clone-the-repo)
+- [Notes to Contributors](https://github.com/t18d/HuangSupplement/wiki/Notes-to-Contributors)
+- [Pitfalls in Historical Lexicography](https://t18d.github.io/HuangSupplement/pitfalls/)
+- [Clone the Repo](https://github.com/t18d/HuangSupplement/wiki/Clone-the-repo)
 - [git Primer](https://github.com/t18d/HuangSupplement/wiki/git-Primer)
-- [git and the mathematicians](https://github.com/t18d/HuangSupplement/wiki/git-and-the-mathematicians)
+- [git and the Mathematicians](https://github.com/t18d/HuangSupplement/wiki/git-and-the-mathematicians)
