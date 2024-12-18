@@ -16,7 +16,7 @@ Anonymous:
 ```
 
 
-## transcribe from a dictionary
+## transcribing from a dictionary
 
 Scan:
 
