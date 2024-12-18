@@ -1,3 +1,5 @@
+You are encouraged to start by picking one of the [open issues](https://github.com/t18d/HuangSupplement/issues) and request that it be assigned to you.
+
 For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
 ## periodicals
