@@ -14,4 +14,4 @@ $ vim supplement.csv
 - On sparse-checkout, see [[RFC] New sparse-checkout builtin and "cone" mode](https://lore.kernel.org/all/pull.316.git.gitgitgadget@gmail.com/) (Stolee).
 
 &nbsp;  
-† See also our [Unix tools](https://t18d.github.io/tools/) page.
+† See also [git Primer](https://github.com/t18d/HuangSupplement/wiki/git-Primer) and our [Unix tools](https://t18d.github.io/tools/) page.
