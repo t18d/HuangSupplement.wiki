@@ -19,9 +19,15 @@ Anonymous:
 
 ## primary sources
 
+[方以智『物理小識』](https://www.shidianguji.com/en/book/SK1915/)
+
 [Mateer, _New terms for new ideas: A study of the Chinese newspaper_](https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en)
 
 [Mateer, _Hand Book of New Terms and Newspaper Chinese_](https://catalog.hathitrust.org/Record/001194337)
+
+Medhurst, _Chinese and English Dictionary_ ([1](https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en) [2](https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en))
+
+[Morrison『五車韻府』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=2)
 
 [Ruggieri『天主聖教實錄』](https://archives.catholic.org.hk/Rare%20Books/CTJ1/)
 
