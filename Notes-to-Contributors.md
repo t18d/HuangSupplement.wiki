@@ -41,6 +41,8 @@ Medhurst, _English and Chinese Dictionary_ ([1](https://www.google.com/books/edi
 
 [Ruggieri『天主聖教實錄』](https://archives.catholic.org.hk/Rare%20Books/CTJ1/)
 
+[Wilhelm『德英華文科學字典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19)
+
 [顏惠慶『英華大辭典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18)
 
 ## transcribing from a dictionary
