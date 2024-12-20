@@ -19,6 +19,8 @@ Anonymous:
 
 ## primary sources
 
+[Doolittle『英華萃林韻府』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9)
+
 [方以智『物理小識』](https://www.shidianguji.com/en/book/SK1915/)
 
 [黃遵憲『日本國志』](https://ctext.org/wiki.pl?if=gb&res=171996)
