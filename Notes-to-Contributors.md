@@ -17,6 +17,15 @@ Anonymous:
 …,"『六合叢談』1/8, 9",…
 ```
 
+## primary sources
+
+[Mateer, _New terms for new ideas: A study of the Chinese newspaper_](https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en)
+
+[Mateer, _Hand Book of New Terms and Newspaper Chinese_](https://catalog.hathitrust.org/Record/001194337)
+
+[Ruggieri『天主聖教實錄』](https://archives.catholic.org.hk/Rare%20Books/CTJ1/)
+
+[顏惠慶『英華大辭典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18)
 
 ## transcribing from a dictionary
 
