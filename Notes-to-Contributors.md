@@ -21,6 +21,10 @@ Anonymous:
 
 [方以智『物理小識』](https://www.shidianguji.com/en/book/SK1915/)
 
+[鄺其照『華英字典集成』](https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en)
+
+[梁啓超『自由書』](https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader)
+
 Lobscheid『英華字典』([1](https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ?hl=en) [2](https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC?hl=en&gl=US) [3](https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en) [4](https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en))
 
 [Mateer, _New terms for new ideas: A study of the Chinese newspaper_](https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en)
