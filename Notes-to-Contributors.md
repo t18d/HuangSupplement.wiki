@@ -21,6 +21,8 @@ Anonymous:
 
 [方以智『物理小識』](https://www.shidianguji.com/en/book/SK1915/)
 
+[黃遵憲『日本國志』](https://ctext.org/wiki.pl?if=gb&res=171996)
+
 [鄺其照『華英字典集成』](https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en)
 
 [梁啓超『自由書』](https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader)
