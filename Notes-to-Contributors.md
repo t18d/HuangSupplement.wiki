@@ -45,6 +45,8 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [Wilhelm『德英華文科學字典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19)
 
+[Williams『英華韵府歷階』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5)
+
 [顏惠慶『英華大辭典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18)
 
 ## transcribing from a dictionary
