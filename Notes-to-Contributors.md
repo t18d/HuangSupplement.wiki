@@ -2,6 +2,19 @@ You are encouraged to start by picking one of the [open issues](https://github.c
 
 For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
+## diacritics
+
+1. Check the code at https://www.unicode.org/charts/PDF/U0300.pdf
+2. Convert to character using https://r12a.github.io/app-conversion/
+
+**Example:**
+
+1. ĕ̇
+2. e + breve + dot
+3. e 0306 0307
+4. Convert as Hex/UTF-32
+
+
 ## periodicals
 
 With byline:
