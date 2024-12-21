@@ -56,6 +56,8 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [Ruggieri『天主聖教實錄』](https://archives.catholic.org.hk/Rare%20Books/CTJ1/)
 
+[汪榮寶–葉瀾『新爾雅』](https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en)
+
 [Wilhelm『德英華文科學字典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19)
 
 [Williams『英華韵府歷階』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5)
