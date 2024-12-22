@@ -31,6 +31,8 @@ Anonymous:
 
 ## primary sources
 
+[_Chinese Repository_ (1832–1851)](https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/)
+
 [Doolittle『英華萃林韻府』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9)
 
 [方以智『物理小識』](https://www.shidianguji.com/en/book/SK1915/)
