@@ -14,7 +14,6 @@ For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 3. e 0306 0307
 4. Convert as Hex/UTF-32
 
-
 ## periodicals
 
 With byline:
@@ -64,7 +63,7 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [顏惠慶『英華大辭典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18)
 
-## transcribing from a dictionary
+## transcribing typography
 
 Scan:
 
@@ -73,6 +72,18 @@ Scan:
 CSV:
 ```
 批判,/,verb,1916,批判<sup>新</sup> … 評騭,赫美玲『官話』s.v. Criticize,
+```
+
+### small caps
+
+Scan:
+
+<img src="https://github.com/user-attachments/assets/f1e3f177-b2b3-47ba-a818-34f270201fae" width=50%>
+
+CSV:
+
+```
+Chorus, join
 ```
 
 ## 『和文漢讀法』editions
