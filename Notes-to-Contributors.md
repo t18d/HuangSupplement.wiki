@@ -33,6 +33,14 @@ Anonymous:
 
 [_Chinese Repository_ (1832–1851)](https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/)
 
+[東西洋考每月統記傳](https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/)
+
+> the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues
+
+[東西洋考每月統記傳](https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ?hl=en) (searchable)
+
+> 癸巳九月 – 甲午四月 (乙未刋)
+
 [Doolittle『英華萃林韻府』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9)
 
 [方以智『物理小識』](https://www.shidianguji.com/en/book/SK1915/)
