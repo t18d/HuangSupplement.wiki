@@ -65,6 +65,8 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [顏惠慶『英華大辭典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18)
 
+[語絲 (1924–30)](https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk)
+
 ## transcribing typography
 
 Scan:
