@@ -2,6 +2,12 @@ You are encouraged to start by picking one of the [open issues](https://github.c
 
 For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
+## year of publication
+
+Always record the year in which a source was first published. Periodical contributions, in particular, were sometimes republished in a book.
+
+Where the year of composition is known to be different from that of eventual publication, record the former in parentheses after the latter.
+
 ## diacritics
 
 1. Check the code at https://www.unicode.org/charts/PDF/U0300.pdf
