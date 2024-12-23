@@ -10,7 +10,7 @@ Where the year of composition is known to be different from that of eventual pub
 
 ## diacritics
 
-1. Check the code at https://www.unicode.org/charts/PDF/U0300.pdf
+1. Check the code in https://www.unicode.org/charts/PDF/U0300.pdf
 2. Convert to character using https://r12a.github.io/app-conversion/
 
 **Example:**
@@ -52,6 +52,8 @@ Anonymous:
 [方以智『物理小識』](https://www.shidianguji.com/en/book/SK1915/)
 
 [黃遵憲『日本國志』](https://ctext.org/wiki.pl?if=gb&res=171996)
+
+[Hunter『萬國葯方』(1890)](https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US)
 
 [鄺其照『華英字典集成』](https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en)
 
