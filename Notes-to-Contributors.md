@@ -1,4 +1,4 @@
-You are encouraged to start by picking one of the [open issues](https://github.com/t18d/HuangSupplement/issues) and request that it be assigned to you.
+You are encouraged to start by picking an [open issue](https://github.com/t18d/HuangSupplement/issues) and request that it be assigned to you, or try your hand at one of the [draft entries](https://github.com/t18d/HuangSupplement/blob/main/wip.csv).
 
 For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
