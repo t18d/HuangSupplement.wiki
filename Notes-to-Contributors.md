@@ -2,12 +2,6 @@ You are encouraged to start by picking one of the [open issues](https://github.c
 
 For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
-## year of publication
-
-Always record the year in which a source was first published. Periodical contributions, in particular, were sometimes republished in a book.
-
-Where the year of composition is known to be different from that of eventual publication, record the former in parentheses after the latter.
-
 ## diacritics
 
 1. Check the code in https://www.unicode.org/charts/PDF/U0300.pdf
@@ -34,6 +28,12 @@ Anonymous:
 ```
 …,"『六合叢談』1/8, 9",…
 ```
+
+## pre-modern Chinese
+
+Make sure you don’t [reinvent the wheel](https://t18d.github.io/HuangSupplement/pitfalls/#reinventing-the-wheel):
+
+- [Basic references for pre-Han and Han Chinese](https://github.com/t18d/HuangSupplement/blob/main/assets/Basic%20references%20for%20pre-Han%20and%20Han%20Chinese.pdf) (props Derek Herforth)
 
 ## primary sources
 
@@ -111,8 +111,14 @@ CSV:
 Chorus, join
 ```
 
-## 『和文漢讀法』editions
+## year of publication
+
+Always record the year in which a source was first published. Periodical contributions, in particular, were sometimes republished in a book.
+
+Where the year of composition is known to be different from that of eventual publication, record the former in parentheses after the latter.
+
+## editions of『和文漢讀法』
 
 ①梁启超手抄本（1899年3～4月）→②沈翔云编印《和文汉读法》（1900年6月）→③励志会增补《和文汉读法》（1900年7月）→④忧亚子增广《再版和文汉读法》（1901年11月中旬以前）→⑤丁福保重印《（增订第三版）和文汉读法》（1901年9～10月）→⑥京大藏梦花卢氏增刊本《和文汉读法》（1901年12月～1902？）
 
-(Props Ch’ên Li-wei)
+(props Ch’ên Li-wei)
