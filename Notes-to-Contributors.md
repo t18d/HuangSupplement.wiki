@@ -14,6 +14,13 @@ For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 3. e 0306 0307
 4. Convert as Hex/UTF-32
 
+## joint authors
+
+Use an en-dash between names of joint authors:
+```
+…,汪榮寶–葉瀾『新爾雅·釋法』33,
+```
+
 ## periodicals
 
 With byline:
@@ -109,6 +116,18 @@ CSV:
 
 ```
 Chorus, join
+```
+
+## western authors
+
+Give the surname for books:
+```
+Ruggieri『天主聖教實錄』
+```
+
+Otherwise, add the initial(s):
+```
+…,"A. Williamson in『六合叢談』1/3, 7",…
 ```
 
 ## year of publication
