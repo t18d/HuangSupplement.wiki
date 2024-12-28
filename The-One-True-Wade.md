@@ -4,6 +4,21 @@ Everything was already present in Wade (1867), so it’s not true that ‘Giles�
 
 In the following listing, only `shei` and `tên` are extrapolated to reflect recent phonology; neither is to be found in Wade or Giles (1912).
 
+<p><details>
+    <summary>Bibliography</summary>
+    <h3>Sources</h3>
+    <ul>
+      <li>Giles, Herbert A. (ed.), <em>A Chinese-English dictionary,</em> 3 vols (2nd edn, Shanghai, 1912).</li>
+      <li>Wade, Thomas Francis,『語言自邇集』(London, 1867).</li>
+    </ul>
+    <h3>As seen in …</h3>
+    <ul>
+      <li>Chung, Karen Steffen, 'Wade-Giles Romanization System', in Chan, Sin-wai (ed.), <em>The Routledge Encyclopedia of the Chinese Language</em> (London, 2016), 756–76.</li>
+      <li>Shibles, Warren A., 'Chinese Romanization Systems: IPA Transliteration', <em>Sino-Platonic Papers</em>, 52 (1994), 1–17.</li>
+    </ul>
+  <details></p>
+
+
 - a
 - ai
 - an
