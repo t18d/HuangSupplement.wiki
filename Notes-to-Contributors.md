@@ -94,6 +94,12 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [語絲 (1924–30)](https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk)
 
+## punctuation
+
+Use Latin punctuation in mixed contexts but [CJK punctuation](https://www.unicode.org/charts/PDF/U3000.pdf) in Chinese/Japanese-only contexts.
+
+Use corner brackets instead of italics to cite Chinese titles.
+
 ## transcribing typography
 
 Scan:
