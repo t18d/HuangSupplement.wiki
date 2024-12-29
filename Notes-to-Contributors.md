@@ -58,6 +58,10 @@ Make sure you don’t [reinvent the wheel](https://t18d.github.io/HuangSupplemen
 
 [方以智『物理小識』](https://www.shidianguji.com/en/book/SK1915/)
 
+Giles, _A Chinese-English Dictionary_ ([1](https://archive.org/embed/chineseenglishdi01gile) [2](https://archive.org/details/chineseenglishdi02gile) [3](https://archive.org/details/chineseenglishdi03gile))
+
+> 2nd, 1912
+
 [黃遵憲『日本國志』](https://ctext.org/wiki.pl?if=gb&res=171996)
 
 [Hunter『萬國葯方』(1890)](https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US)
@@ -83,6 +87,8 @@ Medhurst, _English and Chinese Dictionary_ ([1](https://www.google.com/books/edi
 Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US) [2](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US) [3](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US) [4](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en) [5](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US))
 
 [Ruggieri『天主聖教實錄』](https://archives.catholic.org.hk/Rare%20Books/CTJ1/)
+
+[Wade『語言自邇集』(1867)](https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US)
 
 [汪榮寶–葉瀾『新爾雅』](https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en)
 
