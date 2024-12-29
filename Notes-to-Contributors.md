@@ -102,7 +102,7 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 ## punctuation
 
-Use Latin punctuation in mixed contexts but [CJK punctuation](https://www.unicode.org/charts/PDF/U3000.pdf) in Chinese/Japanese-only contexts.
+For Unicode lookalikes, use Latin punctuation in mixed contexts but [CJK punctuation](https://www.unicode.org/charts/PDF/U3000.pdf) in Chinese/Japanese-only contexts.
 
 Use corner brackets instead of italics to cite Chinese titles.
 
