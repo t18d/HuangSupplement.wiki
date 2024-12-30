@@ -1,3 +1,3 @@
 A letter from Sir J.&VeryThinSpace;A.&VeryThinSpace;H. Murray was also read, stating that guesses at the derivation of words were deliberately kept out of the ‘N.&VeryThinSpace;E.&VeryThinSpace;D.,’ and that the entry after a word “etymology uncertain” or “of obscure origin” ought to be understood to mean that a careful discussion of all suggested derivations had been held, and since none of them was satisfactory, they had all been left alone.
 
-**—_The Athenaeum_, N<sup>o</sup>. 4296**
+**—_The Athenaeum,_ N<sup>o</sup>. 4296**
