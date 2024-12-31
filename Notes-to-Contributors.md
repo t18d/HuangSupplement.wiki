@@ -1,4 +1,4 @@
-<p align="right">… die Nachweisung des Schriftstellers der ein <br> jedes Wort gebraucht hat, eine chronologische <br> Bestimmung enthalten müsse: es folgt also, <br> dass nicht der erste,der beste; sondern der <br> älteste als erste Auctorität für das Wort, das <br> zur Sprache kommt, angeführt werden muss <br> <br> <strong>—Franz Passow</strong></p>
+<p align="right">… die Nachweisung des Schriftstellers der ein <br> jedes Wort gebraucht hat, eine chronologische <br> Bestimmung enthalten müsse: es folgt also, <br> dass nicht der erste,der beste; sondern der <br> älteste als erste Auctorität für das Wort, das <br> zur Sprache kommt, angeführt werden muss <br> <br> <strong>—F. Passow</strong></p>
 
 &nbsp;  
 &nbsp;  
