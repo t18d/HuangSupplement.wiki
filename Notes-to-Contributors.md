@@ -1,3 +1,7 @@
+<p align="right">… die Nachweisung des Schriftstellers der ein <br> jedes Wort gebraucht hat, eine chronologische <br> Bestimmung enthalten müsse: es folgt also, <br> dass nicht der erste,der beste; sondern der <br> älteste als erste Auctorität für das Wort, das <br> zur Sprache kommt, angeführt werden muss <br> <br> <strong>—Franz Passow</strong></p>
+
+&nbsp;  
+&nbsp;  
 You are encouraged to start by picking an [open issue](https://github.com/t18d/HuangSupplement/issues) and request that it be assigned to you, or try your hand at one of the [draft entries](https://github.com/t18d/HuangSupplement/blob/main/wip.csv).
 
 For things not covered here or in Conventions, follow the _New Hart’s Rules_.
