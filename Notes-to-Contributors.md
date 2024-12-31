@@ -31,7 +31,7 @@ With byline:
 * Year to be omitted because it’ll be in the Year column anyway.
 * Cell to be quoted when it contains a comma.
 
-Anonymous:
+Unsigned item:
 ```
 …,"『六合叢談』1/8, 9",…
 ```
