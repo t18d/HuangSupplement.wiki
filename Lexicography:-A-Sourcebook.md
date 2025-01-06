@@ -1,0 +1,1 @@
+[Canones Lexicographici (1860)](https://books.google.com/books?id=LqxUAAAAcAAJ&pg=RA3-PA1#v=onepage&q&f=false)
