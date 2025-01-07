@@ -3,7 +3,7 @@ Navigate to the relevant section:
 
 - [Notes to Contributors](https://github.com/t18d/HuangSupplement/wiki/Notes-to-Contributors)
 - [Pitfalls in Historical Lexicography](https://t18d.github.io/HuangSupplement/pitfalls/)
-- [Critical Dictionary of Lexicography and Lexicology](https://t18d.github.io/HuangSupplement/dictionary/) (WIP)
+- [Critical Dictionary of Lexicography and Linguistics](https://t18d.github.io/HuangSupplement/dictionary/) (WIP)
 - [The One True Wade](https://t18d.github.io/HuangSupplement/wade/)
 - [Clone the Repo](https://github.com/t18d/HuangSupplement/wiki/Clone-the-repo)
 - [git Primer](https://github.com/t18d/HuangSupplement/wiki/git-Primer)
