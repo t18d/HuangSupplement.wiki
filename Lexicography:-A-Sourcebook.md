@@ -1,1 +1,7 @@
+<p align="right"><em>Items concerning the history <br> of lexicography are not <br> included unless they bear on <br> the praxis of lexicography</em></p>
+
+&nbsp;  
+&nbsp;  
 [Canones Lexicographici (May 1860)](https://books.google.com/books?id=LqxUAAAAcAAJ&pg=RA3-PA1#v=onepage&q&f=false)
+
+[Sanford Brown Meech at the _Middle English Dictionary_](https://doi.org/10.1353/dic.1995.0015)
