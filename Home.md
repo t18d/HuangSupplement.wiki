@@ -6,6 +6,7 @@ Navigate to the relevant section:
 - [Critical Dictionary of Lexicography and Linguistics](https://t18d.github.io/HuangSupplement/dictionary/) (WIP)
 - [Lexicography: A Sourcebook](https://t18d.github.io/HuangSupplement/sourcebook/) (WIP)
 - [The One True Wade](https://t18d.github.io/HuangSupplement/wade/)
+- [A Tally of Dictionaries](https://t18d.github.io/HuangSupplement/tally/)
 - [Clone the Repo](https://github.com/t18d/HuangSupplement/wiki/Clone-the-repo)
 - [git Primer](https://github.com/t18d/HuangSupplement/wiki/git-Primer)
 - [git and the Mathematicians](https://github.com/t18d/HuangSupplement/wiki/git-and-the-mathematicians)
