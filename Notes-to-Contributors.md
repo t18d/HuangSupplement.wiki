@@ -99,6 +99,10 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [Ruggieri『天主聖教實錄』](https://archives.catholic.org.hk/Rare%20Books/CTJ1/)
 
+[『商務書館華英音韻字典集成』](https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ?hl=en&gl=US)
+
+> 1st edn, 1902
+
 [Wade『語言自邇集』(1867)](https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US)
 
 [汪榮寶–葉瀾『新爾雅』](https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en)
