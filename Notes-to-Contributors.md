@@ -72,6 +72,8 @@ Giles, _A Chinese-English Dictionary_ ([1](https://archive.org/embed/chineseengl
 
 [鄺其照『華英字典集成』](https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en)
 
+> 3rd edn, 1887
+
 [『坤輿萬國全圖』](https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg)
 
 > 166 MB, props Doragon’s Cave
