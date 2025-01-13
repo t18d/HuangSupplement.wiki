@@ -70,6 +70,11 @@ Giles, _A Chinese-English Dictionary_ ([1](https://archive.org/embed/chineseengl
 
 [Hunter『萬國葯方』(1890)](https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US)
 
+[鄺其照『字典集成』](https://z-lib.io/book/13479869)
+
+> 1st edn, 1868  
+> 2nd edn, 1875
+
 [鄺其照『華英字典集成』](https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en)
 
 > 3rd edn, 1887
