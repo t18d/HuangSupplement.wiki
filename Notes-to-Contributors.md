@@ -78,8 +78,7 @@ Giles, _A Chinese-English Dictionary_ ([1](https://archive.org/embed/chineseengl
 
 [鄺其照『字典集成』](https://z-lib.io/book/13479869)
 
-> 1st edn, 1868  
-> 2nd edn, 1875
+> 1st edn, 1868 + 2nd edn, 1875
 
 [鄺其照『華英字典集成』](https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en)
 
@@ -107,7 +106,7 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [『商務書館華英音韻字典集成』](https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ?hl=en&gl=US)
 
-> 1st edn, 1902
+> 1st edn, 1902 (Ku Hung-ming’s preface)
 
 [Wade『語言自邇集』(1867)](https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US)
 
