@@ -18,6 +18,12 @@ For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 3. e 0306 0307
 4. Convert as Hex/UTF-32
 
+## editions of dictionary
+
+If a word is first attested in a later edition of a dictionary, try and trace it to the earliest edition you can lay hands on.
+
+Use [Uchida (2013)](http://hdl.handle.net/10112/7597) as a guide.
+
 ## joint authors
 
 Use an en-dash between names of joint authors:
