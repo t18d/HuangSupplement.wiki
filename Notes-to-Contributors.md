@@ -52,6 +52,9 @@ Make sure you don’t [reinvent the wheel](https://t18d.github.io/HuangSupplemen
 
 - [Basic references for pre-Han and Han Chinese](https://github.com/t18d/HuangSupplement/blob/main/assets/Basic%20references%20for%20pre-Han%20and%20Han%20Chinese.pdf) (props Derek Herforth)
 
+&nbsp;  
+† Note that these are intended to _supplement_ the grammars by Chou, Yang–He and Pulleyblank.
+
 ## primary sources
 
 [_Chinese Repository_ (1832–1851)](https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/)
