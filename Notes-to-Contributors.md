@@ -24,6 +24,12 @@ If a word is first attested in a later edition of a dictionary, try and trace it
 
 Use [Uchida (2013)](http://hdl.handle.net/10112/7597) as a guide.
 
+## early Japanese lexicography
+
+[_Daijiten_](https://catalog.hathitrust.org/Record/007169330)
+
+> Heibonsha, US access only
+
 ## joint authors
 
 Use an en-dash between names of joint authors:
