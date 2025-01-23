@@ -20,6 +20,10 @@ For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
 ## early Japanese lexicography
 
+[_Genkai_](https://catalog.hathitrust.org/Record/008399961)
+
+> 1st edn, 1889–91
+
 [_Daijiten_](https://catalog.hathitrust.org/Record/007169330)
 
 > Heibonsha, US access only
