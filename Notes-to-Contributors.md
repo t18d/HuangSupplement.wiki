@@ -20,9 +20,7 @@ For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
 ## early Japanese lexicography
 
-[_Genkai_](https://catalog.hathitrust.org/Record/008399961)
-
-> 1st edn, 1889–91
+[_Genkai_](https://catalog.hathitrust.org/Record/008399961) | [Web _Genkai_](https://www.babelbible.net/genkai/genkai.cgi?mode=help&no=1)
 
 [_Daijiten_](https://catalog.hathitrust.org/Record/007169330)
 
