@@ -22,6 +22,8 @@ For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
 [_Genkai_](https://catalog.hathitrust.org/Record/008399961) | [Web _Genkai_](https://www.babelbible.net/genkai/genkai.cgi?mode=help&no=1)
 
+[Japanese language studies in the Shōwa period: a guide to Japanese reference and research materials](https://quod.lib.umich.edu/c/cjs/ahc4455.0001.001/--japanese-language-studies-in-the-showa-period-a-guide)
+
 [_Daijiten_](https://catalog.hathitrust.org/Record/007169330)
 
 > Heibonsha, US access only
