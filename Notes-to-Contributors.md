@@ -99,7 +99,7 @@ Giles, _A Chinese-English Dictionary_ ([1](https://archive.org/embed/chineseengl
 
 [『坤輿萬國全圖』](https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg)
 
-> 166 MB, props Doragon’s Cave
+> 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) contains links to other versions
 
 [梁啓超『自由書』](https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader)
 
