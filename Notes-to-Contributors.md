@@ -85,9 +85,13 @@ Giles, _A Chinese-English Dictionary_ ([1](https://archive.org/embed/chineseengl
 
 > 2nd, 1912
 
+[『國音常用字彙』(1932)](https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9F%B3%E5%B8%B8%E7%94%A8%E5%AD%97%E5%BD%99.pdf)
+
 [黃遵憲『日本國志』](https://ctext.org/wiki.pl?if=gb&res=171996)
 
 [Hunter『萬國葯方』(1890)](https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US)
+
+[『校改國音字典』(1924)](https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en)
 
 [鄺其照『字典集成』](https://z-lib.io/book/13479869)
 
@@ -99,7 +103,7 @@ Giles, _A Chinese-English Dictionary_ ([1](https://archive.org/embed/chineseengl
 
 [『坤輿萬國全圖』](https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg)
 
-> 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) contains links to other versions
+> 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
 
 [梁啓超『自由書』](https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader)
 
@@ -136,6 +140,14 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 [Wilhelm『德英華文科學字典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19)
 
 [Williams『英華韵府歷階』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5)
+
+[_Hsien han_](https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1)
+
+> 試用本, 1965/73
+
+[_Hsien han_](https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7)
+
+> 1st edn, 1978
 
 [顏惠慶『英華大辭典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18)
 
