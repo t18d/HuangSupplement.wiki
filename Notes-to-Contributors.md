@@ -6,6 +6,12 @@ You are encouraged to start by picking an [open issue](https://github.com/t18d/H
 
 For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
+## calendars
+
+Use a table such as the one in Fang and Fang (2013) to convert years from the Chinese calendar. Do not confuse it with the similarly titled Wan, Wan and Ch’en (1978 and repr.), which is deliberately inaccurate, or Ch’en (2019), a mere compendium of monarchs.
+
+- Fang, Shih-ming, and Fang Hsiao-fen, _Chung kuo li shih chi nien piao_ (Shanghai, 2013).
+
 ## diacritics
 
 1. Check the code in https://www.unicode.org/charts/PDF/U0300.pdf
@@ -153,7 +159,13 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [顏惠慶『英華大辭典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18)
 
+[英文書翰鑰](https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480)
+
+> 2nd edn, 1912
+
 [語絲 (1924–30)](https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk)
+
+[中學生理衛生教科書 (1906)](https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141)
 
 ## punctuation
 
