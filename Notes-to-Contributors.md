@@ -8,9 +8,13 @@ For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
 ## calendars
 
+### year to year
 Use a table such as the one in Fang and Fang (2013) to convert years from the Chinese calendar. Do not confuse it with the similarly titled Wan, Wan and Ch’en (1978 and repr.), which is deliberately inaccurate, or Ch’en (2019), a mere compendium of monarchs.
 
 - Fang, Shih-ming, and Fang Hsiao-fen, _Chung kuo li shih chi nien piao_ (Shanghai, 2013).
+
+### day to day
+- [兩千年中西曆轉換](https://sinocal.sinica.edu.tw/) 
 
 ## diacritics
 
