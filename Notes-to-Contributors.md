@@ -171,6 +171,8 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 [語絲 (1924–30)](https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk)
 
+[智環啟蒙塾課 : 初步](https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409)
+
 [中學生理衛生教科書 (1906)](https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141)
 
 ## punctuation
