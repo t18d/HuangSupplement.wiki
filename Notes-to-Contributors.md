@@ -145,6 +145,8 @@ Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/boo
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
+[唐廷樞『英語集全』](https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en)
+
 [Wade『語言自邇集』(1867)](https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US)
 
 [汪榮寶–葉瀾『新爾雅』](https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en)
