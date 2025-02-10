@@ -64,18 +64,30 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 (props Ch’ên Li-wei)
 
 ### 自由書
-
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
 
-Lobscheid『英華字典』([1](https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ?hl=en) [2](https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC?hl=en&gl=US) [3](https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en) [4](https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en))
+## Lobscheid
+### 英華字典
+https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ?hl=en
+https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC?hl=en&gl=US
+https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en
+https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en
 
-[Mateer, _New terms for new ideas: A study of the Chinese newspaper_](https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en)
+## Mateer
+### _New terms for new ideas: A study of the Chinese newspaper_
+https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
-[Mateer, _Hand Book of New Terms and Newspaper Chinese_](https://catalog.hathitrust.org/Record/001194337)
+### _Hand Book of New Terms and Newspaper Chinese_
+https://catalog.hathitrust.org/Record/001194337
 
-Medhurst, _Chinese and English Dictionary_ ([1](https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en) [2](https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en))
+## Medhurst
+### _Chinese and English Dictionary_ 
+https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en
+https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en
 
-Medhurst, _English and Chinese Dictionary_ ([1](https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US) [2](https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en))
+_English and Chinese Dictionary_ 
+https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
+https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
 Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US) [2](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US) [3](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US) [4](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en) [5](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US))
 
