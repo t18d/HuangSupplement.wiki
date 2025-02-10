@@ -51,6 +51,10 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 
 > 3rd edn, 1887
 
+## Legge, James
+### 智環啟蒙塾課: 初步
+https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
+
 ## 梁启超
 ### 和文漢讀法
 
@@ -118,6 +122,17 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
+## Schreck–王徵
+### 遠西奇器圖說錄最
+> 又稱“惠世奇器圖說錄最”、“奇器圖說錄最”
+
+> 第一部分，《遠西奇器圖說錄最》，三卷，王氏和鄧氏合著 ；
+第二部分，《新製諸器圖說》，一卷，王徵獨著。
+
+> 定稿於天啟七年（1627），始刊時間當為武位中〈奇器圖後序〉所言的“崇禎改元”之歲，即崇禎元年（1628）；刊刻者為新安汪應魁。  
+
+[轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
+
 ## 唐廷樞
 ### 英語集全
 https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
@@ -158,9 +173,6 @@ https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 
 ## 語絲 (1924–30)
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
-
-## 智環啟蒙塾課: 初步
-https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
 
 ## 中學生理衛生教科書 (1906)
 https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
