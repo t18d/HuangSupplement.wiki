@@ -1,7 +1,7 @@
-### _Chinese Repository_ (1832–51)
+## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
-### 東西洋考每月統記傳
+## 東西洋考每月統記傳
 https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/
 
 > the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues
@@ -26,7 +26,7 @@ https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
 
-### 國音常用字彙 (1932)
+## 國音常用字彙 (1932)
 https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9F%B3%E5%B8%B8%E7%94%A8%E5%AD%97%E5%BD%99.pdf
 
 ## 黃遵憲
@@ -37,7 +37,7 @@ https://ctext.org/wiki.pl?if=gb&res=171996
 ### 萬國葯方 (1890)
 https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
 
-### 校改國音字典 (1924)
+## 校改國音字典 (1924)
 https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
 
 ## 鄺其照
@@ -50,11 +50,6 @@ https://z-lib.io/book/13479869
 https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
 
 > 3rd edn, 1887
-
-坤輿萬國全圖
-https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg
-
-> 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
 
 ## 梁启超
 ### 和文漢讀法
@@ -85,19 +80,34 @@ https://catalog.hathitrust.org/Record/001194337
 https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en
 https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en
 
-_English and Chinese Dictionary_ 
+### _English and Chinese Dictionary_ 
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
-Morrison, _A Dictionary of the Chinese Language_ ([1](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US) [2](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US) [3](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US) [4](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en) [5](https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US))
+## Morrison
+### _A Dictionary of the Chinese Language_ 
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
 
-[Попов『俄漢合璧字彙』](https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ?hl=en)
+## Попов
+### 俄漢合璧字彙
+https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ?hl=en
 
 > 1st edn, 1879
 
-[Попов『俄漢合璧増補字彙』](https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?hl=en)
+### 俄漢合璧増補字彙
+https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?hl=en
 
 > 2nd edn, 1896
+
+## Ricci
+### 坤輿萬國全圖
+https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg
+
+> 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
 
 [Ruggieri『天主聖教實錄』](https://archives.catholic.org.hk/Rare%20Books/CTJ1/)
 
