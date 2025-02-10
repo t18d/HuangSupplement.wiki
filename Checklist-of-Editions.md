@@ -109,38 +109,58 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 
 > 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
 
-[Ruggieri『天主聖教實錄』](https://archives.catholic.org.hk/Rare%20Books/CTJ1/)
+## Ruggieri
+### 天主聖教實錄
+https://archives.catholic.org.hk/Rare%20Books/CTJ1/
 
-[『商務書館華英音韻字典集成』](https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ?hl=en&gl=US)
+## 商務書館華英音韻字典集成
+https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ?hl=en&gl=US
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
-[唐廷樞『英語集全』](https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en)
+## 唐廷樞
+### 英語集全
+https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
 
-[Wade『語言自邇集』(1867)](https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US)
+## Wade
+### 語言自邇集 (1867)
+https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
 
-[汪榮寶–葉瀾『新爾雅』](https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en)
+## 汪榮寶–葉瀾
+### 新爾雅
+https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
 
-[Wilhelm『德英華文科學字典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19)
+## Wilhelm
+### 德英華文科學字典
+https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 
-[Williams『英華韵府歷階』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5)
+## Williams
+### 英華韵府歷階
+https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 
-[_Hsien han_](https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1)
+## _Hsien han_
+https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1
 
 > 試用本, 1965/73
 
-[_Hsien han_](https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7)
+https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
 
 > 1st edn, 1978
 
-[顏惠慶『英華大辭典』](https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18)
+## 顏惠慶
+### 英華大辭典
+https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
-[英文書翰鑰](https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480)
+## 英文書翰鑰
+https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 
 > 2nd edn, 1912
 
-[語絲 (1924–30)](https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk)
+## 語絲 (1924–30)
+https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
-[智環啟蒙塾課 : 初步](https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409)
+## 智環啟蒙塾課: 初步
+https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
 
-[中學生理衛生教科書 (1906)](https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141)
+## 中學生理衛生教科書 (1906)
+https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
