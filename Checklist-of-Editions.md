@@ -133,6 +133,9 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
 
+## 雙鳳奇緣
+古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
+
 ## 唐廷樞
 ### 英語集全
 https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
