@@ -46,6 +46,9 @@ https://z-lib.io/book/13479869
 
 > 1st edn, 1868 + 2nd edn, 1875
 
+## 壺中天
+古本小說集成：明末清初鈔本
+
 ### 華英字典集成
 https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
 
