@@ -54,6 +54,9 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 
 > 3rd edn, 1887
 
+## 九雲夢
+古本小說集成：嘉慶八年（1803/4）高麗刋本
+
 ## Legge, James
 ### 智環啟蒙塾課: 初步
 https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
