@@ -149,6 +149,14 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 ### 英語集全
 https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
 
+## Tunhuang manuscripts
+### Pelliot chinois
+https://idp.bl.uk/references/PelliotChinois_I/  
+https://idp.bl.uk/references/PelliotChinois_II/  
+https://idp.bl.uk/references/PelliotChinois_III/  
+https://idp.bl.uk/references/PelliotChinois_IV/  
+https://idp.bl.uk/references/PelliotChinois_V/
+
 ## Wade
 ### 語言自邇集 (1867)
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
