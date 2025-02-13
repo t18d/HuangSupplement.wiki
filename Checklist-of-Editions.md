@@ -157,6 +157,8 @@ https://idp.bl.uk/references/PelliotChinois_III/
 https://idp.bl.uk/references/PelliotChinois_IV/  
 https://idp.bl.uk/references/PelliotChinois_V/
 
+For IV and V, the dating of the editors is followed. For the other volumes, the dating in _Tunhuang hsüeh ta tz’u tien_ is used.
+
 ## Wade
 ### 語言自邇集 (1867)
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
