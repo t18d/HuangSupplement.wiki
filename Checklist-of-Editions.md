@@ -29,6 +29,9 @@ https://archive.org/details/chineseenglishdi03gile
 ## 國音常用字彙 (1932)
 https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9F%B3%E5%B8%B8%E7%94%A8%E5%AD%97%E5%BD%99.pdf
 
+## 國語辭典 (1947)
+https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
+
 ## 黃遵憲
 ### 日本國志
 https://ctext.org/wiki.pl?if=gb&res=171996
@@ -166,6 +169,9 @@ https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%
 ## 汪榮寶–葉瀾
 ### 新爾雅
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
+
+## 王雲五大辭典 (1930)
+https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
 ## Wilhelm
 ### 德英華文科學字典
