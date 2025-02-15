@@ -177,6 +177,10 @@ https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl
 ## 王雲五大辭典 (1930)
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
+## 魏源
+### 海國圖志 (1844–52)
+The datings of [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229, are used.
+
 ## Wilhelm
 ### 德英華文科學字典
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
