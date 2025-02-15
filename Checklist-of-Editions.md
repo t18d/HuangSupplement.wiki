@@ -123,6 +123,11 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?
 ## 潛龍馬再興七姑傳
 古本小說集成：萬曆刋本
 
+## 清六通 (ca 1789)
+ie, 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
+
+The dating of「中國史學史資料辨析五則」, p. 114, is used.
+
 ## Ricci
 ### 坤輿萬國全圖
 https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg
