@@ -1,9 +1,12 @@
 ## 陳倫炯
 ### 海國聞見錄
-Preface signed on 雍正八年仲冬望日, ie 1730-12-24.
+Preface dated 雍正八年仲冬望日, ie 1730-12-24.
 
 ## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
+
+## 大有妙經
+正統道藏: Ming
 
 ## 東西洋考每月統記傳
 https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/
@@ -19,8 +22,8 @@ https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 
 ## 度人經
-一卷本: T’ang  
-六十一卷本: Sung
+敦煌本: T’ang  
+正統道藏: Ming
 
 https://annas-archive.org/md5/e6e5a49c033d26111d8ed15607502592
 
