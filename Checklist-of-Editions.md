@@ -1,3 +1,7 @@
+## 陳倫炯
+### 海國聞見錄
+Preface signed on 雍正八年仲冬望日, ie 1730-12-24.
+
 ## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
