@@ -18,6 +18,12 @@ https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%
 ### 英華萃林韻府
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 
+## 度人經
+一卷本: T’ang  
+六十一卷本: Sung
+
+https://annas-archive.org/md5/e6e5a49c033d26111d8ed15607502592
+
 ## 方以智
 ### 物理小識
 https://www.shidianguji.com/en/book/SK1915/
