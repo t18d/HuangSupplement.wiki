@@ -79,7 +79,7 @@ https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/125231108
 
 ## 李詡
 ### 戒庵老人漫筆
-正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7
+正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7  
 小字：順治五年（1648）
 
 ## 梁启超
