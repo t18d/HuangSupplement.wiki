@@ -70,6 +70,10 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 ## 壺中天
 古本小說集成：明末清初鈔本
 
+## 金石緣
+總評 dated 乾隆十四年仲春, ie 1749.
+古本小說集成：文光堂本
+
 ## 九雲夢
 古本小說集成：嘉慶八年（1803/4）高麗刋本
 
