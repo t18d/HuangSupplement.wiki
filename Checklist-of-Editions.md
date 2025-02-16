@@ -119,6 +119,9 @@ https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
+## 梅膺祚
+### 字彙（1615）
+
 ## Morrison
 ### _A Dictionary of the Chinese Language_ 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US
@@ -233,8 +236,15 @@ https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 ## 語絲 (1924–30)
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
+## 張自烈
+### 字彙辯（1627）
+
 ## 珍珠舶
 古本小說集成：清鈔本
+
+## 廖文英
+### 正字通（1671）
+q.v. [字彙辯](#%E5%AD%97%E5%BD%99%E8%BE%AF1627)
 
 ## 中學生理衛生教科書 (1906)
 https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
