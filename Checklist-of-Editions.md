@@ -1,16 +1,29 @@
-## _Chinese Repository_ (1832–51)
-https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
+## _Chinese and English Dictionary_ by Medhurst
+https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en
+https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en
 
 ## _A Chinese-English Dictionary_ by Giles
 https://archive.org/embed/chineseenglishdi01gile
 https://archive.org/details/chineseenglishdi02gile
 https://archive.org/details/chineseenglishdi03gile
 
+> 2nd, 1912
+
+## _Chinese Repository_ (1832–51)
+https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
+
 ## 大有妙經
 正統道藏: Ming
 
 ## 德英華文科學字典 by Wilhelm
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
+
+## _A Dictionary of the Chinese Language_ by Morrison
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
 
 ## 東西洋考每月統記傳
 https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/
@@ -27,7 +40,19 @@ https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%
 
 https://annas-archive.org/md5/e6e5a49c033d26111d8ed15607502592
 
-> 2nd, 1912
+## 俄漢合璧字彙 by Попов
+https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ?hl=en
+
+> 1st edn, 1879
+
+## 俄漢合璧増補字彙 by Попов
+https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?hl=en
+
+> 2nd edn, 1896
+
+## _English and Chinese Dictionary_ by Medhurst
+https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
+https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
 ## 廣韻
 成書：1007  
@@ -44,6 +69,9 @@ The datings of [『海国図志』版問題続考 : 新たな版区別の発見�
 
 ## 海國聞見錄 by 陳倫炯
 Preface dated 雍正八年仲冬望日, ie 1730-12-24.
+
+## _Hand Book of New Terms and Newspaper Chinese_ by Mateer
+https://catalog.hathitrust.org/Record/001194337
 
 ## 和文漢讀法
 
@@ -75,45 +103,15 @@ https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%
 ## 九雲夢
 古本小說集成：嘉慶八年（1803/4）高麗刋本
 
+## 坤輿萬國全圖 by Ricci
+https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg
+
+> 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
+
 ## 類篇（1067）
 
-## Mateer
-### _New terms for new ideas: A study of the Chinese newspaper_
+## _New terms for new ideas: A study of the Chinese newspaper_ by Mateer
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
-
-### _Hand Book of New Terms and Newspaper Chinese_
-https://catalog.hathitrust.org/Record/001194337
-
-## Medhurst
-### _Chinese and English Dictionary_ 
-https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en
-https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en
-
-### _English and Chinese Dictionary_ 
-https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
-https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
-
-## 梅膺祚
-### 字彙（1615）
-
-## Morrison
-### _A Dictionary of the Chinese Language_ 
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
-
-## Попов
-### 俄漢合璧字彙
-https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ?hl=en
-
-> 1st edn, 1879
-
-### 俄漢合璧増補字彙
-https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?hl=en
-
-> 2nd edn, 1896
 
 ## 潛龍馬再興七姑傳
 古本小說集成：萬曆刋本
@@ -122,12 +120,6 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?
 ie, 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
 
 The dating of「中國史學史資料辨析五則」, p. 114, is used.
-
-## Ricci
-### 坤輿萬國全圖
-https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg
-
-> 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
 
 ## 日本國志 by 黃遵憲
 https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
@@ -140,6 +132,9 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
 
+## 天主聖教實錄 by Ruggieri
+https://archives.catholic.org.hk/Rare%20Books/CTJ1/
+
 ## Tunhuang manuscripts
 ### Pelliot chinois
 https://idp.bl.uk/references/PelliotChinois_I/  
@@ -149,9 +144,6 @@ https://idp.bl.uk/references/PelliotChinois_IV/
 https://idp.bl.uk/references/PelliotChinois_V/
 
 For IV and V, the dating of the editors is followed. For the other volumes, the dating in _Tunhuang hsüeh ta tz’u tien_ is used.
-
-## 天主聖教實錄 by Ruggieri
-https://archives.catholic.org.hk/Rare%20Books/CTJ1/
 
 ## 萬國葯方 by Hunter (1890)
 https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
@@ -204,7 +196,7 @@ https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
 
 ## 玉篇
-成書：1013
+宋本成書：1013
 
 ## 遠西奇器圖說錄最 by Schreck–王徵
 > 又稱“惠世奇器圖說錄最”、“奇器圖說錄最”
@@ -215,12 +207,6 @@ https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%
 > 定稿於天啟七年（1627），始刊時間當為武位中〈奇器圖後序〉所言的“崇禎改元”之歲，即崇禎元年（1628）；刊刻者為新安汪應魁。  
 
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
-
-## 字彙補 by 吳任臣
-Preface dated 康熙五年上巳日, ie 1666-4-6.
-
-## 張自烈
-### 字彙辯（1627）
 
 ## 珍珠舶
 古本小說集成：清鈔本
@@ -238,6 +224,13 @@ https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%
 https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 
 > 1st edn, 1868 + 2nd edn, 1875
+
+## 字彙 by 梅膺祚（1615）
+
+## 字彙辯 by 張自烈（1627）
+
+## 字彙補 by 吳任臣
+Preface dated 康熙五年上巳日, ie 1666-4-6.
 
 ## 自由書 by 梁啟超
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
