@@ -1,8 +1,16 @@
 ## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
+## _A Chinese-English Dictionary_ by Giles
+https://archive.org/embed/chineseenglishdi01gile
+https://archive.org/details/chineseenglishdi02gile
+https://archive.org/details/chineseenglishdi03gile
+
 ## 大有妙經
 正統道藏: Ming
+
+## 德英華文科學字典 by Wilhelm
+https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 
 ## 東西洋考每月統記傳
 https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/
@@ -18,12 +26,6 @@ https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%
 正統道藏: Ming
 
 https://annas-archive.org/md5/e6e5a49c033d26111d8ed15607502592
-
-## Giles
-### _A Chinese-English Dictionary_
-https://archive.org/embed/chineseenglishdi01gile
-https://archive.org/details/chineseenglishdi02gile
-https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
 
@@ -43,18 +45,8 @@ The datings of [『海国図志』版問題続考 : 新たな版区別の発見�
 ## 海國聞見錄 by 陳倫炯
 Preface dated 雍正八年仲冬望日, ie 1730-12-24.
 
-## Hunter
-### 萬國葯方 (1890)
-https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
-
 ## 校改國音字典 (1924)
 https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
-
-## 鄺其照
-### 字典集成
-https://z-lib.io/book/13479869
-
-> 1st edn, 1868 + 2nd edn, 1875
 
 ## 華英字典集成
 https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
@@ -72,10 +64,6 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 
 ## 九雲夢
 古本小說集成：嘉慶八年（1803/4）高麗刋本
-
-## Legge, James
-### 智環啟蒙塾課: 初步
-https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
 
 ## 類篇（1067）
 
@@ -189,12 +177,11 @@ https://idp.bl.uk/references/PelliotChinois_V/
 
 For IV and V, the dating of the editors is followed. For the other volumes, the dating in _Tunhuang hsüeh ta tz’u tien_ is used.
 
-## Wade
-### 語言自邇集 (1867)
-https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
-
 ## 天主聖教實錄 by Ruggieri
 https://archives.catholic.org.hk/Rare%20Books/CTJ1/
+
+## 萬國葯方 by Hunter (1890)
+https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
 
 ## 王雲五大辭典 (1930)
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
@@ -202,15 +189,11 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%
 ## 物理小識 by 方以智
 https://www.shidianguji.com/en/book/SK1915/
 
-## Wilhelm
-### 德英華文科學字典
-https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
-
 ## Williams
 ### 英華韵府歷階
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 
-## _Hsien tai han yü tz’u tien_
+## 現代漢語詞典
 https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1
 
 > 試用本, 1965/73
@@ -236,6 +219,9 @@ https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 ## 語絲 (1924–30)
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
+## 語言自邇集 by Wade (1867)
+https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
+
 ## 玉篇
 成書：1013
 
@@ -248,9 +234,16 @@ Preface dated 康熙五年上巳日, ie 1666-4-6.
 ## 珍珠舶
 古本小說集成：清鈔本
 
-## 廖文英
-### 正字通（1671）
+## 正字通 by 廖文英（1671）
 q.v. [字彙辯](#%E5%AD%97%E5%BD%99%E8%BE%AF1627)
+
+## 智環啟蒙塾課: 初步 by James Legge
+https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
 
 ## 中學生理衛生教科書 (1906)
 https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
+
+## 字典集成 by 鄺其照
+https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
+
+> 1st edn, 1868 + 2nd edn, 1875
