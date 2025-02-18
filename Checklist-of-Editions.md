@@ -183,6 +183,9 @@ https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC
 https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en
 https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en
 
+## 英吉利文話之凡例 by Morrison
+https://commons.m.wikimedia.org/w/index.php?title=File:NDL2558134_%E8%8B%B1%E5%90%89%E5%88%A9%E6%96%87%E8%A9%B1%E4%B9%8B%E5%87%A1%E4%BE%8B_2%E5%B7%BB.(1).pdf
+
 ## 英文書翰鑰
 https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 
