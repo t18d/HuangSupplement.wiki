@@ -68,7 +68,7 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%
 The datings of [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229, are used.
 
 ## 海國聞見錄 by 陳倫炯
-Preface dated 雍正八年仲冬望日, ie 1730-12-24.
+Preface dated 雍正八年仲冬望日, ie 1730-12-24
 
 ## _Hand Book of New Terms and Newspaper Chinese_ by Mateer
 https://catalog.hathitrust.org/Record/001194337
@@ -99,8 +99,11 @@ https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%
 小字：順治五年（1648）
 
 ## 金石緣
-總評 dated 乾隆十四年仲春, ie 1749.
+總評 dated 乾隆十四年仲春, ie 1749
 古本小說集成：文光堂本
+
+## 京本通俗小說
+Forged by 繆荃孫?
 
 ## 九雲夢
 古本小說集成：嘉慶八年（1803/4）高麗刋本
@@ -236,10 +239,10 @@ https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 ## 字彙辯 by 張自烈（1627）
 
 ## 字彙補 by 吳任臣
-Preface dated 康熙五年上巳日, ie 1666-4-6.
+Preface dated 康熙五年上巳日, ie 1666-4-6
 
 ## 字鑑 by 李文仲
-元至治間, ie 1321–3.
+元至治間, ie 1321–3
 
 ## 自由書 by 梁啟超
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
