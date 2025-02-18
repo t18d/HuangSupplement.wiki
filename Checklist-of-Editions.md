@@ -19,10 +19,6 @@ https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%
 
 https://annas-archive.org/md5/e6e5a49c033d26111d8ed15607502592
 
-## 方以智
-### 物理小識
-https://www.shidianguji.com/en/book/SK1915/
-
 ## Giles
 ### _A Chinese-English Dictionary_
 https://archive.org/embed/chineseenglishdi01gile
@@ -41,12 +37,11 @@ https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9
 ## 國語辭典 (1947)
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
+## 海國圖志 by 魏源 (1844–52)
+The datings of [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229, are used.
+
 ## 海國聞見錄 by 陳倫炯
 Preface dated 雍正八年仲冬望日, ie 1730-12-24.
-
-## 黃遵憲
-### 日本國志
-https://ctext.org/wiki.pl?if=gb&res=171996
 
 ## Hunter
 ### 萬國葯方 (1890)
@@ -61,7 +56,7 @@ https://z-lib.io/book/13479869
 
 > 1st edn, 1868 + 2nd edn, 1875
 
-### 華英字典集成
+## 華英字典集成
 https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
 
 > 3rd edn, 1887
@@ -158,9 +153,8 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 
 > 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
 
-## Ruggieri
-### 天主聖教實錄
-https://archives.catholic.org.hk/Rare%20Books/CTJ1/
+## 日本國志 by 黃遵憲
+https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
 
 ## 商務書館華英音韻字典集成
 https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ?hl=en&gl=US
@@ -199,16 +193,14 @@ For IV and V, the dating of the editors is followed. For the other volumes, the 
 ### 語言自邇集 (1867)
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
 
-## 汪榮寶–葉瀾
-### 新爾雅
-https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
+## 天主聖教實錄 by Ruggieri
+https://archives.catholic.org.hk/Rare%20Books/CTJ1/
 
 ## 王雲五大辭典 (1930)
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
-## 魏源
-### 海國圖志 (1844–52)
-The datings of [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229, are used.
+## 物理小識 by 方以智
+https://www.shidianguji.com/en/book/SK1915/
 
 ## Wilhelm
 ### 德英華文科學字典
@@ -218,7 +210,7 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 ### 英華韵府歷階
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 
-## _Hsien han_
+## _Hsien tai han yü tz’u tien_
 https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1
 
 > 試用本, 1965/73
@@ -226,6 +218,9 @@ https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1
 https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
 
 > 1st edn, 1978
+
+## 新爾雅 by 汪榮寶–葉瀾
+https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
 
 ## 英華萃林韻府 by Doolittle
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
