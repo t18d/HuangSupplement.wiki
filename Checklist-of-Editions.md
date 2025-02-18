@@ -87,7 +87,9 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 ## 壺中天
 古本小說集成：明末清初鈔本
 
-## 集韻（1039）
+## 集韻
+成書：1039
+顧氏補刊本：嘉慶十九年（1814）
 
 ## 校改國音字典 (1924)
 https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
