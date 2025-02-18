@@ -198,6 +198,7 @@ https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
 
 ## 玉篇
+原本：梁大同九年（543）  
 宋本成書：1013
 
 ## 遠西奇器圖說錄最 by Schreck–王徵
