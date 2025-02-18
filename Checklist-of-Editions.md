@@ -247,6 +247,9 @@ https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 ## 玉篇
 成書：1013
 
+## 字彙補 by 吳任臣
+Preface dated 康熙五年上巳日, ie 1666-4-6.
+
 ## 張自烈
 ### 字彙辯（1627）
 
