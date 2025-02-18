@@ -1,7 +1,3 @@
-## 陳倫炯
-### 海國聞見錄
-Preface dated 雍正八年仲冬望日, ie 1730-12-24.
-
 ## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
@@ -16,10 +12,6 @@ https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/
 https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ?hl=en
 
 > 癸巳九月 – 甲午四月 (乙未刋)
-
-## Doolittle
-### 英華萃林韻府
-https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 
 ## 度人經
 敦煌本: T’ang  
@@ -48,6 +40,9 @@ https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9
 
 ## 國語辭典 (1947)
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
+
+## 海國聞見錄 by 陳倫炯
+Preface dated 雍正八年仲冬望日, ie 1730-12-24.
 
 ## 黃遵憲
 ### 日本國志
@@ -232,8 +227,10 @@ https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
 
 > 1st edn, 1978
 
-## 顏惠慶
-### 英華大辭典
+## 英華萃林韻府 by Doolittle
+https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
+
+## 英華大辭典 by 顏惠慶
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
 ## 英文書翰鑰
