@@ -45,8 +45,11 @@ The datings of [『海国図志』版問題続考 : 新たな版区別の発見�
 ## 海國聞見錄 by 陳倫炯
 Preface dated 雍正八年仲冬望日, ie 1730-12-24.
 
-## 校改國音字典 (1924)
-https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
+## 和文漢讀法
+
+①梁启超手抄本（1899年3～4月）→②沈翔云编印《和文汉读法》（1900年6月）→③励志会增补《和文汉读法》（1900年7月）→④忧亚子增广《再版和文汉读法》（1901年11月中旬以前）→⑤丁福保重印《（增订第三版）和文汉读法》（1901年9～10月）→⑥京大藏梦花卢氏增刊本《和文汉读法》（1901年12月～1902？）
+
+(props Ch’en Li-wei)
 
 ## 華英字典集成
 https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
@@ -58,6 +61,13 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 
 ## 集韻（1039）
 
+## 校改國音字典 (1924)
+https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
+
+## 戒庵老人漫筆 by 李詡
+正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7  
+小字：順治五年（1648）
+
 ## 金石緣
 總評 dated 乾隆十四年仲春, ie 1749.
 古本小說集成：文光堂本
@@ -66,28 +76,6 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 古本小說集成：嘉慶八年（1803/4）高麗刋本
 
 ## 類篇（1067）
-
-## 李詡
-### 戒庵老人漫筆
-正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7  
-小字：順治五年（1648）
-
-## 梁启超
-### 和文漢讀法
-
-①梁启超手抄本（1899年3～4月）→②沈翔云编印《和文汉读法》（1900年6月）→③励志会增补《和文汉读法》（1900年7月）→④忧亚子增广《再版和文汉读法》（1901年11月中旬以前）→⑤丁福保重印《（增订第三版）和文汉读法》（1901年9～10月）→⑥京大藏梦花卢氏增刊本《和文汉读法》（1901年12月～1902？）
-
-(props Ch’ên Li-wei)
-
-### 自由書
-https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
-
-## Lobscheid
-### 英華字典
-https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ?hl=en
-https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC?hl=en&gl=US
-https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en
-https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en
 
 ## Mateer
 ### _New terms for new ideas: A study of the Chinese newspaper_
@@ -149,23 +137,8 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
-## Schreck–王徵
-### 遠西奇器圖說錄最
-> 又稱“惠世奇器圖說錄最”、“奇器圖說錄最”
-
-> 第一部分，《遠西奇器圖說錄最》，三卷，王氏和鄧氏合著 ；
-第二部分，《新製諸器圖說》，一卷，王徵獨著。
-
-> 定稿於天啟七年（1627），始刊時間當為武位中〈奇器圖後序〉所言的“崇禎改元”之歲，即崇禎元年（1628）；刊刻者為新安汪應魁。  
-
-[轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
-
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
-
-## 唐廷樞
-### 英語集全
-https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
 
 ## Tunhuang manuscripts
 ### Pelliot chinois
@@ -189,10 +162,6 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%
 ## 物理小識 by 方以智
 https://www.shidianguji.com/en/book/SK1915/
 
-## Williams
-### 英華韵府歷階
-https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
-
 ## 現代漢語詞典
 https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1
 
@@ -211,10 +180,22 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 ## 英華大辭典 by 顏惠慶
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
+## 英華韵府歷階 by Williams
+https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
+
+## 英華字典 by Lobscheid
+https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ?hl=en
+https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC?hl=en&gl=US
+https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en
+https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en
+
 ## 英文書翰鑰
 https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 
 > 2nd edn, 1912
+
+## 英語集全 by 唐廷樞
+https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
 
 ## 語絲 (1924–30)
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
@@ -224,6 +205,16 @@ https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%
 
 ## 玉篇
 成書：1013
+
+## 遠西奇器圖說錄最 by Schreck–王徵
+> 又稱“惠世奇器圖說錄最”、“奇器圖說錄最”
+
+> 第一部分，《遠西奇器圖說錄最》，三卷，王氏和鄧氏合著 ；
+第二部分，《新製諸器圖說》，一卷，王徵獨著。
+
+> 定稿於天啟七年（1627），始刊時間當為武位中〈奇器圖後序〉所言的“崇禎改元”之歲，即崇禎元年（1628）；刊刻者為新安汪應魁。  
+
+[轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
 
 ## 字彙補 by 吳任臣
 Preface dated 康熙五年上巳日, ie 1666-4-6.
@@ -247,3 +238,6 @@ https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%
 https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 
 > 1st edn, 1868 + 2nd edn, 1875
+
+## 自由書 by 梁啟超
+https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
