@@ -40,7 +40,7 @@ https://archive.org/details/chineseenglishdi03gile
 > 2nd, 1912
 
 ## 廣韻
-成書：1007
+成書：1007  
 定名『大宋重修廣韻』：1008
 
 ## 國音常用字彙 (1932)
