@@ -235,5 +235,8 @@ https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 ## 字彙補 by 吳任臣
 Preface dated 康熙五年上巳日, ie 1666-4-6.
 
+## 字鑑 by 李文仲
+元至治間, ie 1321–3.
+
 ## 自由書 by 梁啟超
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
