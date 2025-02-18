@@ -88,7 +88,7 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 古本小說集成：明末清初鈔本
 
 ## 集韻
-成書：1039
+成書：1039  
 顧氏補刊本：嘉慶十九年（1814）
 
 ## 校改國音字典 (1924)
