@@ -3,8 +3,8 @@ https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ
 https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en
 
 ## _A Chinese-English Dictionary_ by Giles
-https://archive.org/embed/chineseenglishdi01gile
-https://archive.org/details/chineseenglishdi02gile
+https://archive.org/embed/chineseenglishdi01gile  
+https://archive.org/details/chineseenglishdi02gile  
 https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
