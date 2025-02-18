@@ -39,6 +39,10 @@ https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
 
+## 廣韻
+成書：1007
+定名『大宋重修廣韻』：1008
+
 ## 國音常用字彙 (1932)
 https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9F%B3%E5%B8%B8%E7%94%A8%E5%AD%97%E5%BD%99.pdf
 
@@ -70,6 +74,8 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 ## 壺中天
 古本小說集成：明末清初鈔本
 
+## 集韻（1039）
+
 ## 金石緣
 總評 dated 乾隆十四年仲春, ie 1749.
 古本小說集成：文光堂本
@@ -80,6 +86,8 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 ## Legge, James
 ### 智環啟蒙塾課: 初步
 https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
+
+## 類篇（1067）
 
 ## 李詡
 ### 戒庵老人漫筆
@@ -235,6 +243,9 @@ https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 
 ## 語絲 (1924–30)
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
+
+## 玉篇
+成書：1013
 
 ## 張自烈
 ### 字彙辯（1627）
