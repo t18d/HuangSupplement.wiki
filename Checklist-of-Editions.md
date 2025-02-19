@@ -1,3 +1,6 @@
+## 插增田虎王慶忠義水滸傳
+古本小說集成：萬曆二十二年（1594）前
+
 ## _Chinese and English Dictionary_ by Medhurst
 https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en
 https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en
@@ -103,7 +106,7 @@ https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%
 古本小說集成：文光堂本
 
 ## 京本通俗小說
-Forged by 繆荃孫?
+Forged by Miao Ch’üan-sun?
 
 ## 九雲夢
 古本小說集成：嘉慶八年（1803/4）高麗刋本
