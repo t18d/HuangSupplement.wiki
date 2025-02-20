@@ -159,6 +159,9 @@ https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQ
 ## 王雲五大辭典 (1930)
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
+## 五經文字
+Preface dated 大歷十一年六月七日, ie 776-6-27
+
 ## 物理小識 by 方以智
 https://www.shidianguji.com/en/book/SK1915/
 
