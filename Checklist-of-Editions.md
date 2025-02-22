@@ -145,6 +145,8 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 元前至元間刊本：https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89ec0c67ab311ffDQwODk40.UxptuPVDkqeJtlnZhUmF_Igck78W2MGFEfKNRcXu5V0_&SourceID=1
 
+[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX)
+
 ## 天主聖教實錄 by Ruggieri
 https://archives.catholic.org.hk/Rare%20Books/CTJ1/
 
