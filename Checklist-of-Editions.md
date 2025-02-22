@@ -140,6 +140,11 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
 
+## 四聲篇海
+金崇慶間（1212）刊元代修補本：https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
+
+元前至元間刊本：https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89ec0c67ab311ffDQwODk40.UxptuPVDkqeJtlnZhUmF_Igck78W2MGFEfKNRcXu5V0_&SourceID=1
+
 ## 天主聖教實錄 by Ruggieri
 https://archives.catholic.org.hk/Rare%20Books/CTJ1/
 
