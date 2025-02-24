@@ -6,7 +6,9 @@
 
 [A Brief History of the Pull Request](https://rdnlsmith.com/posts/2023/004/pull-request-origins/)
 
-## Book
+## Books
+[Pro Git](https://git-scm.com/book/en/v2)
+
 [Ponuthorai and Loeliger (2022)](https://www.oreilly.com/library/view/version-control-with/9781492091189/)
 
 ## Other readables
