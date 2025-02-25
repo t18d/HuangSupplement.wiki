@@ -147,6 +147,24 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 [《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX)
 
+## 宋書
+紀傳：永明六年二月, ie 488  
+志：a513
+
+A00790 宋书一百卷宋刻宋元递修本20册  
+17821 宋书一百卷宋刻宋元明递修本1册
+
+> both to be scanned
+
+https://commons.m.wikimedia.org/wiki/File:NCL-01471_39_%E5%AE%8B%E6%9B%B8.pdf
+
+> 南宋初期刊宋元明初遞修九行本
+
+https://annas-archive.org/md5/fb07c571b81ea936108b913516e53992  
+https://annas-archive.org/md5/8f4480745bd05a9e8dd8ba200a6b7c97
+
+> 宋刻宋元明遞修本, aka 三朝本
+
 ## 天主聖教實錄 by Ruggieri
 https://archives.catholic.org.hk/Rare%20Books/CTJ1/
 
