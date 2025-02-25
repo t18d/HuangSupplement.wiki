@@ -171,7 +171,7 @@ Compilation: a528
 
 https://annas-archive.org/md5/1a83e04e9614418144f6c4eb97951741  
 https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/117081KcrOL47
-> 天聖明道間遞修本, ie a1034
+> 天聖明道間刋遞修本, ie a1034
 
 https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
 > 足利學校藏紹興二十八年前明州本, ie a1158
