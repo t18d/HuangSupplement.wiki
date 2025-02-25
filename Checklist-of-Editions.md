@@ -169,7 +169,8 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%
 ## 文選
 Compilation: a528
 
-https://annas-archive.org/md5/1a83e04e9614418144f6c4eb97951741
+https://annas-archive.org/md5/1a83e04e9614418144f6c4eb97951741  
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/117081KcrOL47
 > 天聖明道間遞修本, ie a1034
 
 https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
