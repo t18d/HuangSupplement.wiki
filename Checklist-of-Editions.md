@@ -166,6 +166,19 @@ https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQ
 ## 王雲五大辭典 (1930)
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
+## 文選
+Compilation: a528
+
+https://annas-archive.org/md5/1a83e04e9614418144f6c4eb97951741
+
+> 天聖明道遞修本, ie a1034
+
+https://annas-archive.org/md5/d0f7830f9b5b8beccd4f55554b10096d
+
+> 淳熙八年（1181）尤刻本
+
+https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
+
 ## 五經文字
 Preface dated 大歷十一年六月七日, ie 776-6-27
 
