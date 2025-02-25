@@ -170,14 +170,13 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%
 Compilation: a528
 
 https://annas-archive.org/md5/1a83e04e9614418144f6c4eb97951741
-
-> 天聖明道遞修本, ie a1034
-
-https://annas-archive.org/md5/d0f7830f9b5b8beccd4f55554b10096d
-
-> 淳熙八年（1181）尤刻本
+> 天聖明道間遞修本, ie a1034
 
 https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
+> 足利學校藏紹興二十八年前明州本, ie a1158
+
+https://annas-archive.org/md5/d0f7830f9b5b8beccd4f55554b10096d
+> 淳熙八年（1181）尤刻本
 
 ## 五經文字
 Preface dated 大歷十一年六月七日, ie 776-6-27
