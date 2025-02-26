@@ -167,7 +167,9 @@ https://annas-archive.org/md5/8f4480745bd05a9e8dd8ba200a6b7c97
 
 Su Hsiao-hua was right when he wrote:
 
-> 比較理想的底本，應該是用台北和國圖的宋刻宋元遞修本配補，不足的部分以國圖藏三朝本補齊。《宋書》的修訂本在版本使用方面還是留下了較大的提升空間。(「從校勘記考南北朝七史的版本系統」)
+> 比較理想的底本，應該是用台北和國圖的宋刻宋元遞修本配補，不足的部分以國圖藏三朝本補齊。《宋書》的修訂本在版本使用方面還是留下了較大的提升空間。
+
+—「從校勘記考南北朝七史的版本系統」
 
 ## 天主聖教實錄 by Ruggieri
 https://archives.catholic.org.hk/Rare%20Books/CTJ1/
