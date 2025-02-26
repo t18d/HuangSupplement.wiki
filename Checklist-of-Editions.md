@@ -163,7 +163,7 @@ https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/R
 https://annas-archive.org/md5/fb07c571b81ea936108b913516e53992  
 https://annas-archive.org/md5/8f4480745bd05a9e8dd8ba200a6b7c97
 
-> 宋刻宋元明遞修本, aka 三朝本
+> 宋刻宋元明遞修本, aka 三朝本: c1531
 
 Su Hsiao-hua was right when he wrote:
 
