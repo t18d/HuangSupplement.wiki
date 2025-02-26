@@ -156,9 +156,9 @@ A00790 宋书一百卷宋刻宋元递修本20册
 
 > both to be scanned
 
-https://commons.m.wikimedia.org/wiki/File:NCL-01471_39_%E5%AE%8B%E6%9B%B8.pdf
+https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/Rare_Books_%26_Special_Collections,_National_Central_Library/%E5%9C%8B%E5%9C%96%E4%BB%A3%E7%AE%A1%E5%8E%9F%E5%B9%B3%E5%9C%96%E5%8F%A4%E7%B1%8D%E5%BE%AE%E7%89%87
 
-> 南宋初期刊宋元明初遞修九行本
+> 南宋初期刊宋元明初遞修九行本（本紀第四–列傳第五十六）
 
 https://annas-archive.org/md5/fb07c571b81ea936108b913516e53992  
 https://annas-archive.org/md5/8f4480745bd05a9e8dd8ba200a6b7c97
