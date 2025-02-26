@@ -151,16 +151,16 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 紀傳：永明六年二月, ie 488  
 志：a513
 
-A00790 宋书一百卷宋刻宋元递修本20册  
-17821 宋书一百卷宋刻宋元明递修本1册
+A00790: 宋书一百卷宋刻宋元递修本20册  
+17821: 宋书一百卷宋刻宋元明递修本1册
 
 > both to be scanned
 
-https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/Rare_Books_%26_Special_Collections,_National_Central_Library/%E5%9C%8B%E5%9C%96%E4%BB%A3%E7%AE%A1%E5%8E%9F%E5%B9%B3%E5%9C%96%E5%8F%A4%E7%B1%8D%E5%BE%AE%E7%89%87
+NCL-01471: https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/Rare_Books_%26_Special_Collections,_National_Central_Library/%E5%9C%8B%E5%9C%96%E4%BB%A3%E7%AE%A1%E5%8E%9F%E5%B9%B3%E5%9C%96%E5%8F%A4%E7%B1%8D%E5%BE%AE%E7%89%87
 
 > 南宋初期刊宋元明初遞修九行本（本紀第四–列傳第五十六）
 
-https://annas-archive.org/md5/fb07c571b81ea936108b913516e53992  
+07347: https://annas-archive.org/md5/fb07c571b81ea936108b913516e53992  
 https://annas-archive.org/md5/8f4480745bd05a9e8dd8ba200a6b7c97
 
 > 宋刻宋元明遞修本, aka 三朝本: c1531
@@ -193,14 +193,14 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%
 ## 文選
 Compilation: a528
 
-https://annas-archive.org/md5/1a83e04e9614418144f6c4eb97951741  
-https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/117081KcrOL47
+8575: https://annas-archive.org/md5/1a83e04e9614418144f6c4eb97951741  
+平圖018205–018208: https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/117081KcrOL47
 > 天聖明道間刋遞修本, ie a1034
 
 https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
 > 足利學校藏紹興二十八年前明州本, ie a1158
 
-https://annas-archive.org/md5/d0f7830f9b5b8beccd4f55554b10096d
+9647: https://annas-archive.org/md5/d0f7830f9b5b8beccd4f55554b10096d
 > 淳熙八年（1181）尤刻本
 
 ## 五經文字
