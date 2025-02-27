@@ -266,7 +266,9 @@ https://annas-archive.org/md5/a299d48617b9a52f0287129d33aea8e8
 ### 宋本
 Composition：1013
 
-張氏澤存堂刊本: preface dated 康熙四十有三年六月既望, ie 1704-7-17
+https://commons.m.wikimedia.org/w/index.php?title=File%3ANCPSSD-71020365_%E6%BE%A4%E5%AD%98%E5%A0%82%E4%BA%94%E7%A8%AE_%E7%AC%AC%E4%BA%94%E5%86%8C.pdf
+
+> 張氏澤存堂刊本: preface dated 康熙四十有三年六月既望, ie 1704-7-17
 
 ## 遠西奇器圖說錄最 by Schreck–王徵
 > 又稱“惠世奇器圖說錄最”、“奇器圖說錄最”
