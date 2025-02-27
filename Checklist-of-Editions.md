@@ -1,3 +1,10 @@
+## 博物學初步講義 by 杜—杜
+1st edn: 民國元年十二月, ie 1913
+
+https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&jump=list
+
+> 5th edn: 民國六年五月, ie 1917
+
 ## 插增田虎王慶忠義水滸傳
 古本小說集成：萬曆二十二年（1594）前
 
