@@ -193,6 +193,10 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%
 ## 天主聖教實錄 by Ruggieri
 https://archives.catholic.org.hk/Rare%20Books/CTJ1/
 
+## 桐城吳先生全書
+
+https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
+
 ## Tunhuang manuscripts
 ### Pelliot chinois
 https://idp.bl.uk/references/PelliotChinois_I/  
