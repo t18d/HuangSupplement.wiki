@@ -178,6 +178,12 @@ Su Hsiao-hua was right when he wrote:
 
 —「從校勘記考南北朝七史的版本系統」
 
+## 泰西學案 by 王闌
+Preface dated 陽曆八月 in Tokyo  
+Published in Tokyo on 光緒二十九年七月十日, ie 1903-9-1
+
+https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%E8%A5%BF%E5%AD%B8%E6%A1%88.djvu&page=283
+
 ## 天主聖教實錄 by Ruggieri
 https://archives.catholic.org.hk/Rare%20Books/CTJ1/
 
