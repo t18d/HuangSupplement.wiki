@@ -286,6 +286,14 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3ANCPSSD-71020365_%E6%BE%
 ## 正字通 by 廖文英（1671）
 q.v. [字彙辯](#%E5%AD%97%E5%BD%99%E8%BE%AF1627)
 
+## 植物學 by Williamson–Li–Edkins
+Composition: 咸豐丁巳季秋開雕, ie 1857  
+Publication: 咸豐八年二月五日, ie 1858-3-19
+
+https://www.wul.waseda.ac.jp/kotenseki/html/i13/i13_00871/index.html
+
+See「晚清《植物學》一書的外文原本問題」& most recently『晚清植物學譯介及其科學文化意義研究』.
+
 ## 智環啟蒙塾課: 初步 by James Legge
 https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
 
