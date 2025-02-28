@@ -75,7 +75,7 @@ https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
 ## 海國圖志 by 林–魏 (1844–52)
-First preface dated 道光二十有二載嘉平月, ie 1843-1
+First preface dated 道光二十有二載嘉平月, ie 1843-1, but Wei was getting ahead of himself; see [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4.
 
 In a letter dated 1843-3-20, Wei wrote: ‘托空言以徵往事，遂成聖武記十四卷、海國圖志十五卷，先刊成一種，呈請誨正，餘俟秋冬續刊再寄。’
 
@@ -88,8 +88,6 @@ https://www.shuge.org/meet/topic/19484/#:~:text=19203
 https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2973f0969ecd46a68de8d2903a75690efDYxNjM20.A0M8ZKPIT6e3VgZB7MZKVSU7MoaqlY5Ey25gEyqakEw_&page=&whereString=&sourceWhereString=&SourceID=1&HasImage=
 
 > 22044 道光二十四年五十卷本：c1844
-
-See [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4.
 
 https://www.shuge.org/meet/topic/19484/#:~:text=六十卷
 
@@ -111,7 +109,7 @@ https://catalog.hathitrust.org/Record/001194337
 
 ①梁启超手抄本（1899年3～4月）→②沈翔云编印《和文汉读法》（1900年6月）→③励志会增补《和文汉读法》（1900年7月）→④忧亚子增广《再版和文汉读法》（1901年11月中旬以前）→⑤丁福保重印《（增订第三版）和文汉读法》（1901年9～10月）→⑥京大藏梦花卢氏增刊本《和文汉读法》（1901年12月～1902？）
 
-(props Ch’en Li-wei)
+—『東來東往：近代中日之間的語詞概念』
 
 ## 華英字典集成
 https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
