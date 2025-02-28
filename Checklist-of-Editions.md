@@ -83,7 +83,13 @@ In a letter dated 1843-3-20, Wei wrote: ‘托空言以徵往事，遂成聖武�
 
 https://www.shuge.org/meet/topic/19484/#:~:text=19203
 
-> 19203 道光二十四年五十卷本：c1844; see [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4
+> 19203 道光二十四年五十卷本：c1844
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2973f0969ecd46a68de8d2903a75690efDYxNjM20.A0M8ZKPIT6e3VgZB7MZKVSU7MoaqlY5Ey25gEyqakEw_&page=&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 22044 道光二十四年五十卷本：c1844
+
+See [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4.
 
 https://www.shuge.org/meet/topic/19484/#:~:text=六十卷
 
@@ -177,6 +183,10 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 元前至元間刊本：https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89ec0c67ab311ffDQwODk40.UxptuPVDkqeJtlnZhUmF_Igck78W2MGFEfKNRcXu5V0_&SourceID=1
 
 [《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX)
+
+## 四洲志 by 林則徐 et al.
+Composition: 道光二十一年前, ie a1841  
+Publication: q.v. 海國圖志
 
 ## 宋書
 紀傳：永明六年二月, ie 488  
