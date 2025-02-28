@@ -74,8 +74,23 @@ https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9
 ## 國語辭典 (1947)
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
-## 海國圖志 by 魏源 (1844–52)
-The datings of [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229, are used.
+## 海國圖志 by 林–魏 (1844–52)
+Preface dated 道光二十有二載嘉平月, ie 1843-1
+
+十五卷本 (lost): 1843
+
+> In a letter dated 1843-3-20, Wei wrote: ‘托空言以徵往事，遂成聖武記十四卷、海國圖志十五卷，先刊成一種，呈請誨正，餘俟秋冬續刊再寄。’
+
+五十卷本：1844
+
+> See [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4.
+
+六十卷本：1847  
+一百卷本：1852
+
+https://www.shuge.org/meet/topic/19484/
+
+For other known printings of each edition, see  [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229.
 
 ## 海國聞見錄 by 陳倫炯
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
