@@ -1,3 +1,11 @@
+## 澳門記略 by 印–张
+Preface dated 乾隆十六年七夕, ie 1751-8-27
+
+https://www.shuge.org/view/aomen_ji_lve/  
+https://books.google.com/books?id=cNhxjiU7yxMC
+
+See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b000771).
+
 ## 博物學初步講義 by 杜—杜
 1st edn: 民國元年十二月, ie 1913
 
