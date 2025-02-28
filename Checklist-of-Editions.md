@@ -74,7 +74,7 @@ https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9
 ## 國語辭典 (1947)
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
-## 海國圖志 by 林–魏 (1844–52)
+## 海國圖志 by 林–魏
 First preface dated 道光二十有二載嘉平月, ie 1843-1, but Wei was getting ahead of himself; see [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4.
 
 In a letter dated 1843-3-20, Wei wrote: ‘托空言以徵往事，遂成聖武記十四卷、海國圖志十五卷，先刊成一種，呈請誨正，餘俟秋冬續刊再寄。’
