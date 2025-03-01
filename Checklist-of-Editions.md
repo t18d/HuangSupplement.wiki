@@ -30,6 +30,15 @@ https://archive.org/details/chineseenglishdi03gile
 ## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
+## 崇禎曆書
+第一次進呈：崇禎四年四月二十八, ie 1631-5-28  
+第二次進呈：〃 〃 四年八月初一, ie 1631-8-27  
+第三次進呈：〃 〃 五年四月初四, ie 1632-6-15  
+第四次進呈：〃 〃 七年七月十九, ie 1634-8-12  
+第五次進呈：〃 〃 七年十一月二十四, ie 1635-1-12
+
+—「《崇禎曆書》的成書前後」
+
 ## 大有妙經
 正統道藏: Ming
 
