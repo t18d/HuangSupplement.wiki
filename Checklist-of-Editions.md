@@ -61,13 +61,10 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAA
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
 
 ## 東西洋考每月統記傳
-https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/
-
-> the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues
-
+https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/  
 https://annas-archive.org/md5/fdd1400c26bc8d07076829bf72db6a0c
 
-> 癸巳年六月 – 戊戌年九月
+> the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues: 癸巳年六月 – 戊戌年九月
 
 https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ?hl=en
 
