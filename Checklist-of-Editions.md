@@ -173,6 +173,7 @@ https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=kokuminnotomo
 > 1887–1895
 
 ## 快雪堂集
+See「馮夢禎年譜及詩文繫年」in [馮夢禎研究](http://ir.lib.scu.edu.tw:8080/bitstream/987654321/11729/1/104SCU00045015-001.pdf) for dating of individual writings.
 
 https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/%E9%9B%B2%E5%8D%97%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%8F%A4%E7%B1%8D
 
