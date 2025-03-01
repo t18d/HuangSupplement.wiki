@@ -39,6 +39,14 @@ https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851
 
 —「《崇禎曆書》的成書前後」
 
+For authorship of individual books, see [《崇禎曆書》考](https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfhQHstx_oOBLmugX_OHwzV0N0viB4eTZsTHJmiChvTan&imgType=Bn5sH4BGpJw=&key=C9sv6KavELDsPL9bC1PQkqVgHT79Bo4WBzltvtrljRQeVVU9OyINO4qBZJhLTxWd&xmlId=0006444977), 138–58.
+
+https://www.shuge.org/meet/topic/25966/
+
+> Oxon. Sinica 897 明刋本
+
+For other versions, see 「《崇禎曆書》存本考」.
+
 ## 大有妙經
 正統道藏: Ming
 
