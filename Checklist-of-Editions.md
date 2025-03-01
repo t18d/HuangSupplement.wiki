@@ -175,13 +175,9 @@ https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=kokuminnotomo
 ## 快雪堂集
 See「馮夢禎年譜及詩文繫年」in [馮夢禎研究](http://ir.lib.scu.edu.tw:8080/bitstream/987654321/11729/1/104SCU00045015-001.pdf) for dating of individual writings.
 
-https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/%E9%9B%B2%E5%8D%97%E5%9C%96%E6%9B%B8%E9%A4%A8%E5%8F%A4%E7%B1%8D
+https://commons.m.wikimedia.org/wiki/Category:%E5%BF%AB%E9%9B%AA%E5%A0%82%E9%9B%86
 
-> 乙436/3143.1 萬曆丙辰(四十四年)黃汝亨等金陵刊本: c1616; 存十三卷（四至十，十四至十九）
-
-https://commons.m.wikimedia.org/wiki/Category:%E5%BF%AB%E9%9B%AA%E5%A0%82%E9%9B%86_(%E6%98%8E%E8%90%AC%E6%9B%86%E5%9B%9B%E5%8D%81%E5%9B%9B%E5%B9%B4%E5%AE%98%E5%88%BB%E6%9C%AC)
-
-> 甲436/3143 明萬曆四十四年官刻本; 存四十七卷（一至三十一，三十五至三十七，四十一至四十三，四十七至五十六）
+> CADAL02064711–43 萬曆四十四年黃汝亨朱之蕃刻本: c1616
 
 ## 坤輿萬國全圖 by Ricci
 https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg
