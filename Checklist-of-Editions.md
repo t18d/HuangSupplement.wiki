@@ -48,9 +48,13 @@ https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/
 
 > the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues
 
+https://annas-archive.org/md5/fdd1400c26bc8d07076829bf72db6a0c
+
+> 癸巳年六月 – 戊戌年九月
+
 https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ?hl=en
 
-> 癸巳九月 – 甲午四月 (乙未刋)
+> 癸巳年九月 – 甲午年四月 (乙未刋)
 
 ## 度人經
 敦煌本: T’ang  
@@ -205,7 +209,7 @@ A00790: 宋书一百卷宋刻宋元递修本20册
 
 NCL-01471: https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/Rare_Books_%26_Special_Collections,_National_Central_Library/%E5%9C%8B%E5%9C%96%E4%BB%A3%E7%AE%A1%E5%8E%9F%E5%B9%B3%E5%9C%96%E5%8F%A4%E7%B1%8D%E5%BE%AE%E7%89%87
 
-> 南宋初期刊宋元明初遞修九行本（本紀第四–列傳第五十六）
+> 南宋初期刊宋元明初遞修九行本（本紀第四 – 列傳第五十六）
 
 07347: https://annas-archive.org/md5/fb07c571b81ea936108b913516e53992  
 https://annas-archive.org/md5/8f4480745bd05a9e8dd8ba200a6b7c97
