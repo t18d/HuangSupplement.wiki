@@ -6,6 +6,14 @@ https://books.google.com/books?id=cNhxjiU7yxMC
 
 See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b000771).
 
+## 百尺梧桐閣集 by 汪懋麟
+
+### 遺稿詩十卷
+
+https://commons.m.wikimedia.org/w/index.php?title=File%3AHarvard_drs_51814296_%E7%99%BE%E5%B0%BA%E6%A2%A7%E6%A1%90%E9%96%A3%E9%9B%86_v.8_%E9%81%BA%E7%A8%BF.pdf
+
+> T5463/3140 康熙乙未汪荃費錫璜續刊本: c1715 (a1688)
+
 ## 博物學初步講義 by 杜—杜
 1st edn: 民國元年十二月, ie 1913
 
