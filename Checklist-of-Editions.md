@@ -285,6 +285,14 @@ https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
 9647: https://annas-archive.org/md5/d0f7830f9b5b8beccd4f55554b10096d
 > 淳熙八年（1181）尤刻本
 
+## 五經蠡測 by 蒋悌生
+Preface dated 洪武庚戌八月甲子, ie 1370-8-29
+
+https://commons.m.wikimedia.org/wiki/Category:%E4%BA%94%E7%B6%93%E8%A0%A1%E6%B8%AC  
+https://commons.m.wikimedia.org/w/index.php?title=File:ZJLib-6284d02ed8147868cc532991-1_%E4%BA%94%E7%B6%93%E8%A0%A1%E6%B8%AC%E5%85%AD%E5%8D%B7_%E7%AC%AC1%E5%86%8A.pdf
+
+> 善000735 嘉靖十七年（1538）蔣宗雨刻本
+
 ## 五經文字
 Preface dated 大歷十一年六月七日, ie 776-6-27
 
