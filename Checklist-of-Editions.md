@@ -300,7 +300,9 @@ https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
 
 > 1st edn, 1978
 
-## 新爾雅 by 汪榮寶–葉瀾
+## 新爾雅 by 汪–葉
+Publication: 光緒二十九年七月, ie 1903
+
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
 
 ## 英華萃林韻府 by Doolittle
