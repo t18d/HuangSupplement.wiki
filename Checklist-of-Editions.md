@@ -38,6 +38,13 @@ https://archive.org/details/chineseenglishdi03gile
 ## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
+## 重訂直音篇 by 章黼
+Preface dated 成化十三年臘月, ie 1478
+
+https://commons.m.wikimedia.org/wiki/Category:%E9%87%8D%E8%A8%82%E7%9B%B4%E9%9F%B3%E7%AF%87
+
+> 17328 & 19028 練川明德書院萬曆三十四年刋本, ie c1616
+
 ## 崇禎曆書
 第一次進呈：崇禎四年四月二十八, ie 1631-5-28  
 第二次進呈：〃 〃 四年八月初一, ie 1631-8-27  
