@@ -178,6 +178,13 @@ https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%
 正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7  
 小字：順治五年（1648）
 
+## 金石文字辨異 by 邢澍
+Postface dated 嘉慶十五年五月端節前一日, ie 1810-6-5
+
+https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%97%E8%BE%A8%E7%95%B0
+
+> 史846/1734 光緒十九年貴池劉世珩刻本, ie c1893
+
 ## 金石緣
 總評 dated 乾隆十四年仲春, ie 1749
 古本小說集成：文光堂本
