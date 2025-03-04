@@ -136,8 +136,15 @@ Dates are approximate because each edition saw multiple revised printings; see  
 ## 海國聞見錄 by 陳倫炯
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
 
-## _Hand Book of New Terms and Newspaper Chinese_ by Mateer
+## _Hand Book of New Terms and Newspaper Chinese_ by Mateer (1917)
 https://catalog.hathitrust.org/Record/001194337
+
+## 漢隸字源 by 婁機
+Preface dated 慶元三年十二月朔旦, ie 1198-1-9
+
+https://commons.m.wikimedia.org/wiki/File:NCL-00988_%E6%BC%A2%E9%9A%B8%E5%AD%97%E6%BA%90.pdf
+
+> NCL-00988 慶元間刊嘉定五年修補本, ie c1212
 
 ## 和文漢讀法
 
@@ -194,7 +201,7 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 
 ## 類篇（1067）
 
-## _New terms for new ideas: A study of the Chinese newspaper_ by Mateer
+## _New terms for new ideas: A study of the Chinese newspaper_ by Mateer (1913)
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
 ## 潛龍馬再興七姑傳
