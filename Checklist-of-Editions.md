@@ -287,7 +287,7 @@ Preface dated 萬曆甲申八月望後三日, ie 1584-9-21
 
 https://archive.org/stream/JSI189/JS-I-189#page/n0/mode/1up
 
-> Jap. Sin. I-189 新編天竺國天主實錄: c1584
+> Jap. Sin. I-189 新編西竺國天主實錄: c1584
 
 https://archive.org/stream/JSI190/JS-I-190#page/n0/mode/1up
 
