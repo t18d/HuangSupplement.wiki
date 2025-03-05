@@ -370,6 +370,17 @@ https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 ## 英語集全 by 唐廷樞
 https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
 
+## 庸言 (1912–14)
+https://books.google.com/books?id=g4kyAQAAMAAJ&newbks=1&newbks_redir=0&printsec=frontcover&dq=%E5%BA%B8%E8%A8%80&hl=en
+
+> 2/1–3 (1914)
+
+https://books.google.com/books?id=ookyAQAAMAAJ&newbks=1&newbks_redir=0&printsec=frontcover&dq=%E5%BA%B8%E8%A8%80&hl=en
+
+> 2/4–6 (1914)
+
+See「《庸言》雜誌研究」.
+
 ## 語絲 (1924–30)
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
