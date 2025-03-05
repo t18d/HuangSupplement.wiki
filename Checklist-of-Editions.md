@@ -167,6 +167,10 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 ## 壺中天
 古本小說集成：明末清初鈔本
 
+## Jap. Sin. I-IV
+
+https://arsi.jesuits.global/en/digital-arsi/chinese-books/
+
 ## 集韻
 成書：1039  
 顧氏補刊本：嘉慶十九年（1814）
@@ -278,8 +282,22 @@ Published in Tokyo on 光緒二十九年七月十日, ie 1903-9-1
 
 https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%E8%A5%BF%E5%AD%B8%E6%A1%88.djvu&page=283
 
-## 天主聖教實錄 by Ruggieri
-https://archives.catholic.org.hk/Rare%20Books/CTJ1/
+## 天主實錄 by Ruggieri
+Preface dated 萬曆甲申八月望後三日, ie 1584-9-21
+
+https://archive.org/stream/JSI189/JS-I-189#page/n0/mode/1up
+
+> Jap. Sin. I-189 新編天竺國天主實錄: c1584
+
+https://archive.org/stream/JSI190/JS-I-190#page/n0/mode/1up
+
+> Jap. Sin. I-190 天主實錄
+
+https://archive.org/stream/JapSin-1-54/Js1-54-web#page/n0/mode/1up
+
+> Jap. Sin. I-54 天主聖教實錄: a1641
+
+See [《天主實錄》各版本情況及創作源流淺析](https://journal.ipm.edu.mo/images/journal_c/2016_4/201604-081-090.pdf).
 
 ## 桐城吳先生全書 (1904–?1928)
 
