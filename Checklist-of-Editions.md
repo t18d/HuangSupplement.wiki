@@ -232,6 +232,11 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 ## _New terms for new ideas: A study of the Chinese newspaper_ by Mateer (1913)
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
+## 泣紅亭
+Composition: c1875  
+Editio princeps: 1939  
+Translation: 1981
+
 ## 潛龍馬再興七姑傳
 古本小說集成：萬曆刋本
 
@@ -381,6 +386,11 @@ https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
 Publication: 光緒二十九年七月, ie 1903
 
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
+
+## 一層樓
+Composition: c1865  
+Editio princeps: 1938  
+Translation: 1963
 
 ## 英華萃林韻府 by Doolittle
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
