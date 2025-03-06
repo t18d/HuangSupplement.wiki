@@ -237,6 +237,8 @@ Composition: c1875
 Editio princeps: 1939  
 Translation: 1981
 
+—「尹湛納希小說傳播研究」
+
 ## 潛龍馬再興七姑傳
 古本小說集成：萬曆刋本
 
@@ -391,6 +393,8 @@ https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl
 Composition: c1865  
 Editio princeps: 1938  
 Translation: 1963
+
+—「尹湛納希小說傳播研究」
 
 ## 英華萃林韻府 by Doolittle
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
