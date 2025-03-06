@@ -109,9 +109,9 @@ https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ
 Composition: a1086  
 Compilation: 紹興壬戌, ie a1142
 
-https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/CADAL/13
+https://commons.m.wikimedia.org/w/index.php?title=File:%E6%96%87%E6%B7%B5%E9%96%A3%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8_1123%E5%86%8A.djvu&page=6
 
-> CADAL06051292–06051295 四庫全書本: a1792
+> 文淵閣四庫全書: a1792
 
 See further「呂南公研究」.
 
@@ -250,6 +250,18 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
+
+## 四庫全書
+### 文淵閣
+Final correction: 乾隆五十六年十二月十六日, ie 1792-1-9
+
+https://zh.m.wikisource.org/zh-hant/%E6%99%AF%E5%8D%B0%E6%96%87%E6%B8%8A%E9%98%81%E5%9B%9B%E5%BA%93%E5%85%A8%E4%B9%A6%E4%B9%A6%E5%90%8D%E7%9B%AE%E5%BD%95
+
+> 景印文淵閣四庫全書書名目錄
+
+https://commons.m.wikimedia.org/wiki/Category:Wenyuange_Siku_Quanshu
+
+> 文淵閣四庫全書
 
 ## 四聲篇海
 金崇慶間（1212）刊元代修補本：https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
