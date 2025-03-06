@@ -105,6 +105,14 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
+## 灌園集
+Composition: a1086
+Compilation: 紹興壬戌, ie a1142
+
+https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/CADAL/13
+
+> CADAL06051292–06051295 四庫全書本: a1792
+
 ## 廣韻
 成書：1007  
 定名『大宋重修廣韻』：1008
