@@ -113,6 +113,8 @@ https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/C
 
 > CADAL06051292–06051295 四庫全書本: a1792
 
+See further「呂南公研究」.
+
 ## 廣韻
 成書：1007  
 定名『大宋重修廣韻』：1008
