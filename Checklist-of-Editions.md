@@ -302,6 +302,17 @@ https://commons.m.wikimedia.org/wiki/Category:Wenyuange_Siku_Quanshu
 
 > 文淵閣四庫全書
 
+## 四庫全書總目
+浙本：乾隆六十年十月, ie 1795  
+殿本：乾隆六十年十一月十六, ie 1795-12-26
+
+https://annas-archive.org/md5/527dbe3e8a3621e508764d7ec440d593  
+https://annas-archive.org/md5/1a401a1dbee7c0c6709bcff6996f3156  
+https://annas-archive.org/md5/9852bf5acee83e3c8a5e9e520aedf5a2  
+https://annas-archive.org/md5/22bae044abd5f1a849fea523c27224ec
+
+> 故殿025488–025631
+
 ## 四聲篇海
 金崇慶間（1212）刊元代修補本：https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
 
