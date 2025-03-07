@@ -313,12 +313,18 @@ https://annas-archive.org/md5/22bae044abd5f1a849fea523c27224ec
 
 > 故殿025488–025631
 
+—「四庫提要諸本分析」
+
 ## 四聲篇海
-金崇慶間（1212）刊元代修補本：https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
+https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
 
-元前至元間刊本：https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89ec0c67ab311ffDQwODk40.UxptuPVDkqeJtlnZhUmF_Igck78W2MGFEfKNRcXu5V0_&SourceID=1
+> 金崇慶間（1212）刊元代修補本
 
-[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX)
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89ec0c67ab311ffDQwODk40.UxptuPVDkqeJtlnZhUmF_Igck78W2MGFEfKNRcXu5V0_&SourceID=1
+
+> 元前至元間刊本
+
+—[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX)
 
 ## 四洲志 by 林則徐 et al.
 Composition: 道光二十一年前, ie a1841  
