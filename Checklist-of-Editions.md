@@ -232,6 +232,14 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 ## _New terms for new ideas: A study of the Chinese newspaper_ by Mateer (1913)
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
+## 平播全書
+Preface dated 萬曆辛丑孟秋, ie 1601
+
+https://commons.m.wikimedia.org/w/index.php?title=File:NCL-02251_1_%E5%B9%B3%E6%92%AD%E5%85%A8%E6%9B%B8.pdf  
+https://commons.m.wikimedia.org/wiki/File:NCL-02251_2_%E5%B9%B3%E6%92%AD%E5%85%A8%E6%9B%B8.pdf
+
+> NCL-02251: c1601
+
 ## 泣紅亭
 Composition: c1875  
 Editio princeps: 1939  
