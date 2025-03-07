@@ -14,6 +14,13 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3AHarvard_drs_51814296_%E
 
 > T5463/3140 康熙乙未汪荃費錫璜續刊本: c1715 (a1688)
 
+## 病榻夢痕錄
+Editio princeps: 嘉慶元年, ie c1796
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=data_892&fid=312001007520
+
+> XD104 嘉慶間刋本
+
 ## 博物學初步講義 by 杜—杜
 1st edn: 民國元年十二月, ie 1913
 
