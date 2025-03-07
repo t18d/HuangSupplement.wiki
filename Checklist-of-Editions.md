@@ -91,6 +91,16 @@ https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%
 
 https://annas-archive.org/md5/e6e5a49c033d26111d8ed15607502592
 
+## 敦煌
+### Pelliot chinois
+https://idp.bl.uk/references/PelliotChinois_I/  
+https://idp.bl.uk/references/PelliotChinois_II/  
+https://idp.bl.uk/references/PelliotChinois_III/  
+https://idp.bl.uk/references/PelliotChinois_IV/  
+https://idp.bl.uk/references/PelliotChinois_V/
+
+For IV and V, the dating of the editors is followed. For the other volumes, the dating in _Tunhuang hsüeh ta tz’u tien_ is used.
+
 ## 俄漢合璧字彙 by Попов
 https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ?hl=en
 
@@ -339,16 +349,6 @@ See [《天主實錄》各版本情況及創作源流淺析](https://journal.ipm
 ## 桐城吳先生全書 (1904–?1928)
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
-
-## Tunhuang manuscripts
-### Pelliot chinois
-https://idp.bl.uk/references/PelliotChinois_I/  
-https://idp.bl.uk/references/PelliotChinois_II/  
-https://idp.bl.uk/references/PelliotChinois_III/  
-https://idp.bl.uk/references/PelliotChinois_IV/  
-https://idp.bl.uk/references/PelliotChinois_V/
-
-For IV and V, the dating of the editors is followed. For the other volumes, the dating in _Tunhuang hsüeh ta tz’u tien_ is used.
 
 ## 萬國葯方 by Hunter (1890)
 https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
