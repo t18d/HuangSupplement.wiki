@@ -267,6 +267,13 @@ Translation: 1981
 ## 潛龍馬再興七姑傳
 古本小說集成：萬曆刋本
 
+## 潛研堂文集
+Preface dated 嘉慶十一年九月, ie 1806
+
+https://commons.m.wikimedia.org/wiki/Category:1806_books_from_China
+
+> A03226: editio princeps
+
 ## 清六通 (ca 1789)
 ie, 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
 
