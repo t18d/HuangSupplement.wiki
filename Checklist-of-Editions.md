@@ -45,6 +45,12 @@ https://archive.org/details/chineseenglishdi03gile
 ## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
+## 初使泰西紀
+Completion: c1870  
+Publication: 光緒丁丑鐫, ie c1877
+
+https://books.google.com/books/about/%E5%88%9D%E4%BD%BF%E6%B3%B0%E8%A5%BF%E7%B4%80.html?id=UaopAAAAYAAJ
+
 ## 重訂直音篇 by 章黼
 Preface dated 成化十三年臘月, ie 1478
 
