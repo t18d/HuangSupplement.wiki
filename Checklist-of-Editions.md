@@ -249,6 +249,20 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 ## _New terms for new ideas: A study of the Chinese newspaper_ by Mateer (1913)
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
+## 歐陽脩
+Ou-yang himself wrote 脩.
+
+https://annas-archive.org/md5/c7dfdd0ac2b12e8410e4ebde3956b67e  
+https://annas-archive.org/md5/b65a5f727f36ba6dbb7d1d463c067c20
+
+> 5239 居士集紹興衢州刋本: a1162
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ee9470db0d8748e89613595c51e940f0fDQzMTI20.PdF3SCzkSfmXFIzDokjfmqg6FZ5My79Jk1jLLx0cG5c_&page=&whereString=&sourceWhereString=&SourceID=0&HasImage=
+
+> 10104 廬陵歐陽先生文集南宋前期(?)建刊本
+
+See [宋刊本《廬陵歐陽先生文集》考論](http://www.cl.ntu.edu.tw/uploads/root/%E4%B8%AD%E5%9C%8B%E6%96%87%E5%AD%B8%E7%A0%94%E7%A9%B6/52-2.pdf).
+
 ## 平播全書
 Preface dated 萬曆辛丑孟秋, ie 1601
 
