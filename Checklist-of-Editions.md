@@ -384,6 +384,12 @@ Published in Tokyo on 光緒二十九年七月十日, ie 1903-9-1
 
 https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%E8%A5%BF%E5%AD%B8%E6%A1%88.djvu&page=283
 
+## 陶潜
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=data_892&fid=412004001057
+
+> 09619 詩一卷雜文一卷紹熙三年曾集刻本, ie c1192
+
 ## 天主實錄 by Ruggieri
 Preface dated 萬曆甲申八月望後三日, ie 1584-9-21
 
