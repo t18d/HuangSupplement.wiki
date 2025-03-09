@@ -383,6 +383,16 @@ https://annas-archive.org/md5/8f4480745bd05a9e8dd8ba200a6b7c97
 
 > 07347 宋刻宋元明遞修本, aka 三朝本: c1531
 
+https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/NLC/%E6%95%B8%E5%AD%97%E5%8F%A4%E7%B1%8D/14
+
+> A02173 毛氏汲古閣順治十三年修補本, ie c1656
+
+https://catalog.hathitrust.org/Record/100057430
+
+> 同治十一年十月金陵書局本, ie 1872
+
+See further「《宋書》校釋」.
+
 Su Hsiao-hua was right when he wrote:
 
 > 比較理想的底本，應該是用台北和國圖的宋刻宋元遞修本配補，不足的部分以國圖藏三朝本補齊。《宋書》的修訂本在版本使用方面還是留下了較大的提升空間。
