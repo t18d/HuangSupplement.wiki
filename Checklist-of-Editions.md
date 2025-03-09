@@ -33,7 +33,12 @@ https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&j
 
 ## _Chinese and English Dictionary_ by Medhurst
 https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en
+
+> i: 1842
+
 https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en
+
+> ii: 1843
 
 ## _A Chinese-English Dictionary_ by Giles
 https://archive.org/embed/chineseenglishdi01gile  
@@ -78,7 +83,7 @@ For other versions, see 「《崇禎曆書》存本考」.
 ## 大有妙經
 正統道藏: Ming
 
-## 德英華文科學字典 by Wilhelm
+## 德英華文科學字典 (1911) by Wilhelm
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 
 ## _A Dictionary of the Chinese Language_ by Morrison
@@ -186,7 +191,7 @@ Dates are approximate because each edition saw multiple revised printings; see  
 ## 海國聞見錄 by 陳倫炯
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
 
-## _Hand Book of New Terms and Newspaper Chinese_ by Mateer (1917)
+## _Hand Book of New Terms and Newspaper Chinese_ (1917) by Mateer
 https://catalog.hathitrust.org/Record/001194337
 
 ## 漢隸字源 by 婁機
@@ -262,7 +267,7 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 
 ## 類篇（1067）
 
-## _New terms for new ideas: A study of the Chinese newspaper_ by Mateer (1913)
+## _New terms for new ideas: A study of the Chinese newspaper_ (1913) by Mateer
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
 ## 歐陽脩
@@ -307,7 +312,7 @@ https://commons.m.wikimedia.org/wiki/Category:1806_books_from_China
 ## 清六通 (ca 1789)
 ie, 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
 
-The dating of「中國史學史資料辨析五則」, p. 114, is used.
+See「中國史學史資料辨析五則」114.
 
 ## 日本國志 by 黃遵憲
 https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
@@ -417,7 +422,7 @@ See [《天主實錄》各版本情況及創作源流淺析](https://journal.ipm
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
 
-## 萬國葯方 by Hunter (1890)
+## 萬國葯方 (1890) by Hunter
 https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
 
 ## 王雲五大辭典 (1930)
@@ -513,8 +518,10 @@ See「《庸言》雜誌研究」.
 ## 語絲 (1924–30)
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
-## 語言自邇集 by Wade (1867)
+## 語言自邇集 by Wade
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
+
+> 1st edn, 1867
 
 ## 玉篇
 ### 原本
@@ -544,7 +551,7 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3ANCPSSD-71020365_%E6%BE%
 ## 珍珠舶
 古本小說集成：清鈔本
 
-## 正字通 by 廖文英（1671）
+## 正字通 (1671) by 廖文英
 q.v. [字彙辯](#%E5%AD%97%E5%BD%99%E8%BE%AF1627)
 
 ## 植物學 by Williamson–Li–Edkins
@@ -566,9 +573,9 @@ https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 
 > 1st edn, 1868 + 2nd edn, 1875
 
-## 字彙 by 梅膺祚（1615）
+## 字彙 (1615) by 梅膺祚
 
-## 字彙辯 by 張自烈（1627）
+## 字彙辯 (1627) by 張自烈
 
 ## 字彙補 by 吳任臣
 Preface dated 康熙五年上巳日, ie 1666-4-6
