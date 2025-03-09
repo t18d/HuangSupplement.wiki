@@ -479,6 +479,10 @@ Publication: 光緒二十九年七月, ie 1903
 
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
 
+## 新民叢報 (1902–7)
+
+https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%B1
+
 ## 一層樓
 Composition: c1865  
 Editio princeps: 1938  
