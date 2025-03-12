@@ -507,6 +507,10 @@ Translation: 1963
 
 —「尹湛納希小說傳播研究」
 
+## 英國文語凡例傳 (1823) by Morrison
+
+https://books.google.com/books/about/Grammar_of_the_English_Language.html?id=zUJxqhLiYcEC
+
 ## 英華萃林韻府 (1972) by Doolittle
 
 https://www.google.com/books/edition/A_Vocabulary_and_Hand_book_of_the_Chines/Dia8_N6T3BIC?hl=en
