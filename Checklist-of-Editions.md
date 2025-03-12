@@ -94,7 +94,7 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAA
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
 
 ## 狄公案
-q.v. 武則天四大奇案
+q.v. [武則天四大奇案](#武則天四大奇案)
 
 ## 東塾集
 梁–陳刋本：光緒十二年, ie c1886  
