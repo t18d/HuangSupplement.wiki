@@ -93,6 +93,9 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS3
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
 
+## 狄公案
+q.v. 武則天四大奇案
+
 ## 東塾集
 梁–陳刋本：光緒十二年, ie c1886  
 菊坡精舍刋本：光緒十八年, ie c1892
@@ -472,6 +475,9 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZJLib-6284d02ed8147868cc5
 
 ## 五經文字
 Preface dated 大歷十一年六月七日, ie 776-6-27
+
+## 武則天四大奇案
+Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
 
 ## 物理小識 by 方以智
 https://www.shidianguji.com/en/book/SK1915/
