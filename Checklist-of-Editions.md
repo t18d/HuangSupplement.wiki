@@ -146,6 +146,12 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
+## 古今情海
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_511&fid=023031404020243
+
+> 民國四年十二月初版
+
 ## 灌園集
 Composition: a1086  
 Compilation: 紹興壬戌, ie a1142
