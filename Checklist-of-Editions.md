@@ -22,7 +22,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 > XD104 嘉慶間刋本
 
 ## 博物學初步講義 by 杜—杜
-1st edn: 民國元年十二月, ie 1913
+1st edn: 民國元年十二月, ie 1912
 
 https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&jump=list
 
@@ -150,7 +150,7 @@ https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_511&fid=023031404020243
 
-> 民國四年十二月初版
+> 民國四年十二月初版, ie 1915
 
 ## 灌園集
 Composition: a1086  
@@ -485,7 +485,7 @@ Preface dated 大歷十一年六月七日, ie 776-6-27
 ## 武則天四大奇案
 Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
 
-## 物理小識 by 方以智
+## 物理小識 (1664) by 方以智
 https://www.shidianguji.com/en/book/SK1915/
 
 ## 現代漢語詞典
@@ -531,7 +531,7 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 
 > searchable by lemma
 
-## 英華大辭典 by 顏惠慶
+## 英華大辭典 (1908) by 顏惠慶
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
 ## 英華韵府歷階 by Williams
@@ -551,7 +551,7 @@ Preface dated July, 1910
 
 https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 
-> 民國元年八月二十五日再版, ie 1912-10-5
+> 民國元年八月二十五日再版, ie 1912
 
 ## 英語集全 by 唐廷樞
 https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
