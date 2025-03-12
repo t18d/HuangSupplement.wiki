@@ -438,6 +438,17 @@ https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQ
 ## 王雲五大辭典 (1930)
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
+## 溫病條辨 by 吳瑭 (style 鞠通)
+Composition: a1811
+
+https://annas-archive.org/md5/94ee75a2aa74850fd50807a62a09f470
+
+> 1st edn: 嘉慶癸酉年鐫問心堂藏版, ie c1813
+
+Rev. edn: 道光十六年八月, ie 1836
+
+See 「《溫病條辨》著成年代考」.
+
 ## 文選
 Compilation: a528
 
