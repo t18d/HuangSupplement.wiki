@@ -507,8 +507,19 @@ Translation: 1963
 
 —「尹湛納希小說傳播研究」
 
-## 英華萃林韻府 by Doolittle
+## 英華萃林韻府 (1972) by Doolittle
+
+https://www.google.com/books/edition/A_Vocabulary_and_Hand_book_of_the_Chines/Dia8_N6T3BIC?hl=en
+
+> i: Part I
+
+https://www.google.com/books/edition/Ying_Hua_Cui_Lin_Yun_Fu/JSE_d75PSCcC?hl=en
+
+> ii: Parts II & III
+
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
+
+> searchable by lemma
 
 ## 英華大辭典 by 顏惠慶
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
