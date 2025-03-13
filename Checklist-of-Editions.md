@@ -152,6 +152,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_
 
 > 民國四年十二月初版, ie 1915
 
+Not to be confused with the 1994 colloquial paraphrase, cited unwittingly in some studies as a Republican source.
+
 ## 灌園集
 Composition: a1086  
 Compilation: 紹興壬戌, ie a1142
