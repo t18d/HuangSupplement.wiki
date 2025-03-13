@@ -278,6 +278,13 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 
 ## 類篇（1067）
 
+## 吏學指南
+Composition: 大德五年 (四庫總目), ie c1301
+
+https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000601_%E5%90%8F%E5%AD%B8%E6%8C%87%E5%8D%97_%E4%BA%8C%E5%86%8A_%E5%85%83%E5%BE%90%E5%85%83%E7%91%9E%E6%92%B0_%E5%85%83%E5%88%BB%E6%9C%AC.pdf
+
+> 2194 元德安府穆虎彬刻本
+
 ## _New terms for new ideas: A study of the Chinese newspaper_ (1913) by Mateer
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
