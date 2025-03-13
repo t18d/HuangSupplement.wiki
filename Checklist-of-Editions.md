@@ -148,11 +148,12 @@ https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ
 
 ## 古今情海
 
-http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_511&fid=023031404020243
+http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_511&fid=023031404020243  
+https://annas-archive.org/md5/68e89dad8f542777e9bc57195fe7b9b6
 
 > 民國四年十二月初版, ie 1915
 
-Not to be confused with the 1994 colloquial paraphrase, cited unwittingly in some studies as a Republican source.
+Not to be confused with the [1994 colloquial paraphrase](https://annas-archive.org/md5/06a46583700334f8b977aaa31a15a67a), cited unwittingly in some studies as a Republican source.
 
 ## 灌園集
 Composition: a1086  
@@ -334,6 +335,12 @@ See「中國史學史資料辨析五則」114.
 
 ## 日本國志 by 黃遵憲
 https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
+
+## 三國志平話
+
+https://annas-archive.org/md5/3704aa7166512b7b17de4089a1314fb1
+
+> 至治新刋, ie a1323
 
 ## 商務書館華英音韻字典集成
 https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ?hl=en&gl=US
