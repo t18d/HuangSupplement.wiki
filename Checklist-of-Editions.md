@@ -146,6 +146,16 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
+## A Grammar of the Chinese Colloquial Language by Edkins
+
+https://books.google.com/books?id=kRpEAQAAMAAJ
+
+> 1st edn, 1857
+
+https://books.google.com/books?id=Ka0yXAH5vowC
+
+> 2nd edn, 1864
+
 ## 古今情海
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_511&fid=023031404020243  
@@ -550,7 +560,7 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 ## 英華大辭典 (1908) by 顏惠慶
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
-## 英華韵府歷階 by Williams
+## 英華韵府歷階 (1844) by Williams
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 
 ## 英華字典 by Lobscheid
