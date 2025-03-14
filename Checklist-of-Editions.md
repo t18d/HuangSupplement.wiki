@@ -456,7 +456,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 
 > 09619 詩一卷雜文一卷紹熙三年曾集刻本, ie c1192
 
-## 天主實錄 by Ruggieri
+## 天主實錄
+By Ruggieri  
 Preface dated 萬曆甲申八月望後三日, ie 1584-9-21
 
 https://archive.org/stream/JSI189/JS-I-189#page/n0/mode/1up
@@ -682,3 +683,10 @@ Preface dated 康熙五年上巳日, ie 1666-4-6
 
 ## 自由書 by 梁啟超
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
+
+## 祖傳天主十誡
+1st edn: 1583
+
+https://archive.org/details/JSI189/page/n81/mode/2up
+
+> as part of [天主實錄](#天主實錄): c1584
