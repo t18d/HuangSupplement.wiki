@@ -375,6 +375,17 @@ For different versions of the map, see most recently [奧地利藏《坤輿萬�
 ## 類篇
 Publication: 1067
 
+## Lettre de Sixte V au Maître de l'Empire des Ming
+By Ricci
+
+Composition: a1590
+
+https://gallica.bnf.fr/ark:/12148/btv1b9006250r
+
+> Chinois 1320
+
+See further『神父的新裝』, 1–10.
+
 ## 吏學指南
 Composition: 大德五年 (四庫總目), ie c1301
 
