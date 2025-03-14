@@ -279,8 +279,10 @@ By 陳倫炯
 
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
 
-## _Hand Book of New Terms and Newspaper Chinese_ (1917)
+## _Hand Book of New Terms and Newspaper Chinese_
 By Mateer
+
+Publication: 1917
 
 https://catalog.hathitrust.org/Record/001194337
 
@@ -376,8 +378,10 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000601_%E5%90%8F%E5%A
 
 > 2194 元德安府穆虎彬刻本
 
-## _New terms for new ideas: A study of the Chinese newspaper_ (1913)
+## _New terms for new ideas: A study of the Chinese newspaper_
 By Mateer
+
+Publication: 1913
 
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
