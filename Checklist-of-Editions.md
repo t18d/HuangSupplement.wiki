@@ -57,9 +57,10 @@ https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
 
-## _Chinese Poems_ (1582–8)
+## _Chinese Poems_
 By Ruggieri
 
+Composition: 1582–8
 
 https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up
 
@@ -69,7 +70,9 @@ https://annas-archive.org/scidb/10.2307/40726971
 
 > editio princeps
 
-## _Chinese Repository_ (1832–51)
+## _Chinese Repository_
+Publication: 1832–51
+
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
 ## 初使泰西紀
@@ -107,8 +110,10 @@ For other versions, see 「《崇禎曆書》存本考」.
 ## 大有妙經
 正統道藏: Ming
 
-## 德英華文科學字典 (1911)
+## 德英華文科學字典
 By Wilhelm
+
+1st edn: 1911
 
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 
@@ -116,10 +121,24 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 By Morrison
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US
+
+> i/i: 1815
+
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US
+
+> i/ii: 1822
+
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US
+
+> ii/i: 1819
+
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en
+
+> ii/ii: 1822
+
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
+
+> iii: 1822
 
 ## 狄公案
 q.v. [武則天四大奇案](#武則天四大奇案)
