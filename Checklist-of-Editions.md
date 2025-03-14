@@ -346,6 +346,13 @@ See「中國史學史資料辨析五則」114.
 ## 日本國志 by 黃遵憲
 https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
 
+## Ruggieri, Chinese Poems
+
+https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up  
+https://annas-archive.org/scidb/10.2307/40726971
+
+> Jap. Sin. II-159
+
 ## 三國志平話
 
 https://annas-archive.org/md5/3704aa7166512b7b17de4089a1314fb1
