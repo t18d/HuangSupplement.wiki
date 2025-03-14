@@ -1,4 +1,6 @@
-## 澳門記略 by 印–张
+## 澳門記略
+By 印–张
+
 Preface dated 乾隆十六年七夕, ie 1751-8-27
 
 https://www.shuge.org/view/aomen_ji_lve/  
@@ -6,7 +8,9 @@ https://books.google.com/books?id=cNhxjiU7yxMC
 
 See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b000771).
 
-## 百尺梧桐閣集 by 汪懋麟
+## 百尺梧桐閣集
+By 汪懋麟
+
 
 ### 遺稿詩十卷
 
@@ -21,7 +25,9 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 
 > XD104 嘉慶間刋本
 
-## 博物學初步講義 by 杜—杜
+## 博物學初步講義
+By 杜—杜
+
 1st edn: 民國元年十二月, ie 1912
 
 https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&jump=list
@@ -31,7 +37,9 @@ https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&j
 ## 插增田虎王慶忠義水滸傳
 古本小說集成：萬曆二十二年（1594）前
 
-## _Chinese and English Dictionary_ by Medhurst
+## _Chinese and English Dictionary_
+By Medhurst
+
 https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en
 
 > i: 1842
@@ -40,14 +48,18 @@ https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 
 > ii: 1843
 
-## _A Chinese-English Dictionary_ by Giles
+## _A Chinese-English Dictionary_
+By Giles
+
 https://archive.org/embed/chineseenglishdi01gile  
 https://archive.org/details/chineseenglishdi02gile  
 https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
 
-## _Chinese Poems_ (1582–8) by Ruggieri
+## _Chinese Poems_ (1582–8)
+By Ruggieri
+
 
 https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up
 
@@ -66,7 +78,9 @@ Publication: 光緒丁丑鐫, ie c1877
 
 https://books.google.com/books/about/%E5%88%9D%E4%BD%BF%E6%B3%B0%E8%A5%BF%E7%B4%80.html?id=UaopAAAAYAAJ
 
-## 重訂直音篇 by 章黼
+## 重訂直音篇
+By 章黼
+
 Preface dated 成化十三年臘月, ie 1478
 
 https://commons.m.wikimedia.org/wiki/Category:%E9%87%8D%E8%A8%82%E7%9B%B4%E9%9F%B3%E7%AF%87
@@ -93,10 +107,14 @@ For other versions, see 「《崇禎曆書》存本考」.
 ## 大有妙經
 正統道藏: Ming
 
-## 德英華文科學字典 (1911) by Wilhelm
+## 德英華文科學字典 (1911)
+By Wilhelm
+
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 
-## _A Dictionary of the Chinese Language_ by Morrison
+## _A Dictionary of the Chinese Language_
+By Morrison
+
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US
@@ -142,21 +160,29 @@ https://idp.bl.uk/references/PelliotChinois_V/
 
 For IV and V, the dating of the editors is followed. For the other volumes, the dating in _Tunhuang hsüeh ta tz’u tien_ is used.
 
-## 俄漢合璧字彙 by Попов
+## 俄漢合璧字彙
+By Попов
+
 https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ?hl=en
 
 > 1st edn, 1879
 
-## 俄漢合璧増補字彙 by Попов
+## 俄漢合璧増補字彙
+By Попов
+
 https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?hl=en
 
 > 2nd edn, 1896
 
-## _English and Chinese Dictionary_ by Medhurst
+## _English and Chinese Dictionary_
+By Medhurst
+
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
-## _A Grammar of the Chinese Colloquial Language_ by Edkins
+## _A Grammar of the Chinese Colloquial Language_
+By Edkins
+
 
 https://books.google.com/books?id=kRpEAQAAMAAJ
 
@@ -195,7 +221,9 @@ https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9
 ## 國語辭典 (1947)
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
-## 海國圖志 by 林–魏
+## 海國圖志
+By 林–魏
+
 First preface dated 道光二十有二載嘉平月, ie 1843-1, but Wei was getting ahead of himself; see [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4.
 
 In a letter dated 1843-3-20, Wei wrote: ‘托空言以徵往事，遂成聖武記十四卷、海國圖志十五卷，先刊成一種，呈請誨正，餘俟秋冬續刊再寄。’
@@ -220,13 +248,19 @@ https://www.shuge.org/meet/topic/19484/#:~:text=一百卷
 
 Dates are approximate because each edition saw multiple revised printings; see  [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229.
 
-## 海國聞見錄 by 陳倫炯
+## 海國聞見錄
+By 陳倫炯
+
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
 
-## _Hand Book of New Terms and Newspaper Chinese_ (1917) by Mateer
+## _Hand Book of New Terms and Newspaper Chinese_ (1917)
+By Mateer
+
 https://catalog.hathitrust.org/Record/001194337
 
-## 漢隸字源 by 婁機
+## 漢隸字源
+By 婁機
+
 Preface dated 慶元三年十二月朔旦, ie 1198-1-9
 
 https://commons.m.wikimedia.org/wiki/File:NCL-00988_%E6%BC%A2%E9%9A%B8%E5%AD%97%E6%BA%90.pdf
@@ -258,11 +292,15 @@ https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 ## 校改國音字典 (1924)
 https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
 
-## 戒庵老人漫筆 by 李詡
+## 戒庵老人漫筆
+By 李詡
+
 正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7  
 小字：順治五年（1648）
 
-## 金石文字辨異 by 邢澍
+## 金石文字辨異
+By 邢澍
+
 Postface dated 嘉慶十五年五月端節前一日, ie 1810-6-5
 
 https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%97%E8%BE%A8%E7%95%B0
@@ -274,7 +312,9 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%
 古本小說集成：文光堂本
 
 ## 京本通俗小說
-Forged by Miao Ch’üan-sun?
+Forged
+By Miao Ch’üan-sun?
+
 
 ## 九雲夢
 古本小說集成：嘉慶八年（1803/4）高麗刋本
@@ -292,7 +332,9 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%BF%AB%E9%9B%AA%E5%A0%82%E9%9B%
 
 > CADAL02064711–02064743 萬曆四十四年黃汝亨朱之蕃刻本: c1616
 
-## 坤輿萬國全圖 by Ricci
+## 坤輿萬國全圖
+By Ricci
+
 https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg
 
 > 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
@@ -306,7 +348,9 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000601_%E5%90%8F%E5%A
 
 > 2194 元德安府穆虎彬刻本
 
-## _New terms for new ideas: A study of the Chinese newspaper_ (1913) by Mateer
+## _New terms for new ideas: A study of the Chinese newspaper_ (1913)
+By Mateer
+
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
 
 ## 歐陽脩
@@ -353,7 +397,9 @@ ie, 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝�
 
 See「中國史學史資料辨析五則」114.
 
-## 日本國志 by 黃遵憲
+## 日本國志
+By 黃遵憲
+
 https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
 
 ## 三國志平話
@@ -406,7 +452,9 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89
 
 —[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX)
 
-## 四洲志 by 林則徐 et al.
+## 四洲志
+By 林則徐 et al.
+
 Composition: 道光二十一年前, ie a1841  
 Publication: q.v. 海國圖志
 
@@ -444,7 +492,9 @@ Su Hsiao-hua was right when he wrote:
 
 —「從校勘記考南北朝七史的版本系統」
 
-## 泰西學案 by 王闌
+## 泰西學案
+By 王闌
+
 Preface dated 陽曆八月 in Tokyo  
 Published in Tokyo on 光緒二十九年七月十日, ie 1903-9-1
 
@@ -478,13 +528,17 @@ See [《天主實錄》各版本情況及創作源流淺析](https://journal.ipm
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
 
-## 萬國葯方 (1890) by Hunter
+## 萬國葯方 (1890)
+By Hunter
+
 https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
 
 ## 王雲五大辭典 (1930)
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
-## 溫病條辨 by 吳瑭 (style 鞠通)
+## 溫病條辨
+By 吳瑭 (style 鞠通)
+
 Composition: a1811
 
 https://annas-archive.org/md5/94ee75a2aa74850fd50807a62a09f470
@@ -508,7 +562,9 @@ https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
 9647: https://annas-archive.org/md5/d0f7830f9b5b8beccd4f55554b10096d
 > 淳熙八年（1181）尤刻本
 
-## 五經蠡測 by 蒋悌生
+## 五經蠡測
+By 蒋悌生
+
 Preface dated 洪武庚戌八月甲子, ie 1370-8-29
 
 https://commons.m.wikimedia.org/wiki/Category:%E4%BA%94%E7%B6%93%E8%A0%A1%E6%B8%AC  
@@ -522,7 +578,9 @@ Preface dated 大歷十一年六月七日, ie 776-6-27
 ## 武則天四大奇案
 Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
 
-## 物理小識 (1664) by 方以智
+## 物理小識 (1664)
+By 方以智
+
 https://www.shidianguji.com/en/book/SK1915/
 
 ## 現代漢語詞典
@@ -534,7 +592,9 @@ https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
 
 > 1st edn, 1978
 
-## 新爾雅 by 汪–葉
+## 新爾雅
+By 汪–葉
+
 Publication: 光緒二十九年七月, ie 1903
 
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
@@ -550,11 +610,15 @@ Translation: 1963
 
 —「尹湛納希小說傳播研究」
 
-## 英國文語凡例傳 (1823) by Morrison
+## 英國文語凡例傳 (1823)
+By Morrison
+
 
 https://books.google.com/books/about/Grammar_of_the_English_Language.html?id=zUJxqhLiYcEC
 
-## 英華萃林韻府 (1972) by Doolittle
+## 英華萃林韻府 (1972)
+By Doolittle
+
 
 https://www.google.com/books/edition/A_Vocabulary_and_Hand_book_of_the_Chines/Dia8_N6T3BIC?hl=en
 
@@ -566,21 +630,31 @@ https://www.google.com/books/edition/Ying_Hua_Cui_Lin_Yun_Fu/JSE_d75PSCcC?hl=en
 
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 
-> searchable by lemma
+> searchable
+By lemma
 
-## 英華大辭典 (1908) by 顏惠慶
+
+## 英華大辭典 (1908)
+By 顏惠慶
+
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
-## 英華韵府歷階 (1844) by Williams
+## 英華韵府歷階 (1844)
+By Williams
+
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 
-## 英華字典 by Lobscheid
+## 英華字典
+By Lobscheid
+
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ?hl=en
 https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC?hl=en&gl=US
 https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en
 https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en
 
-## 英吉利文話之凡例 by Morrison
+## 英吉利文話之凡例
+By Morrison
+
 https://commons.m.wikimedia.org/w/index.php?title=File:NDL2558134_%E8%8B%B1%E5%90%89%E5%88%A9%E6%96%87%E8%A9%B1%E4%B9%8B%E5%87%A1%E4%BE%8B_2%E5%B7%BB.(1).pdf
 
 ## 英文書翰鑰
@@ -590,7 +664,9 @@ https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 
 > 民國元年八月二十五日再版, ie 1912
 
-## 英語集全 by 唐廷樞
+## 英語集全
+By 唐廷樞
+
 https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
 
 ## 庸言 (1912–14)
@@ -607,7 +683,9 @@ See「《庸言》雜誌研究」.
 ## 語絲 (1924–30)
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
-## 語言自邇集 by Wade
+## 語言自邇集
+By Wade
+
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
 
 > 1st edn, 1867
@@ -636,7 +714,9 @@ Sung and Tu (2022) wrote
 
 See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及“三十種”的分類和分期」.
 
-## 遠西奇器圖說錄最 by Schreck–王徵
+## 遠西奇器圖說錄最
+By Schreck–王徵
+
 > 又稱“惠世奇器圖說錄最”、“奇器圖說錄最”
 
 > 第一部分，《遠西奇器圖說錄最》，三卷，王氏和鄧氏合著 ；
@@ -649,10 +729,14 @@ See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及
 ## 珍珠舶
 古本小說集成：清鈔本
 
-## 正字通 (1671) by 廖文英
+## 正字通 (1671)
+By 廖文英
+
 q.v. [字彙辯](#%E5%AD%97%E5%BD%99%E8%BE%AF1627)
 
-## 植物學 by Williamson–Li–Edkins
+## 植物學
+By Williamson–Li–Edkins
+
 Composition: 咸豐丁巳季秋開雕, ie 1857  
 Publication: 咸豐八年二月五日, ie 1858-3-19
 
@@ -660,28 +744,42 @@ https://www.wul.waseda.ac.jp/kotenseki/html/i13/i13_00871/index.html
 
 See「晚清《植物學》一書的外文原本問題」& most recently『晚清植物學譯介及其科學文化意義研究』.
 
-## 智環啟蒙塾課: 初步 by James Legge
+## 智環啟蒙塾課: 初步
+By James Legge
+
 https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
 
 ## 中學生理衛生教科書 (1906)
 https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
 
-## 字典集成 by 鄺其照
+## 字典集成
+By 鄺其照
+
 https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 
 > 1st edn, 1868 + 2nd edn, 1875
 
-## 字彙 (1615) by 梅膺祚
+## 字彙 (1615)
+By 梅膺祚
 
-## 字彙辯 (1627) by 張自烈
 
-## 字彙補 by 吳任臣
+## 字彙辯 (1627)
+By 張自烈
+
+
+## 字彙補
+By 吳任臣
+
 Preface dated 康熙五年上巳日, ie 1666-4-6
 
-## 字鑑 by 李文仲
+## 字鑑
+By 李文仲
+
 元至治間, ie 1321–3
 
-## 自由書 by 梁啟超
+## 自由書
+By 梁啟超
+
 https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
 
 ## 祖傳天主十誡
