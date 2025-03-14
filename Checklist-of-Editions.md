@@ -47,7 +47,7 @@ https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
 
-## Chinese Poems (1582–8) by Ruggieri
+## _Chinese Poems_ (1582–8) by Ruggieri
 
 https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up
 
@@ -156,7 +156,7 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
-## A Grammar of the Chinese Colloquial Language by Edkins
+## _A Grammar of the Chinese Colloquial Language_ by Edkins
 
 https://books.google.com/books?id=kRpEAQAAMAAJ
 
