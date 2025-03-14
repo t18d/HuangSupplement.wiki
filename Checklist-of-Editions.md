@@ -557,7 +557,8 @@ Dudink (2002) [wrote](https://lirias.kuleuven.be/retrieve/459198)
 > Barb.Or. 132.1 is not earlier than roughly the 1660s
 
 ## 天主實錄
-By Ruggieri  
+By Ruggieri
+
 Preface dated 萬曆甲申八月望後三日, ie 1584-9-21
 
 https://archive.org/stream/JSI189/JS-I-189#page/n0/mode/1up
