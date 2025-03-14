@@ -47,6 +47,16 @@ https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
 
+## Chinese Poems (1582–8) by Ruggieri
+
+https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up
+
+> Jap. Sin. II-159
+
+https://annas-archive.org/scidb/10.2307/40726971
+
+> editio princeps
+
 ## _Chinese Repository_ (1832–51)
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
@@ -345,16 +355,6 @@ See「中國史學史資料辨析五則」114.
 
 ## 日本國志 by 黃遵憲
 https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
-
-## Ruggieri, Chinese Poems (1582–8)
-
-https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up
-
-> Jap. Sin. II-159
-
-https://annas-archive.org/scidb/10.2307/40726971
-
-> editio princeps
 
 ## 三國志平話
 
