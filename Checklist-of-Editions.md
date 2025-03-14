@@ -545,6 +545,17 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 
 > 09619 詩一卷雜文一卷紹熙三年曾集刻本, ie c1192
 
+## 天主教要
+By Ricci
+
+1st edn: 1605
+
+> at Archivio Storico de Propaganda Fide, unpublished
+
+Dudink (2002) [wrote](https://lirias.kuleuven.be/retrieve/459198)
+
+> Barb.Or. 132.1 is not earlier than roughly the 1660s
+
 ## 天主實錄
 By Ruggieri  
 Preface dated 萬曆甲申八月望後三日, ie 1584-9-21
