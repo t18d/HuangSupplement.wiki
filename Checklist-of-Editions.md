@@ -11,7 +11,6 @@ See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b
 ## 百尺梧桐閣集
 By 汪懋麟
 
-
 ### 遺稿詩十卷
 
 https://commons.m.wikimedia.org/w/index.php?title=File%3AHarvard_drs_51814296_%E7%99%BE%E5%B0%BA%E6%A2%A7%E6%A1%90%E9%96%A3%E9%9B%86_v.8_%E9%81%BA%E7%A8%BF.pdf
@@ -197,11 +196,15 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?
 By Medhurst
 
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
+
+> i: 1847
+
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
+
+> ii: 1848
 
 ## _A Grammar of the Chinese Colloquial Language_
 By Edkins
-
 
 https://books.google.com/books?id=kRpEAQAAMAAJ
 
@@ -234,10 +237,14 @@ See further「呂南公研究」.
 成書：1007  
 定名『大宋重修廣韻』：1008
 
-## 國音常用字彙 (1932)
+## 國音常用字彙
+Publication: 1932
+
 https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9F%B3%E5%B8%B8%E7%94%A8%E5%AD%97%E5%BD%99.pdf
 
-## 國語辭典 (1947)
+## 國語辭典
+Publication: 1947
+
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
 ## 海國圖志
@@ -308,7 +315,9 @@ https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 成書：1039  
 顧氏補刊本：嘉慶十九年（1814）
 
-## 校改國音字典 (1924)
+## 校改國音字典
+Publication: 1924
+
 https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
 
 ## 戒庵老人漫筆
@@ -331,18 +340,17 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%
 古本小說集成：文光堂本
 
 ## 京本通俗小說
-Forged
-By Miao Ch’üan-sun?
-
+Forged by Miao Ch’üan-sun?
 
 ## 九雲夢
-古本小說集成：嘉慶八年（1803/4）高麗刋本
+古本小說集成：嘉慶八年高麗刋本, ie c1803
 
-## 国民之友 (1887–1898)
+## 国民之友
+Publication: 1887–98
 
 https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=kokuminnotomo
 
-> 1887–1895
+> 1887–95
 
 ## 快雪堂集
 See「馮夢禎年譜及詩文繫年」in [馮夢禎研究](http://ir.lib.scu.edu.tw:8080/bitstream/987654321/11729/1/104SCU00045015-001.pdf) for dating of individual writings.
@@ -358,7 +366,8 @@ https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD
 
 > 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
 
-## 類篇（1067）
+## 類篇
+Publication: 1067
 
 ## 吏學指南
 Composition: 大德五年 (四庫總目), ie c1301
@@ -411,15 +420,18 @@ https://commons.m.wikimedia.org/wiki/Category:1806_books_from_China
 
 > A03226: editio princeps
 
-## 清六通 (ca 1789)
+## 清六通
 ie, 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
+
+Composition: c1789
 
 See「中國史學史資料辨析五則」114.
 
 ## 日本國志
 By 黃遵憲
 
-https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
+Composition: 1887  
+Publication: 1895
 
 ## 三國志平話
 
@@ -543,16 +555,23 @@ https://archive.org/stream/JapSin-1-54/Js1-54-web#page/n0/mode/1up
 
 See [《天主實錄》各版本情況及創作源流淺析](https://journal.ipm.edu.mo/images/journal_c/2016_4/201604-081-090.pdf).
 
-## 桐城吳先生全書 (1904–?1928)
+## 桐城吳先生全書
+Publication: 1904–?1928
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
 
-## 萬國葯方 (1890)
+## 萬國葯方
 By Hunter
+
+Publication: 1890
 
 https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
 
-## 王雲五大辭典 (1930)
+> reprint, 1915
+
+## 王雲五大辭典
+Publication: 1930
+
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
 ## 溫病條辨
@@ -597,10 +616,10 @@ Preface dated 大歷十一年六月七日, ie 776-6-27
 ## 武則天四大奇案
 Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
 
-## 物理小識 (1664)
+## 物理小識
 By 方以智
 
-https://www.shidianguji.com/en/book/SK1915/
+Publication: 1664
 
 ## 現代漢語詞典
 https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1
@@ -618,7 +637,8 @@ Publication: 光緒二十九年七月, ie 1903
 
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
 
-## 新民叢報 (1902–7)
+## 新民叢報
+Publication: 1902–7
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%B1
 
@@ -629,15 +649,17 @@ Translation: 1963
 
 —「尹湛納希小說傳播研究」
 
-## 英國文語凡例傳 (1823)
+## 英國文語凡例傳
 By Morrison
 
+Publication: 1823
 
 https://books.google.com/books/about/Grammar_of_the_English_Language.html?id=zUJxqhLiYcEC
 
-## 英華萃林韻府 (1972)
+## 英華萃林韻府
 By Doolittle
 
+Publication: 1972
 
 https://www.google.com/books/edition/A_Vocabulary_and_Hand_book_of_the_Chines/Dia8_N6T3BIC?hl=en
 
@@ -649,30 +671,45 @@ https://www.google.com/books/edition/Ying_Hua_Cui_Lin_Yun_Fu/JSE_d75PSCcC?hl=en
 
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 
-> searchable
-By lemma
+> searchable by lemma
 
-
-## 英華大辭典 (1908)
+## 英華大辭典
 By 顏惠慶
 
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
-## 英華韵府歷階 (1844)
+> 1st edn, 1908
+
+## 英華韵府歷階
 By Williams
 
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
+
+> 1st edn, 1844
 
 ## 英華字典
 By Lobscheid
 
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ?hl=en
+
+> A–C: 1866
+
 https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC?hl=en&gl=US
+
+> D–H: 1867
+
 https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en
+
+> I–Q: 1868
+
 https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en
+
+> R–Z: 1869
 
 ## 英吉利文話之凡例
 By Morrison
+
+Publication: 1823
 
 https://commons.m.wikimedia.org/w/index.php?title=File:NDL2558134_%E8%8B%B1%E5%90%89%E5%88%A9%E6%96%87%E8%A9%B1%E4%B9%8B%E5%87%A1%E4%BE%8B_2%E5%B7%BB.(1).pdf
 
@@ -688,7 +725,9 @@ By 唐廷樞
 
 https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
 
-## 庸言 (1912–14)
+## 庸言
+Publication: 1912–4
+
 https://books.google.com/books?id=g4kyAQAAMAAJ&newbks=1&newbks_redir=0&printsec=frontcover&dq=%E5%BA%B8%E8%A8%80&hl=en
 
 > 2/1–3 (1914)
@@ -699,7 +738,9 @@ https://books.google.com/books?id=ookyAQAAMAAJ&newbks=1&newbks_redir=0&printsec=
 
 See「《庸言》雜誌研究」.
 
-## 語絲 (1924–30)
+## 語絲
+Publication: 1924–30
+
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
 ## 語言自邇集
@@ -748,10 +789,12 @@ By Schreck–王徵
 ## 珍珠舶
 古本小說集成：清鈔本
 
-## 正字通 (1671)
+## 正字通
 By 廖文英
 
-q.v. [字彙辯](#%E5%AD%97%E5%BD%99%E8%BE%AF1627)
+Publication: 1671
+
+q.v. [字彙辯](#字彙辯)
 
 ## 植物學
 By Williamson–Li–Edkins
@@ -768,7 +811,9 @@ By James Legge
 
 https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
 
-## 中學生理衛生教科書 (1906)
+## 中學生理衛生教科書
+光緒三十二年八月初版, ie 1906
+
 https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
 
 ## 字典集成
@@ -778,13 +823,15 @@ https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 
 > 1st edn, 1868 + 2nd edn, 1875
 
-## 字彙 (1615)
+## 字彙
 By 梅膺祚
 
+Publication: 1615
 
-## 字彙辯 (1627)
+## 字彙辯
 By 張自烈
 
+Publication: 1627
 
 ## 字彙補
 By 吳任臣
@@ -795,11 +842,6 @@ Preface dated 康熙五年上巳日, ie 1666-4-6
 By 李文仲
 
 元至治間, ie 1321–3
-
-## 自由書
-By 梁啟超
-
-https://taiwanebook.ncl.edu.tw/zh-tw/book/NCL-9910015008/reader
 
 ## 祖傳天主十誡
 1st edn: 1583
