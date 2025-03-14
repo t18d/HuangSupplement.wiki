@@ -348,10 +348,13 @@ https://ctext.org/wiki.pl?if=gb&res=171996 (inc. scans)
 
 ## Ruggieri, Chinese Poems (1582–8)
 
-https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up  
-https://annas-archive.org/scidb/10.2307/40726971
+https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up
 
 > Jap. Sin. II-159
+
+https://annas-archive.org/scidb/10.2307/40726971
+
+> editio princeps
 
 ## 三國志平話
 
