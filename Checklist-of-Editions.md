@@ -364,9 +364,13 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%BF%AB%E9%9B%AA%E5%A0%82%E9%9B%
 ## 坤輿萬國全圖
 By Ricci
 
-https://storage.tonkunstler-on-the-bund.com/%E5%9D%A4%E8%88%86%E4%B8%87%E5%9B%BD%E5%85%A8%E5%9B%BE%E6%8B%BC%E6%8E%A5-%E6%97%A0%E4%B8%AD%E7%BA%BF%E8%A3%81%E5%89%AA%E7%89%88.jpeg
+Publication: 1602
 
-> 166 MB, props Doragon’s Cave; [Wang (2024)](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf) links to other versions
+https://annas-archive.org/md5/8a21a8ffaa62c857e2e11accc6ab161a
+
+> editio princeps of the text: 2001
+
+For different versions of the map, see most recently [奧地利藏《坤輿萬國全圖》的版本問題](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf).
 
 ## 類篇
 Publication: 1067
