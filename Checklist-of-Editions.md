@@ -452,6 +452,15 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
+## 聖經直解
+By Manuel Dias Jr.
+
+Composition: 崇禎丙子孟夏望日, ie 1636-5-19
+
+https://archive.org/details/JapSin-1-70/page/n743/mode/2up
+
+> Jap. Sin. I-70
+
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
 
