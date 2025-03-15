@@ -142,7 +142,7 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/Xo
 ## 狄公案
 q.v. [武則天四大奇案](#武則天四大奇案)
 
-## _Dizionario portoghese-cinese_
+## _Dicionário Português-Chinês_
 
 Composition: 1583-6-19 (Zamponi)
 
