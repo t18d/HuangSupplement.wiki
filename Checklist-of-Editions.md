@@ -250,7 +250,8 @@ See further「呂南公研究」.
 定名『大宋重修廣韻』：1008
 
 ## 國音常用字彙
-Publication: 1932
+Publication: 1932  
+Phonology: Peking
 
 https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9F%B3%E5%B8%B8%E7%94%A8%E5%AD%97%E5%BD%99.pdf
 
