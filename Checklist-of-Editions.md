@@ -357,6 +357,15 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%
 ## 京本通俗小說
 Forged by Miao Ch’üan-sun?
 
+## 經典文字辨證書
+By 畢沅
+
+Preface dated 乾隆昭陽亶安歲九月望日, ie 1783-10-10
+
+https://commons.m.wikimedia.org/w/index.php?title=File%253ANLC416-06jh008483-16838_%E7%B6%93%E5%85%B8%E6%96%87%E5%AD%97%E8%BE%A8%E8%AD%89%E6%9B%B8_%E9%9F%B3%E5%90%8C%E7%BE%A9%E7%95%B0%E8%BE%A8.pdf&page=4
+
+> 經訓堂叢書乾隆四十九年刋, ie c1784
+
 ## 京話指南
 aka _Cours éclectique, graduel et pratique de langue chinoise parleé_
 
