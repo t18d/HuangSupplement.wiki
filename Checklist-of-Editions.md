@@ -229,6 +229,12 @@ https://annas-archive.org/md5/68e89dad8f542777e9bc57195fe7b9b6
 
 Not to be confused with the [1994 colloquial paraphrase](https://annas-archive.org/md5/06a46583700334f8b977aaa31a15a67a), cited unwittingly in some studies as a Republican source.
 
+## 官話指南
+
+https://www.google.com/books/edition/%E5%AE%98%E8%A9%B1%E6%8C%87%E5%8D%97/MssxAQAAMAAJ?hl=en
+
+> 1st edn, 1882
+
 ## 灌園集
 Composition: a1086  
 Compilation: 紹興壬戌, ie a1142
