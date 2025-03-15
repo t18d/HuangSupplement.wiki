@@ -350,6 +350,23 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%
 ## 京本通俗小說
 Forged by Miao Ch’üan-sun?
 
+## 京話指南
+aka _Cours éclectique, graduel et pratique de langue chinoise parleé_
+
+By Camille Imbault-Huart
+
+https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/-XegQn2VMwwC?hl=en
+
+> i: 1887
+
+https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/UwuLlgKmVLMC?hl=en
+
+> ii: 1888
+
+https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/9WzFbaATfcAC?hl=en
+
+> iii: 1889
+
 ## 九雲夢
 古本小說集成：嘉慶八年高麗刋本, ie c1803
 
@@ -398,6 +415,13 @@ Composition: 大德五年 (四庫總目), ie c1301
 https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000601_%E5%90%8F%E5%AD%B8%E6%8C%87%E5%8D%97_%E4%BA%8C%E5%86%8A_%E5%85%83%E5%BE%90%E5%85%83%E7%91%9E%E6%92%B0_%E5%85%83%E5%88%BB%E6%9C%AC.pdf
 
 > 2194 元德安府穆虎彬刻本
+
+## _Manuel de la langue chinoise parlée_
+By Camille Imbault-Huart
+
+Publication: 1885
+
+https://www.google.com/books/edition/Manuel_de_la_langue_chinoise_parl%C3%A9e_a_l/WHYuAAAAYAAJ?hl=en
 
 ## _New terms for new ideas: A study of the Chinese newspaper_
 By Mateer
