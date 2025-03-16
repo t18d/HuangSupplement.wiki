@@ -211,7 +211,9 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?
 > 2nd edn, 1896
 
 ## _English and Chinese Dictionary_
-By Medhurst
+By W. H. Medhurst
+
+Phonology: M1
 
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
 
@@ -220,6 +222,8 @@ https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ
 https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
 
 > ii: 1848
+
+See「19世紀以來西人文獻中的南北官話規範音」.
 
 ## _A Grammar of the Chinese Colloquial Language_
 … _Commonly Called the Mandarin Dialect_
