@@ -308,6 +308,17 @@ https://commons.m.wikimedia.org/wiki/File:NCL-00988_%E6%BC%A2%E9%9A%B8%E5%AD%97%
 
 > NCL-00988 慶元間刊嘉定五年修補本, ie c1212
 
+## 漢洋合字彙
+By J. A. Gonçalves
+
+Publication: 1833  
+Phonology: M3 (Peking)
+
+https://bibliotecadigital.bnp.gob.pe/items/78d32da6-0fb4-4609-a523-7a4207b8ffbd  
+https://www.google.com/books/edition/Diccionario_china_portuguez/roE-AQAAIAAJ?hl=en
+
+See [江沙維《漢洋合字彙》音系性質探討](https://fah.um.edu.mo/wp-content/uploads/2021/06/%E6%BE%B3%E9%96%80%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%88%8A48%E6%9C%9F_2016%E4%B8%8B.pdf).
+
 ## 和文漢讀法
 
 ①梁启超手抄本（1899年3～4月）→②沈翔云编印《和文汉读法》（1900年6月）→③励志会增补《和文汉读法》（1900年7月）→④忧亚子增广《再版和文汉读法》（1901年11月中旬以前）→⑤丁福保重印《（增订第三版）和文汉读法》（1901年9～10月）→⑥京大藏梦花卢氏增刊本《和文汉读法》（1901年12月～1902？）
@@ -727,6 +738,17 @@ https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl
 Publication: 1902–7
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%B1
+
+## 洋漢合字彙
+By J. A. Gonçalves
+
+Publication: 1831  
+Phonology: M3 (Peking)
+
+https://permalinkbnd.bnportugal.gov.pt/records/item/249112-diccionario-portuguez-china?offset=8812  
+https://www.google.com/books/edition/Diccionario_portuguez_china_no_estilo_vu/BYE-AQAAIAAJ?hl=en
+
+See further「《洋漢合字彙》漢譯釋詞的語言特點」.
 
 ## 一層樓
 Composition: c1865  
