@@ -110,7 +110,7 @@ For other versions, see 「《崇禎曆書》存本考」.
 正統道藏: Ming
 
 ## 德英華文科學字典
-By Wilhelm
+By Richard Wilhelm
 
 1st edn: 1911
 
