@@ -222,7 +222,11 @@ https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ
 > ii: 1848
 
 ## _A Grammar of the Chinese Colloquial Language_
-By Edkins
+… _Commonly Called the Mandarin Dialect_
+
+By Joseph Edkins
+
+Phonology: M3 (Nanking/Peking/Western)
 
 https://books.google.com/books?id=kRpEAQAAMAAJ
 
