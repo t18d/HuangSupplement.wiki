@@ -123,27 +123,37 @@ Composition: 1583-6-19 (Zamponi)
 See [Per una nuova immagine del dizionario portoghese-cinese attribuito a Ricci e Ruggieri](https://www.academia.edu/18469660/Zamponi_R_2012_Per_una_nuova_immagine_del_dizionario_portoghese_cinese_attribuito_a_Matteo_Ricci_e_Michele_Ruggieri_In_Humanitas_Attualit%C3%A0_di_Ricci_Testi_fortuna_interpretazioni_ed_by_F_Mignini_Quodlibet_Macerata_pp_65_101?source=swp_share).
 
 ## _A Dictionary of the Chinese Language_
-By Morrison
+By R. Morrison
+
+Phonology: M1
+
+See「19世紀以來西人文獻中的南北官話規範音」.
+
+### Part I: 字典
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US
 
-> i/i: 1815
+> i: 1815
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US
 
-> i/ii: 1822
+> ii: 1822
+
+### Part II: 五車韻府
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US
 
-> ii/i: 1819
+> i: 1819
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en
 
-> ii/ii: 1822
+> ii: 1822
+
+### Part III
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
 
-> iii: 1822
+> 1822
 
 ## 狄公案
 q.v. [武則天四大奇案](#武則天四大奇案)
