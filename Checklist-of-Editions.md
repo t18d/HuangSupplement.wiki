@@ -191,6 +191,8 @@ https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA
 
 > 1st edn, 1879
 
+See [俄羅斯漢學家記錄的清末官話](https://nccur.lib.nccu.edu.tw/handle/140.119/78081).
+
 ## 俄漢合璧増補字彙
 By Попов
 
@@ -861,6 +863,8 @@ https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
 ## 語言自邇集
 By Wade
+
+Phonology: Peking
 
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
 
