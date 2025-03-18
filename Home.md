@@ -4,6 +4,7 @@ Navigate to the relevant section:
 - [Notes to Contributors](https://github.com/t18d/HuangSupplement/wiki/Notes-to-Contributors)
 - [Checklist of Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions)
 - [Pitfalls in Historical Lexicography](https://t18d.github.io/HuangSupplement/pitfalls/)
+- [Ghost Definitions](https://github.com/t18d/HuangSupplement/wiki/Ghost-Definitions)
 - [Dissertations in Historical Lexicology](https://github.com/t18d/HuangSupplement/wiki/Dissertations-in-Historical-Lexicology)
 - [Critical Dictionary of Lexicography and Linguistics](https://t18d.github.io/HuangSupplement/dictionary/) (WIP)
 - [Lexicography: A Sourcebook](https://t18d.github.io/HuangSupplement/sourcebook/) (WIP)
