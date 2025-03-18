@@ -74,12 +74,6 @@ Publication: 1832–51
 
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
-## 初使泰西紀
-Completion: c1870  
-Publication: 光緒丁丑鐫, ie c1877
-
-https://books.google.com/books/about/%E5%88%9D%E4%BD%BF%E6%B3%B0%E8%A5%BF%E7%B4%80.html?id=UaopAAAAYAAJ
-
 ## 重訂直音篇
 By 章黼
 
@@ -105,6 +99,26 @@ https://www.shuge.org/meet/topic/25966/
 > Oxon. Sinica 897 明刋本
 
 For other versions, see 「《崇禎曆書》存本考」.
+
+## 初使泰西紀
+Completion: c1870  
+Publication: 光緒丁丑鐫, ie c1877
+
+https://books.google.com/books/about/%E5%88%9D%E4%BD%BF%E6%B3%B0%E8%A5%BF%E7%B4%80.html?id=UaopAAAAYAAJ
+
+## 春秋經傳集解
+Postface dated 太康三年, ie c282
+
+https://annas-archive.org/md5/af7a1f69827af97d5c075bd3f3238d1d  
+https://annas-archive.org/md5/ce16bccda9f09fd3b04a313c4e619322
+
+> 7283 春秋左傳正義慶元六年紹興府刻宋元遞修本, ie c1200
+
+https://annas-archive.org/md5/10d8b1cdcaf7474afee2dfdd499eab20
+
+> 550･3 嘉定九年興國軍學刊本, ie c1216
+
+See further「杜預年譜」.
 
 ## 大有妙經
 正統道藏: Ming
