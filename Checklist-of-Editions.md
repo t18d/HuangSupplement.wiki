@@ -341,6 +341,8 @@ https://annas-archive.org/md5/2de6b451ee314298a2bad0df881ba71d
 
 > 17857 影鈔乾道改元中元日黃三八郎印, ie 1165-8-23
 
+See further「《韓非子》“乾道本”流傳始末」.
+
 ## 漢隸字源
 By 婁機
 
