@@ -938,6 +938,11 @@ By Schreck–王徵
 
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
 
+## 偵探談二
+By 冷血
+
+光緒二十九年十二月發行, ie 1904
+
 ## 珍珠舶
 古本小說集成：清鈔本
 
