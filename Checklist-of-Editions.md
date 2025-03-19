@@ -786,9 +786,14 @@ https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%
 ## 新譯英和辭典
 1st edn: 1902
 
-https://dl.ndl.go.jp/pid/870151/1/
+https://dl.ndl.go.jp/pid/870151
 
 > searchable
+
+## 新英和辭典
+1st edn: 1901
+
+https://dl.ndl.go.jp/pid/870138
 
 ## 洋漢合字彙
 By J. A. Gonçalves
