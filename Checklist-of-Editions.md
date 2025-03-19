@@ -576,6 +576,12 @@ https://archive.org/details/JapSin-1-70/page/n743/mode/2up
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
 
+## 雙解英和大辭典
+
+https://dl.ndl.go.jp/pid/2938262
+
+> 2nd edn, 1892
+
 ## 四庫全書
 ### 文淵閣
 Final correction: 乾隆五十六年十二月十六日, ie 1792-1-9
@@ -784,16 +790,16 @@ Publication: 1902–7
 https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%B1
 
 ## 新譯英和辭典
-1st edn: 1902
 
 https://dl.ndl.go.jp/pid/870151
 
-> searchable
+> 1902
 
 ## 新英和辭典
-1st edn: 1901
 
 https://dl.ndl.go.jp/pid/870138
+
+> 1901
 
 ## 洋漢合字彙
 By J. A. Gonçalves
