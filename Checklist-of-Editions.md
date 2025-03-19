@@ -33,6 +33,13 @@ https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&j
 
 > 5th edn: 民國六年五月, ie 1917
 
+## 參天台五台山記
+Composition: 熙寧五年三月十五日 – 六年六月十二日, ie a1073
+
+https://annas-archive.org/md5/611041ed0394646a09fad94890803fe9
+
+> crit. edn based on 東福寺 manuscript: c1220
+
 ## 插增田虎王慶忠義水滸傳
 古本小說集成：萬曆二十二年（1594）前
 
