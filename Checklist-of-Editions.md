@@ -1009,6 +1009,7 @@ https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/125231108
 https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
 
 ## 諸病源候總論
+Composition: ‘隋大業六年⋯奉勑撰’, ie c610
 
 https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000615_%E9%87%8D%E5%88%8A%E5%B7%A2%E6%B0%8F%E8%AB%B8%E7%97%85%E6%BA%90%E5%80%99%E7%B8%BD%E8%AB%96_%E5%8D%81%E5%85%AD%E5%86%8A_%E9%9A%8B%E5%B7%A2%E5%85%83%E6%96%B9%E6%92%B0_%E5%85%83%E5%88%BB%E6%9C%AC.pdf&page=2
 
