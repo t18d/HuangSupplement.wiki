@@ -1015,6 +1015,8 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000615_%E9%87%8D%E5%8
 
 > 00878 元刋本: ie a1368
 
+See further「《諸病源候論》版本流傳考」.
+
 ## 字典集成
 By 鄺其照
 
