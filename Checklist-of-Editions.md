@@ -923,6 +923,19 @@ https://books.google.com/books?id=ookyAQAAMAAJ&newbks=1&newbks_redir=0&printsec=
 
 See「《庸言》雜誌研究」.
 
+## 酉陽雜俎
+Composition: a863
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999009106
+
+> 03915 成化前刋本: a1487
+
+https://dl.ndl.go.jp/pid/2559569
+
+> 2559569 弘治六年七月刋本, ie 1493
+
+See[《酉陽雜俎》明初刊本考](https://ir.pku.edu.cn/handle/20.500.11897/278681).
+
 ## 語絲
 Publication: 1924–30
 
