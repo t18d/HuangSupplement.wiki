@@ -665,6 +665,15 @@ Su Hsiao-hua was right when he wrote:
 
 —「從校勘記考南北朝七史的版本系統」
 
+## 太平廣記
+Composition: 太平興國三年八月十三日, ie 978-9-17
+
+https://www.shuge.org/meet/topic/21233/
+
+> 12478 嘉靖丙寅刋本: c1566
+
+See『《太平廣記》版本考述』.
+
 ## 泰西學案
 By 王闌
 
