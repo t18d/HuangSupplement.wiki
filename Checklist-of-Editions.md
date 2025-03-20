@@ -950,6 +950,10 @@ https://dl.ndl.go.jp/pid/2559569
 
 > 2559569 弘治六年七月刋本, ie 1493
 
+https://annas-archive.org/md5/f3e7a366459d2006032e45ebbcd910e5
+
+> Liu (2014), the first truly critical edn.
+
 See[《酉陽雜俎》明初刊本考](https://ir.pku.edu.cn/handle/20.500.11897/278681).
 
 ## 語絲
