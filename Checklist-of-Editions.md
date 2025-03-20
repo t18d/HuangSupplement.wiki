@@ -674,6 +674,13 @@ https://www.shuge.org/meet/topic/21233/
 
 See『《太平廣記》版本考述』.
 
+## 太平聖惠方
+Composition: 淳化三年二月癸未賜, ie 992-3-25
+
+https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=043754
+
+> 558･6 南宋前期刊: ?c1147
+
 ## 泰西學案
 By 王闌
 
