@@ -15,4 +15,4 @@ q.v. 柢
 ## S
 
 ### 飾
-Cheng Hsüan on _Li chi_: 情之章表也. Followed by Yang Ching on _Hsün tzu_ and K’ung Ying-ta.
+Cheng Hsüan on _Li chi_: 情之章表也. Followed by Yang Ching on _Hsün tzu_, K’ung Ying-ta and _Yü p’ien_.
