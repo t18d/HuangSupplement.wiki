@@ -522,7 +522,7 @@ Composition: Six Dynasties
 
 https://commons.m.wikimedia.org/w/index.php?title=File%253AHarvard_drs_428495829_%E5%AF%B6%E9%A1%8F%E5%A0%82%E7%A7%98%E7%B1%8D_v.53-72_v.54.pdf&page=3
 
-> 泰昌元年亦政堂刻本, ie c1620
+> 428495829 泰昌元年亦政堂刻本, ie c1620
 
 See, most recently,「《毛詩草木鳥獸蟲魚疏》創作年代考」.
 
