@@ -524,6 +524,8 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253AHarvard_drs_428495829
 
 > 泰昌元年亦政堂刻本, ie c1620
 
+See, most recently,「《毛詩草木鳥獸蟲魚疏》創作年代考」.
+
 ## _New terms for new ideas: A study of the Chinese newspaper_
 By Mateer
 
