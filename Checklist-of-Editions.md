@@ -1043,6 +1043,12 @@ By James Legge
 
 https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
 
+## 中藏經
+Composition: before 紹興十七年, ie a1147  
+Phonology: Sung
+
+See「從聲韻看《中藏經》之成書時代」&「《中藏經》成書時代考述」.
+
 ## 中學生理衛生教科書
 光緒三十二年八月初版, ie 1906
 
