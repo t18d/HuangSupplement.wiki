@@ -24,6 +24,8 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%AF%B6%E9%A1%8F%E5%A0%82%E7%A7%
 
 > 沈氏尚白齋刋本: 1606–20
 
+See further「《寶顏堂秘笈》編校研究」.
+
 ## 病榻夢痕錄
 Editio princeps: 嘉慶元年, ie c1796
 
