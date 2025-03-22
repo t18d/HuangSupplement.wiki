@@ -17,6 +17,13 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3AHarvard_drs_51814296_%E
 
 > T5463/3140 康熙乙未汪荃費錫璜續刊本: c1715 (a1688)
 
+## 寶顏堂秘笈
+
+https://listview.lib.harvard.edu/lists/drs-53344703  
+https://commons.m.wikimedia.org/wiki/Category:%E5%AF%B6%E9%A1%8F%E5%A0%82%E7%A7%98%E7%B1%8D
+
+> 沈氏尚白齋刋本: 1606–20
+
 ## 病榻夢痕錄
 Editio princeps: 嘉慶元年, ie c1796
 
@@ -507,6 +514,13 @@ By Camille Imbault-Huart
 Publication: 1885
 
 https://www.google.com/books/edition/Manuel_de_la_langue_chinoise_parl%C3%A9e_a_l/WHYuAAAAYAAJ?hl=en
+
+## 毛詩草木鳥獸蟲魚疏
+Composition: Six Dynasties
+
+https://commons.m.wikimedia.org/w/index.php?title=File%253AHarvard_drs_428495829_%E5%AF%B6%E9%A1%8F%E5%A0%82%E7%A7%98%E7%B1%8D_v.53-72_v.54.pdf&page=3
+
+> 泰昌元年亦政堂刻本, ie c1620
 
 ## _New terms for new ideas: A study of the Chinese newspaper_
 By Mateer
