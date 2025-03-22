@@ -403,6 +403,13 @@ By 李詡
 正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7  
 小字：順治五年（1648）
 
+## 金匱玉函要略方
+Compilation: 治平三年, ie c1066
+
+https://annas-archive.org/md5/9bc21cd1ab0c8862c38731918a0aec84
+
+> 828968-69 洪武二十八年鈔本: c1395
+
 ## 金石文字辨異
 By 邢澍
 
