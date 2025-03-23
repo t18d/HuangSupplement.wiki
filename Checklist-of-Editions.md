@@ -709,7 +709,7 @@ https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=043754
 ## 泰西學案
 By 王闌
 
-Preface dated 陽曆八月 in Tokyo  
+Preface dated 陽曆八月 & signed in Tokyo  
 Published in Tokyo on 光緒二十九年七月十日, ie 1903-9-1
 
 https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%E8%A5%BF%E5%AD%B8%E6%A1%88.djvu&page=283
@@ -940,7 +940,7 @@ Publication: 1823
 https://commons.m.wikimedia.org/w/index.php?title=File:NDL2558134_%E8%8B%B1%E5%90%89%E5%88%A9%E6%96%87%E8%A9%B1%E4%B9%8B%E5%87%A1%E4%BE%8B_2%E5%B7%BB.(1).pdf
 
 ## 英文書翰鑰
-Preface dated July, 1910
+Preface dated July, 1910, & signed in Tokyo
 
 https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 
