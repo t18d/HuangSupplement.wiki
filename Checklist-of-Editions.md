@@ -1070,12 +1070,15 @@ See「從聲韻看《中藏經》之成書時代」&「《中藏經》成書時�
 ## 中學生理教科書
 Translated by 何燏時
 
+Published in Tokyo, distributed in Shanghai
+
 光緒二十八年八月十日發行, ie 1902-9-11
 
 ## 中學生理衛生教科書
-光緒三十二年八月初版, ie 1906
 
 https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
+
+> 光緒三十二年八月初版, ie 1906
 
 ## 諸病源候總論
 Composition: ‘隋大業六年⋯奉勑撰’, ie c610
