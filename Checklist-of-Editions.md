@@ -188,6 +188,9 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/Xo
 ## 狄公案
 q.v. [武則天四大奇案](#武則天四大奇案)
 
+## 地質學簡易教科書
+西曆一千九百零二年上海廣智書局承印
+
 ## 東塾集
 梁–陳刋本：光緒十二年, ie c1886  
 菊坡精舍刋本：光緒十八年, ie c1892
