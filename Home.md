@@ -6,6 +6,7 @@ Navigate to the relevant section:
 - [Pitfalls in Historical Lexicography](https://t18d.github.io/HuangSupplement/pitfalls/)
 - [Ghost Definitions](https://github.com/t18d/HuangSupplement/wiki/Ghost-Definitions)
 - [Dissertations in Historical Lexicology](https://github.com/t18d/HuangSupplement/wiki/Dissertations-in-Historical-Lexicology)
+- [A Bibliography on Variant Ideographs in Incunabula](https://github.com/t18d/HuangSupplement/wiki/A-Bibliography-on-Variant-Ideographs-in-Incunabula)
 - [Critical Dictionary of Lexicography and Linguistics](https://t18d.github.io/HuangSupplement/dictionary/) (WIP)
 - [Lexicography: A Sourcebook](https://t18d.github.io/HuangSupplement/sourcebook/) (WIP)
 - [The One True Wade](https://t18d.github.io/HuangSupplement/wade/)
