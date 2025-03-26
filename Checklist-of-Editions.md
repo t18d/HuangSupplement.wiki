@@ -513,6 +513,18 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000601_%E5%90%8F%E5%A
 
 > 2194 元德安府穆虎彬刻本
 
+## 龍龕手鏡
+Preface dated 統和十五年七月一日, ie 997-8-6  
+Phonology: mixed
+
+https://annas-archive.org/md5/d4365b5b81428a08b89b867261f1d372
+
+> 江原道金剛山榆岾寺藏本 (i) + [景江安傅氏雙鑑樓藏宋刊本 (ii)] + 崔南善氏藏本 (iii–iv): a1259
+> 
+> not to be confused with the 朝鮮本 Yüan Ju-shih is editing
+
+See「景榆岾寺本《龍龕手鏡》解說」.
+
 ## _Manuel de la langue chinoise parlée_
 By Camille Imbault-Huart
 
