@@ -1054,6 +1054,13 @@ By Schreck–王徵
 
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
 
+## 增攷孝經鄭氏解補證
+By 東條弘, style 一堂
+
+https://catalog.hathitrust.org/Record/100058961
+
+> preface dated 文化十一年九月, ie 1814
+
 ## 偵探談二
 By 冷血
 
