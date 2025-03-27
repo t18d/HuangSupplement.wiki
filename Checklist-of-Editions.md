@@ -282,6 +282,14 @@ https://annas-archive.org/md5/68e89dad8f542777e9bc57195fe7b9b6
 
 Not to be confused with the [1994 colloquial paraphrase](https://annas-archive.org/md5/06a46583700334f8b977aaa31a15a67a), cited unwittingly in some studies as a Republican source.
 
+## 古經解彙函
+同治十二年粵東書局刋, ie c1873
+
+https://catalog.hathitrust.org/Record/103157888  
+https://commons.m.wikimedia.org/wiki/Category:%E5%8F%A4%E7%B6%93%E8%A7%A3%E5%8C%AF%E5%87%BD
+
+> one preface dated 同治十三年八月, ie 1874
+
 ## 官話指南
 
 https://www.google.com/books/edition/%E5%AE%98%E8%A9%B1%E6%8C%87%E5%8D%97/MssxAQAAMAAJ?hl=en
