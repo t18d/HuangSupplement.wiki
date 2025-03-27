@@ -211,6 +211,16 @@ https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%
 
 > 癸巳年九月 – 甲午年四月 (乙未刋)
 
+## 讀書脞錄
+By 孫志祖
+
+Composition: a1799
+
+https://commons.m.wikimedia.org/wiki/File:NLC892-411999004510-106848_%E8%AE%80%E6%9B%B8%E8%84%9E%E9%8C%84_%E8%AE%80%E6%9B%B8%E8%84%9E%E9%8C%84%E7%BA%8C%E7%B7%A8_%E7%AC%AC1%E5%86%8A.pdf  
+https://commons.m.wikimedia.org/wiki/File:NLC892-411999004510-106846_%E8%AE%80%E6%9B%B8%E8%84%9E%E9%8C%84_%E8%AE%80%E6%9B%B8%E8%84%9E%E9%8C%84%E7%BA%8C%E7%B7%A8_%E7%AC%AC2%E5%86%8A.pdf
+
+> 01932: preface dated 嘉慶十二年三月, ie 1807
+
 ## 度人經
 敦煌本: T’ang  
 正統道藏: Ming
