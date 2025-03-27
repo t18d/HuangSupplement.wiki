@@ -401,6 +401,14 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 
 > 3rd edn, 1887
 
+## 湖海樓叢書
+
+https://commons.m.wikimedia.org/wiki/Category:%E6%B9%96%E6%B5%B7%E6%A8%93%E5%8F%A2%E6%9B%B8
+
+> 1809–19
+
+See「《湖海樓叢書》研究」.
+
 ## 壺中天
 古本小說集成：明末清初鈔本
 
