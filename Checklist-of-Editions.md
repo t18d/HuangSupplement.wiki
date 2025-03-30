@@ -889,6 +889,29 @@ https://dl.ndl.go.jp/pid/870138
 
 > 1901
 
+## 續資治通鑒長編
+五朝: c1168  
+九朝: c1177
+
+https://annas-archive.org/md5/6d3439b50697f256c60a00e154433aba  
+https://annas-archive.org/md5/b02b4b5c530cad8e257fe7b15e5997ce
+
+> 00461 宋刋五朝本 (缺卷七十五、七十六)
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000482
+
+> 09593 宋刋五朝本 (卷八至卷二十九、卷三十五至卷三十八之一、卷四十一之二至卷六十一、卷六十七至卷七十九、卷八十一之三至卷八十二之三、卷八十七至卷八十八配清乾隆八年杨濬抄本, ie c1743)
+
+https://commons.m.wikimedia.org/w/index.php?title=File%253ASBL040_%E7%BA%8C%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91%E9%95%B7%E7%B7%A8%E6%92%AE%E8%A6%81.pdf
+
+> SBL040 宋刋五朝本 (缺57卷)
+
+https://annas-archive.org/md5/1a17564e2737c23d7dea06c34fdb4373
+
+> 四庫底本: a1773
+
+See「《續資治通鑒長編》版本沿革及其史料價值」,『續資治通鑒長編考略』&「《續資治通鑒長編》四庫底本之發現及其文獻價值」.
+
 ## 洋漢合字彙
 By J. A. Gonçalves
 
