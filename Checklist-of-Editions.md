@@ -1116,6 +1116,13 @@ By 冷血
 ## 珍珠舶
 古本小說集成：清鈔本
 
+## 正則英文教科書
+1st edn: 光緒廿九年七月, ie 1903
+
+https://annas-archive.org/md5/480d76efe02c2641e92ed99be056b5a2
+
+> ii: 2nd edn, 1904
+
 ## 正字通
 By 廖文英
 
