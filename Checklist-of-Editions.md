@@ -517,6 +517,15 @@ https://annas-archive.org/md5/8a21a8ffaa62c857e2e11accc6ab161a
 
 For different versions of the map, see most recently [奧地利藏《坤輿萬國全圖》的版本問題](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf).
 
+## 困學紀聞
+Composition: 1279–87
+
+https://annas-archive.org/md5/55eeaa1d632cfe514dc4716997139bd6
+
+> 11340 泰定二年慶元路儒學刻本, ie c1325
+
+See「《困學紀聞》版本源流考述」&「《困學紀聞》元刻本考索」.
+
 ## 類篇
 Publication: 1067
 
