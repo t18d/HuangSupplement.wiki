@@ -770,15 +770,17 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 > 09619 詩一卷雜文一卷紹熙三年曾集刻本, ie c1192
 
 ## 天主教要
-By Ricci
+Rev. edn: 1605
 
-1st edn: 1605
+> The 1605 copy (discovered in 1934 by Pasquale d’Elia in APF) is still lost… It has never been published somewhere. (Dudink)
 
-> at Archivio Storico de Propaganda Fide, unpublished
+https://annas-archive.org/md5/c02e7c77a9daaaf6ef0c13de3e2f96ab
 
-Dudink (2002) [wrote](https://lirias.kuleuven.be/retrieve/459198)
+> R.G.Or. III. 221.5: not long after 1605 (id.)
 
-> Barb.Or. 132.1 is not earlier than roughly the 1660s
+See [Dudink (2002)](https://lirias.kuleuven.be/retrieve/459198).
+
+> p. 41, top of the page; add to 7449 “(Shengjing yuelu)” and after 7375 replace “(Shengjing yuelu)” with “(no title)” (id.)
 
 ## 天主實錄
 By Ruggieri
