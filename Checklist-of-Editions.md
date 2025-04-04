@@ -326,6 +326,16 @@ Phonology: Peking
 
 https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9F%B3%E5%B8%B8%E7%94%A8%E5%AD%97%E5%BD%99.pdf
 
+## 國語
+
+https://annas-archive.org/md5/ab7026018fc1c343553d5ccc2f039417
+
+> 07471 宋刻宋元遞修本 (公序本): c1149–a1307
+
+https://commons.m.wikimedia.org/wiki/File:SBL045_%E5%9C%8B%E8%AA%9E.pdf
+
+> SBL045 汲古閣影鈔宋刋元明遞修本 (明道本): c1033–
+
 ## 國語辭典
 Publication: 1947
 
@@ -488,6 +498,12 @@ https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_d
 https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/9WzFbaATfcAC?hl=en
 
 > iii: 1889
+
+## 静嘉堂文庫所藏宋元版
+
+https://commons.m.wikimedia.org/wiki/Category:Scans_from_the_Seikado_Bunko_Library
+
+> Seikado’s 220+ deletion requests were discussed at https://commons.m.wikimedia.org/wiki/Commons:Village_pump/Copyright/Archive/2023/03#Scans_of_ancient_books.
 
 ## 九雲夢
 古本小說集成：嘉慶八年高麗刋本, ie c1803
