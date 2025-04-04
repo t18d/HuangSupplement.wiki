@@ -336,6 +336,8 @@ https://commons.m.wikimedia.org/wiki/File:SBL045_%E5%9C%8B%E8%AA%9E.pdf
 
 > SBL045 汲古閣影鈔宋刋元明遞修本 (明道本): c1033–
 
+See「《國語》的成編、研究及其版本系統」&「公序本《國語》版本源流考」.
+
 ## 國語辭典
 Publication: 1947
 
