@@ -439,14 +439,14 @@ Compilation: 淳熙六年正月, ie 1179
 https://annas-archive.org/md5/d5e8cc0da6ba574815f00c173b4c97b7  
 https://annas-archive.org/md5/5ec541690718b7f40b3dc68b65d78765
 
-> 9070 宋麻沙劉將仕宅刻本（+鈔配+明覆刻本配補): c1179
+> 9070 麻沙劉將仕宅刻本（+鈔配+明覆刻本配補): c1179
 
 https://annas-archive.org/md5/348bd9b03d0fb612ec73dd1ee1d4e374  
 https://annas-archive.org/md5/fed238575db1fde80e99014230a9bf12  
 https://annas-archive.org/md5/0e1d3af70aa89b6c6f635abcc9d055b7  
 https://annas-archive.org/md5/8381611224e3eaf8f166ca02f47299f1
 
-> 6664 新安郡齋刻本: 嘉泰四年, ie c1204
+> 6664 嘉泰四年新安郡齋刻本: c1204
 
 See『宋人總集敘錄』.
 
@@ -546,7 +546,7 @@ See「馮夢禎年譜及詩文繫年」in [馮夢禎研究](http://ir.lib.scu.ed
 
 https://commons.m.wikimedia.org/wiki/Category:%E5%BF%AB%E9%9B%AA%E5%A0%82%E9%9B%86
 
-> CADAL02064711–02064743 萬曆四十四年黃汝亨朱之蕃刻本: c1616
+> NC5428/3243 萬曆四十四年黃汝亨朱之蕃刻本: c1616
 
 ## 坤輿萬國全圖
 By Ricci
