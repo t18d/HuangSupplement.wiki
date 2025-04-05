@@ -524,6 +524,13 @@ https://commons.m.wikimedia.org/wiki/Category:Scans_from_the_Seikado_Bunko_Libra
 
 > Seikado’s 220+ deletion requests were discussed at https://commons.m.wikimedia.org/wiki/Commons:Village_pump/Copyright/Archive/2023/03#Scans_of_ancient_books.
 
+## 九經三傳沿革例
+By 岳浚
+
+Composition: a1753
+
+See further「北京大學圖書館藏影鈔本《相臺岳氏刊正九經三傳沿革例》發微」.
+
 ## 九雲夢
 古本小說集成：嘉慶八年高麗刋本, ie c1803
 
