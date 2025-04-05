@@ -320,6 +320,25 @@ See further「呂南公研究」.
 成書：1007  
 定名『大宋重修廣韻』：1008
 
+## 國朝文類
+Compilation: prefaces dated 元統二年四五月, ie 1334
+
+1st edn: 至元二年十二月初六日承奉, ie 1337
+
+> lost
+
+2nd edn: 至正二年二月, ie 1342
+
+https://commons.m.wikimedia.org/w/index.php?title=File%253ASBL249_%E5%9C%8B%E6%9C%9D%E6%96%87%E9%A1%9E.pdf&page=4
+
+> SBL249 西湖書院元刻元印本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999008172
+
+> 03039 錢泰吉批校並跋
+
+See「《國朝文類》元明刻本新探」&「《國朝文類》元刊小字本探微」.
+
 ## 國音常用字彙
 Publication: 1932  
 Phonology: Peking
