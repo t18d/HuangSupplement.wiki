@@ -417,11 +417,6 @@ See [江沙維《漢洋合字彙》音系性質探討](https://fah.um.edu.mo/wp-
 
 —『東來東往：近代中日之間的語詞概念』
 
-## 華英字典集成
-https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
-
-> 3rd edn, 1887
-
 ## 湖海樓叢書
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%B9%96%E6%B5%B7%E6%A8%93%E5%8F%A2%E6%9B%B8
@@ -432,6 +427,28 @@ See「《湖海樓叢書》研究」.
 
 ## 壺中天
 古本小說集成：明末清初鈔本
+
+## 華英字典集成
+https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
+
+> 3rd edn, 1887
+
+## 皇朝文鑒
+Compilation: 淳熙六年正月, ie 1179
+
+https://annas-archive.org/md5/d5e8cc0da6ba574815f00c173b4c97b7  
+https://annas-archive.org/md5/5ec541690718b7f40b3dc68b65d78765
+
+> 9070 宋麻沙劉將仕宅刻本（+鈔配+明覆刻本配補): c1179
+
+https://annas-archive.org/md5/348bd9b03d0fb612ec73dd1ee1d4e374  
+https://annas-archive.org/md5/fed238575db1fde80e99014230a9bf12  
+https://annas-archive.org/md5/0e1d3af70aa89b6c6f635abcc9d055b7  
+https://annas-archive.org/md5/8381611224e3eaf8f166ca02f47299f1
+
+> 6664 新安郡齋刻本: 嘉泰四年, ie c1204
+
+See『宋人總集敘錄』.
 
 ## Jap. Sin. I-IV
 
