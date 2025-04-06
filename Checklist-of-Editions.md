@@ -1180,6 +1180,15 @@ https://catalog.hathitrust.org/Record/100058961
 
 > preface dated 文化十一年九月, ie 1814
 
+## 貞觀政要
+Composition: a729
+
+https://annas-archive.org/md5/1f845c77b84e22a181e294344f5ec0a6
+
+> Harada’s editio maior
+
+See further「西夏文《貞觀政要》底本來源考」&「《貞觀政要》元、明刻本比較」.
+
 ## 偵探談二
 By 冷血
 
