@@ -1145,6 +1145,16 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3ANCPSSD-71020365_%E6%BE%
 
 > 張氏澤存堂刊本: preface dated 康熙四十有三年六月既望, ie 1704-7-17
 
+## 援鶉堂筆記
+初刻二十八卷: c1819
+
+https://annas-archive.org/md5/fd5a0947600fbee5e0b70b11f4fcfa50  
+https://annas-archive.org/md5/ff6f790109d1691af12f25c2eee82abf
+
+> 重刻五十卷: preface dated 道光十有六年正月, ie c1836
+
+See「《援鶉堂筆記》版本考」.
+
 ## 元典章校補釋例
 Composition: 1931
 
