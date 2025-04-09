@@ -495,6 +495,13 @@ https://annas-archive.org/md5/9bc21cd1ab0c8862c38731918a0aec84
 
 > 828968-69 洪武二十八年鈔本: c1395
 
+## 金瓶梅詞話
+https://www.shuge.org/view/jin_ping_mei_ci_hua/
+
+> 020272–91: preface dated 萬曆丁巳季冬, ie c1618
+
+See further「台北故宮博物院藏《金瓶梅詞話》的版本形態及其文獻價值」.
+
 ## 金石文字辨異
 By 邢澍
 
