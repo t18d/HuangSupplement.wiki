@@ -960,7 +960,9 @@ See 「《溫病條辨》著成年代考」.
 ## 文明小史
 Serialisation: 1903–6
 
-See「關於《文明小史》的刊行時間」.
+q.v. [繡像小說](#繡像小說)
+
+See further「關於《文明小史》的刊行時間」.
 
 ## 文選
 Compilation: a528
@@ -1033,6 +1035,11 @@ https://dl.ndl.go.jp/pid/870151
 https://dl.ndl.go.jp/pid/870138
 
 > 1901
+
+## 繡像小說
+https://books.google.com/books/about/%E7%B9%A1%E5%83%8F%E5%B0%8F%E8%AA%AA.html?id=BVEtAAAAYAAJ
+
+> i–ix
 
 ## 續資治通鑒長編
 五朝: c1168  
