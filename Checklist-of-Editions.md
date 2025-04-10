@@ -744,6 +744,9 @@ https://archive.org/details/JapSin-1-70/page/n743/mode/2up
 
 > Jap. Sin. I-70
 
+## 施案奇聞
+q.v. [施公案](#九十七回)
+
 ## 施公案
 ### 九十七回
 Editio princeps: preface dated 嘉慶戊午年孟冬月, ie 1798
