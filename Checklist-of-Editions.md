@@ -594,6 +594,12 @@ https://annas-archive.org/md5/55eeaa1d632cfe514dc4716997139bd6
 
 See「《困學紀聞》版本源流考述」&「《困學紀聞》元刻本考索」.
 
+## 老殘遊記
+### 初編
+Serialisation: 1903–4
+
+See「關於《老殘遊記》版本由來的說明」.
+
 ## 類篇
 Publication: 1067
 
