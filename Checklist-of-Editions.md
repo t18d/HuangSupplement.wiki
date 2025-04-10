@@ -675,6 +675,8 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%B9%AA%E5%9C%96%E5%BD%AD%E5%85%
 
 Not to be confused with [the 1995 rewriting](https://annas-archive.org/md5/e021dc286b15f22f872b3909344ead97), which has 225 chapters instead of the original’s 100.
 
+See further「《彭公案》研究」.
+
 ## 平播全書
 Preface dated 萬曆辛丑孟秋, ie 1601
 
