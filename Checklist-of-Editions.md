@@ -1000,6 +1000,11 @@ https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
 
 > 1st edn, 1978
 
+## 小五義
+http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=data_466&fid=D8690500
+
+> 1st edn, 光緒十六年北京文光樓刊本: c1890
+
 ## 新爾雅
 By 汪–葉
 
