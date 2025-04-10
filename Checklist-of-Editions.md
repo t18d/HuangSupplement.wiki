@@ -735,6 +735,19 @@ https://archive.org/details/JapSin-1-70/page/n743/mode/2up
 
 > Jap. Sin. I-70
 
+## 施公案
+### 九十七回
+Editio princeps: preface dated 嘉慶戊午年孟冬月, ie 1798
+
+https://annas-archive.org/md5/3a026cc6ff906e610e261fdba35cefb8
+
+> 道光庚寅夏文德堂刋本: 1830
+
+### 五百二十八回
+Preface dated 光緒二十九年蕤賓月, ie 1903
+
+> 廣益書局民國三十六年三月新二版, ie 1947
+
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
 
