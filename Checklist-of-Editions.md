@@ -667,6 +667,7 @@ See [宋刊本《廬陵歐陽先生文集》考論](http://www.cl.ntu.edu.tw/upl
 ## 彭公案
 鼓詞: 清蒙古車王府藏曲本
 
+### 一百回
 Editio princeps: 光緒十八年立本堂刋本
 
 https://commons.m.wikimedia.org/wiki/Category:%E7%B9%AA%E5%9C%96%E5%BD%AD%E5%85%AC%E6%A1%88
@@ -674,6 +675,14 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%B9%AA%E5%9C%96%E5%BD%AD%E5%85%
 > 49812608 光緒十九年仲秋上海書局石印本: 1893
 
 Not to be confused with [the 1995 rewriting](https://annas-archive.org/md5/e021dc286b15f22f872b3909344ead97), which has 225 chapters instead of the original’s 100.
+
+### 三百四十一回
+
+https://commons.m.wikimedia.org/wiki/File:NLC511-023031404011600-31399_%E5%BD%AD%E5%85%AC%E6%A1%88_2.pdf  
+https://commons.m.wikimedia.org/wiki/File:NLC511-023031404020152-13614_%E5%BD%AD%E5%85%AC%E6%A1%88_3.pdf  
+https://commons.m.wikimedia.org/wiki/File:NLC511-023031404011742-30833_%E5%BD%AD%E5%85%AC%E6%A1%88_4.pdf
+
+> 新文化書局民國二三年十二月四版: 1934
 
 See further「《彭公案》研究」.
 
@@ -745,6 +754,8 @@ https://annas-archive.org/md5/3a026cc6ff906e610e261fdba35cefb8
 
 ### 五百二十八回
 Preface dated 光緒二十九年蕤賓月, ie 1903
+
+https://commons.m.wikimedia.org/wiki/File:NLC416-09jh004289-40837_%E6%96%BD%E5%85%AC%E6%A1%88.pdf
 
 > 廣益書局民國三十六年三月新二版, ie 1947
 
