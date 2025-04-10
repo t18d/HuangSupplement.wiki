@@ -303,6 +303,9 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%8F%A4%E7%B6%93%E8%A7%A3%E5%8C%
 
 > one preface dated 同治十三年八月, ie 1874
 
+## 官場現形記
+1st edn: 光緒二十九年世界繁華報館排印本, ie c1903
+
 ## 官話指南
 
 https://www.google.com/books/edition/%E5%AE%98%E8%A9%B1%E6%8C%87%E5%8D%97/MssxAQAAMAAJ?hl=en
