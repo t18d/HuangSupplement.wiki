@@ -667,9 +667,13 @@ See [宋刊本《廬陵歐陽先生文集》考論](http://www.cl.ntu.edu.tw/upl
 ## 彭公案
 鼓詞: 清蒙古車王府藏曲本
 
+Editio princeps: 光緒十八年立本堂刋本
+
 https://commons.m.wikimedia.org/wiki/Category:%E7%B9%AA%E5%9C%96%E5%BD%AD%E5%85%AC%E6%A1%88
 
-> 
+> 49812608 光緒十九年仲秋上海書局石印本: 1893
+
+Not to be confused with [the 1995 rewriting](https://annas-archive.org/md5/e021dc286b15f22f872b3909344ead97), which has 225 chapters instead of the original’s 100.
 
 ## 平播全書
 Preface dated 萬曆辛丑孟秋, ie 1601
