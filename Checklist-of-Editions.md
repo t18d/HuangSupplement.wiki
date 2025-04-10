@@ -664,6 +664,13 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ee9470db0d8748e89613
 
 See [宋刊本《廬陵歐陽先生文集》考論](http://www.cl.ntu.edu.tw/uploads/root/%E4%B8%AD%E5%9C%8B%E6%96%87%E5%AD%B8%E7%A0%94%E7%A9%B6/52-2.pdf) & [歐陽脩文集宋代版本研究](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id=%22110NTU05045004%22.&searchmode=basic).
 
+## 彭公案
+鼓詞: 清蒙古車王府藏曲本
+
+https://commons.m.wikimedia.org/wiki/Category:%E7%B9%AA%E5%9C%96%E5%BD%AD%E5%85%AC%E6%A1%88
+
+> 
+
 ## 平播全書
 Preface dated 萬曆辛丑孟秋, ie 1601
 
