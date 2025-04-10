@@ -957,6 +957,11 @@ Rev. edn: 道光十六年八月, ie 1836
 
 See 「《溫病條辨》著成年代考」.
 
+## 文明小史
+Serialisation: 1903–6
+
+See「關於《文明小史》的刊行時間」.
+
 ## 文選
 Compilation: a528
 
