@@ -268,6 +268,9 @@ https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ
 
 See「19世紀以來西人文獻中的南北官話規範音」.
 
+## 二十年目睹之怪現狀
+1st edn: 光緒三十二年廣智書局排印本, ie c1906
+
 ## _A Grammar of the Chinese Colloquial Language_
 … _Commonly Called the Mandarin Dialect_
 
