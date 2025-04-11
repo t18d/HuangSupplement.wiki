@@ -139,6 +139,9 @@ See further「杜預年譜」.
 ## 大有妙經
 正統道藏: Ming
 
+## 大元聖政國朝典章
+q.v. [元典章](#元典章)
+
 ## 德英華文科學字典
 By Richard Wilhelm
 
@@ -1237,6 +1240,16 @@ https://annas-archive.org/md5/ff6f790109d1691af12f25c2eee82abf
 > 重刻五十卷: preface dated 道光十有六年正月, ie c1836
 
 See「《援鶉堂筆記》版本考」.
+
+## 元典章
+Composition: a1321  
+新集: 至治二年六月, ie 1322
+
+https://annas-archive.org/md5/df4c0296189ec5fb158af9429060efdc
+
+> 014275–314 延祐七年至至治二年建陽書坊刊本
+
+See「《元典章》研究綜述」.
 
 ## 元典章校補釋例
 Composition: 1931
