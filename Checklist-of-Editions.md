@@ -1259,7 +1259,9 @@ https://annas-archive.org/md5/39b41a8cb4c8318e9de6747619b20e22
 > 1st edn, 1934
 
 ## 元刋雜劇三十種
-Publication: Yüan to early Ming
+https://cadal.edu.cn/cardpage/bookCardPage?ssno=02111071&source=hj
+
+> 12336 古今雜劇三十種: Yüan to early Ming
 
 Sung and Tu (2022) wrote
 
