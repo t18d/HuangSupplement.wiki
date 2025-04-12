@@ -271,6 +271,13 @@ https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ
 
 See「19世紀以來西人文獻中的南北官話規範音」.
 
+## 兒女英雄傳
+Composition: a1878
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=data_892&fid=GBZX0301015680
+
+> 光緒四年孟秋京都聚珍堂活字印本: 1878
+
 ## 二十年目睹之怪現狀
 1st edn: 光緒三十二年廣智書局排印本, ie c1906
 
@@ -1010,6 +1017,9 @@ Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
 By 方以智
 
 Publication: 1664
+
+## 俠女奇緣
+q.v. [兒女英雄傳](#兒女英雄傳)
 
 ## 現代漢語詞典
 https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1
