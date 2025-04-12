@@ -1189,6 +1189,15 @@ By 唐廷樞
 
 https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
 
+## 庸吏庸言
+Composition: preface dated 道光十年七月既望, ie a1830
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=data_892&fid=001121416
+
+> 咸豐元年正月重栞: 1851
+
+See further「劉衡及其官箴書研究」.
+
 ## 庸言
 Publication: 1912–4
 
