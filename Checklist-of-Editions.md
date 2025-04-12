@@ -1194,7 +1194,7 @@ Composition: preface dated 道光十年七月既望, ie a1830
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=data_892&fid=001121416
 
-> 咸豐元年正月重栞: 1851
+> TT 4349 咸豐元年正月重栞: 1851
 
 See further「劉衡及其官箴書研究」.
 
