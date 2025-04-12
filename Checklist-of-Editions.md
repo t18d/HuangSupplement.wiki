@@ -566,6 +566,13 @@ Composition: a1753
 
 See further「北京大學圖書館藏影鈔本《相臺岳氏刊正九經三傳沿革例》發微」.
 
+## 九尾龜
+Serialisation: 1906–10
+
+https://commons.m.wikimedia.org/w/index.php?title=File%253ASSID-13359385_%E4%B9%9D%E5%B0%BE%E9%BE%9C_%E9%86%92%E4%B8%96%E5%B0%8F%E8%AA%AA_%E5%88%9D%E9%9B%86.pdf&page=4
+
+> 5th edn, 1909
+
 ## 九雲夢
 古本小說集成：嘉慶八年高麗刋本, ie c1803
 
