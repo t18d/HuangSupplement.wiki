@@ -1060,13 +1060,14 @@ https://dl.ndl.go.jp/pid/870138
 > 1901
 
 ## 醒世姻緣傳
-Composition: a1661
+Composition: a1661  
+Phonology: Shantung
 
 https://pan.quark.cn/s/6cb3c916e3fd
 
 > xlvi 大連圖書館藏本: c1681
 
-See「《醒世姻緣傳》版本新探」.
+See「《醒世姻緣傳》版本新探」&「從語音基礎看《醒世姻緣傳》的作者問題」.
 
 ## 繡像小說
 https://books.google.com/books/about/%E7%B9%A1%E5%83%8F%E5%B0%8F%E8%AA%AA.html?id=BVEtAAAAYAAJ
