@@ -1324,6 +1324,14 @@ https://catalog.hathitrust.org/Record/100058961
 
 > preface dated 文化十一年九月, ie 1814
 
+## 增修互註禮部韻略
+增入: a1134  
+重增: a1225
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
+
+> 012275–9 至正四年余氏勤德堂刊本: c1344
+
 ## 貞觀政要
 Composition: a729
 
