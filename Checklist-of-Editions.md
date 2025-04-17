@@ -659,12 +659,14 @@ https://annas-archive.org/md5/d4365b5b81428a08b89b867261f1d372
 
 See「景榆岾寺本《龍龕手鏡》解說」.
 
-## 履斋示儿编
+## 履齋示兒編
 Composition: preface dated 開禧元祀九月, ie 1205
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000885
 
 > 09609 元刋有鈔配
+
+See further「《履齋示兒編》的學術得失與版本流傳考略」.
 
 ## _Manuel de la langue chinoise parlée_
 By Camille Imbault-Huart
