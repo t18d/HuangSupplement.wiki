@@ -4,6 +4,7 @@ Navigate to the relevant section:
 - [Notes to Contributors](https://github.com/t18d/HuangSupplement/wiki/Notes-to-Contributors)
 - [Checklist of Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions)
 - [Pitfalls in Historical Lexicography](https://t18d.github.io/HuangSupplement/pitfalls/)
+- [Bibliography](https://t18d.github.io/HuangSupplement/bibliography/)
 - [Ghost Definitions](https://github.com/t18d/HuangSupplement/wiki/Ghost-Definitions)
 - [Dissertations in Historical Lexicology](https://github.com/t18d/HuangSupplement/wiki/Dissertations-in-Historical-Lexicology)
 - [A Bibliography on Variant Ideographs in Incunabula](https://github.com/t18d/HuangSupplement/wiki/A-Bibliography-on-Variant-Ideographs-in-Incunabula)
