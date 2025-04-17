@@ -1328,9 +1328,15 @@ https://catalog.hathitrust.org/Record/100058961
 增入: a1134  
 重增: a1225
 
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/zv3qjm487w46zw44
+
+> Sung editions to be scanned
+
 https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
 
 > 012275–9 至正四年余氏勤德堂刊本: c1344
+
+See『《增修互注禮部韻略》研究』&「三部宋刻《增修互注禮部韻略》的版本考論」.
 
 ## 貞觀政要
 Composition: a729
