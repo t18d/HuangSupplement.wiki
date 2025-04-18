@@ -322,6 +322,11 @@ https://www.google.com/books/edition/%E5%AE%98%E8%A9%B1%E6%8C%87%E5%8D%97/MssxAQ
 
 > 1st edn, 1882
 
+## 冠悔堂全集
+Publication: 1892–6
+
+See further「楊浚及其著述與交遊考論」.
+
 ## 灌園集
 Composition: a1086  
 Compilation: 紹興壬戌, ie a1142
