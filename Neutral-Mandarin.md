@@ -1,0 +1,2 @@
+* Chang, Ch’ing, _Language and Social Change in China: Undoing Commonness through Cosmopolitan Mandarin_ (New York, 2018).
+* [Chu, Liyi](https://www.linkedin.com/in/liyiz), ‘Retroflex and Non-retroflex Merger in Shanghai Accented Mandarin’, master’s thesis, University of Washington, 2012.
