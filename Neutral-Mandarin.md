@@ -1,3 +1,4 @@
 * Chang, Ch’ing, _Language and Social Change in China: Undoing Commonness through Cosmopolitan Mandarin_ (New York, 2018).
+* Chao, Hui, ‘Social Meaning and Variation in Perception: Beijingers’ Attitudes Towards Beijing Mandarin’, in _Language Standardization and Language Variation in Multilingual Contexts: Asian Perspectives_ (Bristol, 2022).
 * [Chu, Li-i](https://www.linkedin.com/in/liyiz), ‘Retroflex and Non-retroflex Merger in Shanghai Accented Mandarin’, master’s thesis, University of Washington, 2012.
 * Faytak, Matthew, et al., ‘Nasal coda neutralization in Shanghai Mandarin: Articulatory and perceptual evidence’, _Laboratory Phonology_, 11/1 (2020), 1–29.
