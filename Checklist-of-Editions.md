@@ -1270,6 +1270,8 @@ https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%
 
 > 1st edn, 1867
 
+See further「《語言自邇集·異讀字音表》的探究與校理」.
+
 ## 玉篇
 ### 原本
 Composition: 梁大同九年（543）
