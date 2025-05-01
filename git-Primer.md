@@ -1,6 +1,8 @@
 ## Basic operations
 <img src="https://github.com/user-attachments/assets/b8547693-04f7-4876-b1c8-e5f39c57f2a0" width="50%">
 
+Tim Pope: [A Note About Git Commit Messages](https://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
+
 ## History
 [A Git story: Not so fun this time](https://blog.brachiosoft.com/en/posts/git/)
 
