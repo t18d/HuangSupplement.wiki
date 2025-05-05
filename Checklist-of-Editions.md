@@ -313,6 +313,12 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%8F%A4%E7%B6%93%E8%A7%A3%E5%8C%
 
 > one preface dated 同治十三年八月, ie 1874
 
+## 古詩為焦仲卿妻作
+Prototype:『藝文類聚·後漢焦仲卿妻劉氏為姑所遣時人傷之作詩』  
+Composition: 422–583
+
+See「關於《古詩為焦仲卿妻作》的形成過程與寫作年代」.
+
 ## 官場現形記
 1st edn: 光緒二十九年世界繁華報館排印本, ie c1903
 
