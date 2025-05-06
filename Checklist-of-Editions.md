@@ -317,6 +317,8 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%8F%A4%E7%B6%93%E8%A7%A3%E5%8C%
 Prototype:『藝文類聚·後漢焦仲卿妻劉氏為姑所遣時人傷之作詩』  
 Composition: 422–583
 
+q.v. [玉台新詠](#玉台新詠)
+
 See「關於《古詩為焦仲卿妻作》的形成過程與寫作年代」.
 
 ## 官場現形記
@@ -1292,6 +1294,11 @@ Composition：1013
 https://commons.m.wikimedia.org/w/index.php?title=File%3ANCPSSD-71020365_%E6%BE%A4%E5%AD%98%E5%A0%82%E4%BA%94%E7%A8%AE_%E7%AC%AC%E4%BA%94%E5%86%8C.pdf
 
 > 張氏澤存堂刊本: preface dated 康熙四十有三年六月既望, ie 1704-7-17
+
+## 玉台新詠
+Compilation: a583
+
+See「《玉台新詠》的編者與梁陳文學思想的實際」.
 
 ## 援鶉堂筆記
 初刻二十八卷: c1819
