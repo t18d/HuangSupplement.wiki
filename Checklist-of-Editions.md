@@ -1078,6 +1078,12 @@ Publication: 1902–7
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%B1
 
+## 新文化辭書
+By 唐敬杲
+
+1st edn: 民國十二年十月, ie 1923  
+2nd edn: 民國十三年三月, ie 1924
+
 ## 新譯英和辭典
 
 https://dl.ndl.go.jp/pid/870151
