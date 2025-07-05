@@ -756,6 +756,15 @@ https://commons.m.wikimedia.org/wiki/File:NCL-02251_2_%E5%B9%B3%E6%92%AD%E5%85%A
 
 > NCL-02251: c1601
 
+## 齊東野語
+2nd preface dated 至元辛卯孟春, ie 1291
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/ovk7twkfkfpjv49a
+
+> 829983-8: 正德十年刻本, ie c1515
+
+See「《齊東野語》版本述略」.
+
 ## 泣紅亭
 Composition: c1875  
 Editio princeps: 1939  
@@ -1152,6 +1161,8 @@ PS: 嘉泰二年十月初五日, ie 1202-10-22
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999010901
 
 > 05021: 嘉靖41年刋本, ie c1562
+
+See further「國家珍貴古籍潘景鄭跋本《野客叢書》」.
 
 ## 一層樓
 Composition: c1865  
