@@ -1452,6 +1452,10 @@ See「寧波最早的近代中文報刊《中外新報》（1854-1861）原件�
 
 ### 香港
 
+https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111852_%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%A4%96%E6%96%B0%E5%A0%B1.pdf
+
+> 庚午年二月十六日, ie 1870-3-17
+
 ## 中學生理教科書
 Translated by 何燏時
 
