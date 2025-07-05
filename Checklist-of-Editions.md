@@ -1434,6 +1434,20 @@ Phonology: Sung
 
 See「從聲韻看《中藏經》之成書時代」&「《中藏經》成書時代考述」.
 
+## 中外新報
+### 寧波
+1854–58: Macgowan
+
+https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111860_%E4%B8%AD%E5%A4%96%E6%96%B0%E5%A0%B1_v.1_no.2.pdf \
+https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111873_%E4%B8%AD%E5%A4%96%E6%96%B0%E5%A0%B1_v.1_no.4.pdf \
+https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111885_%E4%B8%AD%E5%A4%96%E6%96%B0%E5%A0%B1_v.1_no.10.pdf
+
+> 1859–69: Inslee
+
+https://da.dl.itc.u-tokyo.ac.jp/portal/en/assets/623fad25-2482-5d73-4db6-7ee8b0c432b6
+
+> Japanese reprint
+
 ## 中學生理教科書
 Translated by 何燏時
 
