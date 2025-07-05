@@ -1145,6 +1145,14 @@ https://www.google.com/books/edition/Diccionario_portuguez_china_no_estilo_vu/BY
 
 See further「《洋漢合字彙》漢譯釋詞的語言特點」.
 
+## 野客叢書
+Preface: 慶元改元三月戊申日, ie 1195-5-4 \
+PS: 嘉泰二年十月初五日, ie 1202-10-22
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999010901
+
+> 05021: 嘉靖41年刋本, ie c1562
+
 ## 一層樓
 Composition: c1865  
 Editio princeps: 1938  
