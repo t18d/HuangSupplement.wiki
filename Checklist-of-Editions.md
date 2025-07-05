@@ -1448,6 +1448,10 @@ https://da.dl.itc.u-tokyo.ac.jp/portal/en/assets/623fad25-2482-5d73-4db6-7ee8b0c
 
 > Japanese reprint
 
+See「寧波最早的近代中文報刊《中外新報》（1854-1861）原件及其日本版之考究」.
+
+### 香港
+
 ## 中學生理教科書
 Translated by 何燏時
 
