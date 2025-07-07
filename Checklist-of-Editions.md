@@ -66,7 +66,11 @@ https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 ## _A Chinese-English Dictionary_
 By Giles
 
-https://archive.org/embed/chineseenglishdi01gile  
+https://archive.org/details/gileschineseenglishdictionary/
+
+> 1st edn, 1892
+
+https://archive.org/details/chineseenglishdi01gile  
 https://archive.org/details/chineseenglishdi02gile  
 https://archive.org/details/chineseenglishdi03gile
 
