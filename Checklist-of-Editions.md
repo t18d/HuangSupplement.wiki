@@ -932,6 +932,13 @@ Su Hsiao-hua was right when he wrote:
 
 —「從校勘記考南北朝七史的版本系統」
 
+## _A Syllabic Dictionary of the Chinese Language_
+By S. Wells Williams 
+
+https://www.google.com/books/edition/A_Syllabic_Dictionary_of_the_Chinese_Lan/2Y02m4wV_GsC?hl=en
+
+> 1874
+
 ## 太平廣記
 Composition: 太平興國三年八月十三日, ie 978-9-17
 
