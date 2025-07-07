@@ -510,6 +510,9 @@ https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 成書：1039  
 顧氏補刊本：嘉慶十九年（1814）
 
+## 校邠廬抗議
+Preface dated 咸豐十一年十月, ie 1861
+
 ## 校改國音字典
 Publication: 1924
 
