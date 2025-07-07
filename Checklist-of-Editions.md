@@ -513,6 +513,13 @@ https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 ## 校邠廬抗議
 Preface dated 咸豐十一年十月, ie 1861
 
+https://www.google.com/books/edition/%E6%A0%A1%E9%82%A0%E5%BB%AC%E6%8A%97%E8%AD%B0/t3AsAAAAYAAJ?hl=en \
+https://catalog.hathitrust.org/Record/100368108
+
+> 光緒十年冬豫章刻本: c1884
+
+See further『校邠廬抗議·匯校』.
+
 ## 校改國音字典
 Publication: 1924
 
