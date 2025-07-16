@@ -89,6 +89,14 @@ https://annas-archive.org/scidb/10.2307/40726971
 
 > editio princeps
 
+## 乘查筆記
+Hsin (2013) was incorrect on the origins of the spelling 槎. It was on the title page of the 1st edn in spite of 查 in the text. The more likely reason is the need of calligraphy: 槎 is in _Shuo wen_ (albeit in its etymological sense), which 查/楂 isn’t.
+
+https://www.google.com/books/edition/%E4%B9%98%E6%9F%A5%E7%AD%86%E8%A8%98/uuMNn1JJ6NsC?hl=en
+
+> Title page: 同治戊辰首夏, ie 1868 \
+2nd/3rd prefaces: 同治八年冬十月, ie 1869
+
 ## _Chinese Repository_
 Publication: 1832–51
 
