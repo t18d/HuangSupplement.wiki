@@ -780,11 +780,11 @@ https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/
 See「《齊東野語》版本述略」.
 
 ## 泣紅亭
-Composition: c1875  
-Editio princeps: 1939  
+Composition: c1875 \
+Editio princeps: 1939 \
 Translation: 1981
 
-—「尹湛納希小說傳播研究」
+See「尹湛納希小說傳播研究」.
 
 ## 潛龍馬再興七姑傳
 古本小說集成：萬曆刋本
@@ -796,8 +796,11 @@ https://commons.m.wikimedia.org/wiki/Category:1806_books_from_China
 
 > A03226: editio princeps
 
+## 清稗類鈔
+1st edn: Nov 1917
+
 ## 清六通
-ie, 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
+ie 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
 
 Composition: c1789
 
