@@ -898,6 +898,16 @@ By 林則徐 et al.
 Composition: 道光二十一年前, ie a1841  
 Publication: q.v. 海國圖志
 
+## 宋朝事實
+1–30 _chüan_: a1125 \
+31–60 _chüan_: a1155
+
+https://www.shidianguji.com/ens/book/SK1140
+
+> 四庫本
+
+See「《宋朝事实》研究」.
+
 ## 宋書
 紀傳：永明六年二月, ie 488  
 志：a513
