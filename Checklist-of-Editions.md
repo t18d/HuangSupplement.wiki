@@ -8,6 +8,19 @@ https://books.google.com/books?id=cNhxjiU7yxMC
 
 See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b000771).
 
+## 八旗通志
+### 八旗通志初集
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=14&showType=1&indexName=data_442&fid=008044354-0
+
+> 1st edn, c1739
+
+### 欽定八旗通志
+
+_Ssu k’u_ edn: c1806
+
+See「兩部《八旗通志》比較研究」.
+
 ## 百尺梧桐閣集
 By 汪懋麟
 
