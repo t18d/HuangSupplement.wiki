@@ -1074,6 +1074,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 
 > 09619 詩一卷雜文一卷紹熙三年曾集刻本, ie c1192
 
+## 天方至聖實錄
+Composition: 甲辰正月, ie 1724
+
+See「 『天方至聖實錄』概述」.
+
 ## 天主教要
 Rev. edn: 1605
 
