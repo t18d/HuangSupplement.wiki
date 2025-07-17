@@ -628,6 +628,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=
 
 > 265 267480 297-_chüan_ edn: c1755
 
+See『「經義考」研究』.
+
 ## 静嘉堂文庫所藏宋元版
 
 https://commons.m.wikimedia.org/wiki/Category:Scans_from_the_Seikado_Bunko_Library
