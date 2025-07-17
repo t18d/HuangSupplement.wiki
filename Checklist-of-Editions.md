@@ -153,13 +153,18 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%8D%E8%A8%82%E7%9B%B4%E9%9F%
 
 See「《崇禎曆書》的成書前後」.
 
-For authorship of individual books, see [《崇禎曆書》考](https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfhQHstx_oOBLmugX_OHwzV0N0viB4eTZsTHJmiChvTan&imgType=Bn5sH4BGpJw=&key=C9sv6KavELDsPL9bC1PQkqVgHT79Bo4WBzltvtrljRQeVVU9OyINO4qBZJhLTxWd&xmlId=0006444977), 138–58.
+For authorship of individual books, see[《崇禎曆書》考](https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfhQHstx_oOBLmugX_OHwzV0N0viB4eTZsTHJmiChvTan&imgType=Bn5sH4BGpJw=&key=C9sv6KavELDsPL9bC1PQkqVgHT79Bo4WBzltvtrljRQeVVU9OyINO4qBZJhLTxWd&xmlId=0006444977), 138–58.
 
 https://www.shuge.org/meet/topic/25966/
 
 > Oxon. Sinica 897 明刋本
 
 For other versions, see 「《崇禎曆書》存本考」.
+
+## 初刻拍案驚奇
+1st edn: 崇禎元年, ie c1628
+
+See「“兩拍”版本考述」.
 
 ## 初使泰西紀
 Completion: c1870  
@@ -318,6 +323,11 @@ Composition: a1878
 http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=data_892&fid=GBZX0301015680
 
 > 光緒四年孟秋京都聚珍堂活字印本: 1878
+
+## 二刻拍案驚奇
+1st edn: 崇禎五年, ie c1632
+
+See「“兩拍”版本考述」.
 
 ## 二十年目睹之怪現狀
 1st edn: 光緒三十二年廣智書局排印本, ie c1906
