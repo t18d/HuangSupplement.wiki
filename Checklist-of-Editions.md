@@ -1020,6 +1020,11 @@ https://dl.ndl.go.jp/pid/2938262
 
 > 2nd edn, 1892
 
+## 說岳全傳
+Composition: 乾隆九年, ie c1744
+
+See now「《說岳全傳》成書年代新證」&「《說岳全傳》之版本流變」.
+
 ## 四庫全書
 ### 文淵閣
 Final correction: 乾隆五十六年十二月十六日, ie 1792-1-9
