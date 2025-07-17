@@ -1,6 +1,4 @@
 ## 澳門記略
-By 印–张
-
 Preface dated 乾隆十六年七夕, ie 1751-8-27
 
 https://www.shuge.org/view/aomen_ji_lve/  
@@ -48,8 +46,6 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=48bb6463fdf8c77c4c8b
 See「《白氏六帖》及其續書研究」.
 
 ## 百尺梧桐閣集
-By 汪懋麟
-
 ### 遺稿詩十卷
 
 https://commons.m.wikimedia.org/w/index.php?title=File%3AHarvard_drs_51814296_%E7%99%BE%E5%B0%BA%E6%A2%A7%E6%A1%90%E9%96%A3%E9%9B%86_v.8_%E9%81%BA%E7%A8%BF.pdf
@@ -66,15 +62,13 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%AF%B6%E9%A1%8F%E5%A0%82%E7%A7%
 See further「《寶顏堂秘笈》編校研究」.
 
 ## 病榻夢痕錄
-Editio princeps: 嘉慶元年, ie c1796
+1st edn: 嘉慶元年, ie c1796
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=data_892&fid=312001007520
 
 > XD104 嘉慶間刋本
 
 ## 博物學初步講義
-By 杜—杜
-
 1st edn: 民國元年十二月, ie 1912
 
 https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&jump=list
@@ -142,8 +136,6 @@ Publication: 1832–51
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
 ## 重訂直音篇
-By 章黼
-
 Preface dated 成化十三年臘月, ie 1478
 
 https://commons.m.wikimedia.org/wiki/Category:%E9%87%8D%E8%A8%82%E7%9B%B4%E9%9F%B3%E7%AF%87
@@ -157,7 +149,7 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%8D%E8%A8%82%E7%9B%B4%E9%9F%
 第四次進呈：〃 〃 七年七月十九, ie 1634-8-12  
 第五次進呈：〃 〃 七年十一月二十四, ie 1635-1-12
 
-—「《崇禎曆書》的成書前後」
+See「《崇禎曆書》的成書前後」.
 
 For authorship of individual books, see [《崇禎曆書》考](https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfhQHstx_oOBLmugX_OHwzV0N0viB4eTZsTHJmiChvTan&imgType=Bn5sH4BGpJw=&key=C9sv6KavELDsPL9bC1PQkqVgHT79Bo4WBzltvtrljRQeVVU9OyINO4qBZJhLTxWd&xmlId=0006444977), 138–58.
 
@@ -399,6 +391,14 @@ See further「呂南公研究」.
 ## 廣韻
 成書：1007  
 定名『大宋重修廣韻』：1008
+
+## 國朝柔遠記
+By 潘乃光
+
+Composition: 光緒五年, ie c1879 \
+1st edn: 光緒十七年, ie c1891
+
+See「谁是历史的撰写者——《国朝柔远记》撰写真相与清代幕府代撰问题」.
 
 ## 國朝文類
 Compilation: prefaces dated 元統二年四五月, ie 1334
