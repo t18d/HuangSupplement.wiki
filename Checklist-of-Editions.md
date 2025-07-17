@@ -528,7 +528,7 @@ See『宋人總集敘錄』.
 https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 
 ## 吉林通志
-Compilation: c1900
+1st edn: memorial dated 光緒二十六年五月十九日, ie 1900
 
 See「清代《吉林通志》纂修探析」.
 
@@ -836,6 +836,11 @@ See「尹湛納希小說傳播研究」.
 
 ## 潛龍馬再興七姑傳
 古本小說集成：萬曆刋本
+
+## 黔書
+Preface dated 康熙二十九年九月, ie 1690
+
+See「探索治黔之法：清代貴州巡撫田雯及其《黔書》述評」.
 
 ## 潛研堂文集
 Preface dated 嘉慶十一年九月, ie 1806
