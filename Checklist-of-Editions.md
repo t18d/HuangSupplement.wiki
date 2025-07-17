@@ -953,6 +953,11 @@ https://commons.m.wikimedia.org/wiki/Category:%E6%99%82%E5%8B%99%E5%A0%B1
 
 > 1896–8
 
+## 蜀中廣記
+Composition: 萬曆四十二年, ie c1614
+
+See further「蜀事之淵藪——略談《蜀中廣記》的出版」.
+
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
 
