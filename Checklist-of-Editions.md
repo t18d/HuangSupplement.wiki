@@ -871,6 +871,12 @@ https://commons.m.wikimedia.org/wiki/File:NLC416-09jh004289-40837_%E6%96%BD%E5%8
 
 > 廣益書局民國三十六年三月新二版, ie 1947
 
+## 時務報
+
+https://commons.m.wikimedia.org/wiki/Category:%E6%99%82%E5%8B%99%E5%A0%B1
+
+> 1896–8
+
 ## 雙鳳奇緣
 古本小說叢刊：嘉慶二十一年（1816/7）兆敬堂刋本
 
