@@ -504,6 +504,36 @@ https://www.google.com/books/edition/Diccionario_china_portuguez/roE-AQAAIAAJ?hl
 
 See [江沙維《漢洋合字彙》音系性質探討](https://fah.um.edu.mo/wp-content/uploads/2021/06/%E6%BE%B3%E9%96%80%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%88%8A48%E6%9C%9F_2016%E4%B8%8B.pdf).
 
+## 航海述奇
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072055
+
+> 稿本
+
+### 再述奇
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072058
+
+### 三述奇
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072060
+
+### 四述奇
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072065
+
+### 五述奇
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072066
+
+### 六述奇
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072135
+
+### 八述奇
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072068
+
 ## 和文漢讀法
 
 ①梁启超手抄本（1899年3～4月）→②沈翔云编印《和文汉读法》（1900年6月）→③励志会增补《和文汉读法》（1900年7月）→④忧亚子增广《再版和文汉读法》（1901年11月中旬以前）→⑤丁福保重印《（增订第三版）和文汉读法》（1901年9～10月）→⑥京大藏梦花卢氏增刊本《和文汉读法》（1901年12月～1902？）
