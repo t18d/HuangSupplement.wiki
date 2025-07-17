@@ -23,6 +23,7 @@ See「兩部《八旗通志》比較研究」.
 
 ##  白氏六帖
 Originally: 經史事類/事類集要 \
+Compilation: c845 \
 1st edn: a938
 
 https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/10161uJ-7m0f
@@ -30,6 +31,7 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/10161uJ-7m0f
 > 004559–60 江戶影寫天理圖書館藏宋紹興刊本
 
 ### 新雕白氏六帖事類添注出經
+Commentary: a1053
 
 https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=48bb6463fdf8c77c4c8b515b0c1344adfDczOTg40.amrJnD1e_T8oMpryYstpHrr3THYx7MqjfzeSXOEgBss_&page=115&whereString=&sourceWhereString=&SourceID=1&HasImage=
 
@@ -680,6 +682,15 @@ Publication: 1887–98
 https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=kokuminnotomo
 
 > 1887–95
+
+## 孔氏六帖
+Compilation: a1134
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9695HfKmTlS \
++ \
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000908
+
+> 014256–74+12363 乾道二年韓仲通泉州初刻本, ie c1166
 
 ## 快雪堂集
 See「馮夢禎年譜及詩文繫年」in [馮夢禎研究](http://ir.lib.scu.edu.tw:8080/bitstream/987654321/11729/1/104SCU00045015-001.pdf) for dating of individual writings.
