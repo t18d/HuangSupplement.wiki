@@ -532,6 +532,13 @@ https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAI
 
 > 3rd edn, 1887
 
+## 寰宇通志
+Compilation: 景泰七年, ie c1456
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2b89b13badc0caa469ccf5e207433ca4fDYyOTQy0.ofM9RtuTYVQOpDxp_o10TZR2F7HxEatG4NPxA6U_yEY_&page=54&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 03199 景泰內府刊初印本
+
 ## 皇朝文鑒
 Compilation: 淳熙六年正月, ie 1179
 
