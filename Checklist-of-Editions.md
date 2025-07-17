@@ -527,6 +527,11 @@ See『宋人總集敘錄』.
 
 https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 
+## 吉林通志
+Compilation: c1900
+
+See「清代《吉林通志》纂修探析」.
+
 ## 集韻
 成書：1039  
 顧氏補刊本：嘉慶十九年（1814）
