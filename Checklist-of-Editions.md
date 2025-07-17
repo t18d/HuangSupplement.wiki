@@ -21,6 +21,22 @@ _Ssu k’u_ edn: c1806
 
 See「兩部《八旗通志》比較研究」.
 
+##  白氏六帖
+Originally: 經史事類/事類集要 \
+1st edn: a938
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/10161uJ-7m0f
+
+> 004559–60 江戶影寫天理圖書館藏宋紹興刊本
+
+### 新雕白氏六帖事類添注出經
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=48bb6463fdf8c77c4c8b515b0c1344adfDczOTg40.amrJnD1e_T8oMpryYstpHrr3THYx7MqjfzeSXOEgBss_&page=115&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 07798 南宋坊刊本
+
+See「《白氏六帖》及其續書研究」.
+
 ## 百尺梧桐閣集
 By 汪懋麟
 
