@@ -195,7 +195,6 @@ By Richard Wilhelm
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 
 ## _Dicionário Português-Chinês_
-
 Composition: 1583-6-19 (Zamponi)
 
 See [Per una nuova immagine del dizionario portoghese-cinese attribuito a Ricci e Ruggieri](https://www.academia.edu/18469660/Zamponi_R_2012_Per_una_nuova_immagine_del_dizionario_portoghese_cinese_attribuito_a_Matteo_Ricci_e_Michele_Ruggieri_In_Humanitas_Attualit%C3%A0_di_Ricci_Testi_fortuna_interpretazioni_ed_by_F_Mignini_Quodlibet_Macerata_pp_65_101?source=swp_share).
@@ -237,7 +236,7 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/Xo
 q.v. [武則天四大奇案](#武則天四大奇案)
 
 ## 地質學簡易教科書
-西曆一千九百零二年上海廣智書局承印
+Publication: 西曆一千九百零二年上海廣智書局承印
 
 ## 東塾集
 梁–陳刋本：光緒十二年, ie c1886  
@@ -260,8 +259,6 @@ https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%
 > 癸巳年九月 – 甲午年四月 (乙未刋)
 
 ## 讀書脞錄
-By 孫志祖
-
 Composition: a1799
 
 https://commons.m.wikimedia.org/wiki/File:NLC892-411999004510-106848_%E8%AE%80%E6%9B%B8%E8%84%9E%E9%8C%84_%E8%AE%80%E6%9B%B8%E8%84%9E%E9%8C%84%E7%BA%8C%E7%B7%A8_%E7%AC%AC1%E5%86%8A.pdf  
@@ -294,8 +291,7 @@ https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA
 
 See [俄羅斯漢學家記錄的清末官話](https://nccur.lib.nccu.edu.tw/handle/140.119/78081).
 
-## 俄漢合璧増補字彙
-By Попов
+### 俄漢合璧増補字彙
 
 https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?hl=en
 
@@ -422,7 +418,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 See「《國朝文類》元明刻本新探」&「《國朝文類》元刊小字本探微」.
 
 ## 國音常用字彙
-Publication: 1932  
+Publication: 1932 \
 Phonology: Peking
 
 https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9F%B3%E5%B8%B8%E7%94%A8%E5%AD%97%E5%BD%99.pdf
@@ -445,7 +441,7 @@ Publication: 1947
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
 ## 海國圖志
-By 林–魏
+By 林&魏
 
 First preface dated 道光二十有二載嘉平月, ie 1843-1, but Wei was getting ahead of himself; see [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4.
 
@@ -472,8 +468,6 @@ https://www.shuge.org/meet/topic/19484/#:~:text=一百卷
 Dates are approximate because each edition saw multiple revised printings; see  [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229.
 
 ## 海國聞見錄
-By 陳倫炯
-
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
 
 ## _Hand Book of New Terms and Newspaper Chinese_
@@ -493,8 +487,6 @@ https://hdl.loc.gov/loc.wdl/wdl.17857
 See further「《韓非子》“乾道本”流傳始末」.
 
 ## 漢隸字源
-By 婁機
-
 Preface dated 慶元三年十二月朔旦, ie 1198-1-9
 
 https://commons.m.wikimedia.org/wiki/File:NCL-00988_%E6%BC%A2%E9%9A%B8%E5%AD%97%E6%BA%90.pdf
@@ -516,7 +508,7 @@ See [江沙維《漢洋合字彙》音系性質探討](https://fah.um.edu.mo/wp-
 
 ①梁启超手抄本（1899年3～4月）→②沈翔云编印《和文汉读法》（1900年6月）→③励志会增补《和文汉读法》（1900年7月）→④忧亚子增广《再版和文汉读法》（1901年11月中旬以前）→⑤丁福保重印《（增订第三版）和文汉读法》（1901年9～10月）→⑥京大藏梦花卢氏增刊本《和文汉读法》（1901年12月～1902？）
 
-—『東來東往：近代中日之間的語詞概念』
+See『東來東往：近代中日之間的語詞概念』.
 
 ## 湖海樓叢書
 
@@ -594,9 +586,7 @@ Publication: 1924
 https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
 
 ## 戒庵老人漫筆
-By 李詡
-
-正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7  
+正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7 \
 小字：順治五年（1648）
 
 ## 金匱玉函要略方
@@ -614,8 +604,6 @@ https://www.shuge.org/view/jin_ping_mei_ci_hua/
 See further「台北故宮博物院藏《金瓶梅詞話》的版本形態及其文獻價值」.
 
 ## 金石文字辨異
-By 邢澍
-
 Postface dated 嘉慶十五年五月端節前一日, ie 1810-6-5
 
 https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%97%E8%BE%A8%E7%95%B0
@@ -630,8 +618,6 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%
 Forged by Miao Ch’üan-sun?
 
 ## 經典文字辨證書
-By 畢沅
-
 Preface dated 乾隆昭陽亶安歲九月望日, ie 1783-10-10
 
 https://commons.m.wikimedia.org/w/index.php?title=File%253ANLC416-06jh008483-16838_%E7%B6%93%E5%85%B8%E6%96%87%E5%AD%97%E8%BE%A8%E8%AD%89%E6%9B%B8_%E9%9F%B3%E5%90%8C%E7%BE%A9%E7%95%B0%E8%BE%A8.pdf&page=4
@@ -906,8 +892,6 @@ Composition: c1789
 See「中國史學史資料辨析五則」114.
 
 ## 日本國志
-By 黃遵憲
-
 Composition: 1887  
 Publication: 1895
 
@@ -936,7 +920,7 @@ q.v. [施公案](#九十七回)
 
 ## 施公案
 ### 九十七回
-Editio princeps: preface dated 嘉慶戊午年孟冬月, ie 1798
+1st edn: preface dated 嘉慶戊午年孟冬月, ie 1798
 
 https://annas-archive.org/md5/3a026cc6ff906e610e261fdba35cefb8
 
@@ -992,7 +976,7 @@ https://annas-archive.org/md5/22bae044abd5f1a849fea523c27224ec
 
 > 故殿025488–025631
 
-—「四庫提要諸本分析」
+See「四庫提要諸本分析」.
 
 ## 四聲篇海
 https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
@@ -1003,7 +987,7 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89
 
 > 元前至元間刊本
 
-—[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX)
+See[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX).
 
 ## 四洲志
 By 林則徐 et al.
@@ -1079,8 +1063,6 @@ https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=043754
 > 558･6 南宋前期刊: ?c1147
 
 ## 泰西學案
-By 王闌
-
 Preface dated 陽曆八月 & signed in Tokyo  
 Published in Tokyo on 光緒二十九年七月十日, ie 1903-9-1
 
@@ -1177,8 +1159,6 @@ https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
 > 淳熙八年（1181）尤刻本
 
 ## 五經蠡測
-By 蒋悌生
-
 Preface dated 洪武庚戌八月甲子, ie 1370-8-29
 
 https://commons.m.wikimedia.org/wiki/Category:%E4%BA%94%E7%B6%93%E8%A0%A1%E6%B8%AC  
@@ -1195,13 +1175,9 @@ Preface dated 大曆十一年六月七日, ie 776-6-27
 Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
 
 ## 物理小識
-By 方以智
-
 Publication: 1664
 
 ## 西洋文化史綱
-By 劉炳榮
-
 Publication: 民國十五年三月初版, ie 1926
 
 ## 俠女奇緣
@@ -1222,8 +1198,6 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=da
 > D8690500 光緒十六年北京文光樓刊本: c1890
 
 ## 新爾雅
-By 汪–葉
-
 Publication: 光緒二十九年七月, ie 1903
 
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
@@ -1234,8 +1208,6 @@ Publication: 1902–7
 https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%B1
 
 ## 新文化辭書
-By 唐敬杲
-
 1st edn: 民國十二年十月, ie 1923  
 2nd edn: 民國十三年三月, ie 1924
 
@@ -1315,7 +1287,7 @@ Composition: c1865
 Editio princeps: 1938  
 Translation: 1963
 
-—「尹湛納希小說傳播研究」
+See「尹湛納希小說傳播研究」.
 
 ## 英國文語凡例傳
 By Morrison
@@ -1446,8 +1418,6 @@ Publication: 1924–30
 https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 
 ## 語言自邇集
-By Wade
-
 Phonology: Peking
 
 https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
@@ -1515,7 +1485,6 @@ Sung and Tu (2022) wrote
 See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及“三十種”的分類和分期」.
 
 ## 遠西奇器圖說錄最
-By Schreck–王徵
 
 > 又稱“惠世奇器圖說錄最”、“奇器圖說錄最”
 
@@ -1557,8 +1526,6 @@ https://annas-archive.org/md5/1f845c77b84e22a181e294344f5ec0a6
 See further「西夏文《貞觀政要》底本來源考」&「《貞觀政要》元、明刻本比較」.
 
 ## 偵探談二
-By 冷血
-
 光緒二十九年十二月發行, ie 1904
 
 ## 珍珠舶
@@ -1572,8 +1539,6 @@ https://annas-archive.org/md5/480d76efe02c2641e92ed99be056b5a2
 > ii: 2nd edn, 1904
 
 ## 正字通
-By 廖文英
-
 Publication: 1671
 
 q.v. [字彙辯](#字彙辯)
@@ -1625,8 +1590,6 @@ https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111852_%E9%A6%99%E6%B8%
 See「[伍廷芳兄弟與《香港中外新報》的關係](https://m.mp.oeeee.com/a/BAAFRD000020230225767805.html)」.
 
 ## 中學生理教科書
-Translated by 何燏時
-
 Published in Tokyo, distributed in Shanghai
 
 光緒二十八年八月十日發行, ie 1902-9-11
@@ -1647,31 +1610,22 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000615_%E9%87%8D%E5%8
 See further「《諸病源候論》版本流傳考」.
 
 ## 字典集成
-By 鄺其照
 
 https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 
 > 1st edn, 1868 + 2nd edn, 1875
 
 ## 字彙
-By 梅膺祚
-
 Publication: 1615
 
 ## 字彙辯
-By 張自烈
-
 Publication: 1627
 
 ## 字彙補
-By 吳任臣
-
 Preface dated 康熙五年上巳日, ie 1666-4-6
 
 ## 字鑑
-By 李文仲
-
-元至治間, ie 1321–3
+Publication: 元至治間, ie 1321–3
 
 ## 祖傳天主十誡
 1st edn: 1583
