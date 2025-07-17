@@ -1133,6 +1133,15 @@ https://archive.org/stream/JapSin-1-54/Js1-54-web#page/n0/mode/1up
 
 See [《天主實錄》各版本情況及創作源流淺析](https://journal.ipm.edu.mo/images/journal_c/2016_4/201604-081-090.pdf).
 
+## 條麓堂集
+Composition: a1585
+
+https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F1000000000000105138&ID=&NO=1&TYPE=JPEG&DL_TYPE=pdf
+
+> 集048－0001 万暦24年刋本, ie c1596
+
+See further「張四維年譜」.
+
 ## 桐城吳先生全書
 Publication: 1904–?1928
 
