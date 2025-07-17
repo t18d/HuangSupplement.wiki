@@ -615,6 +615,19 @@ https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_d
 
 > iii: 1889
 
+## 經義考
+Composition: c1699
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/11120LxzJnHA#5bF
+
+> 010764–73 稿本十冊
+
+167-_chüan_ edn: c1705
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=001084843
+
+> 265 267480 297-_chüan_ edn: c1755
+
 ## 静嘉堂文庫所藏宋元版
 
 https://commons.m.wikimedia.org/wiki/Category:Scans_from_the_Seikado_Bunko_Library
