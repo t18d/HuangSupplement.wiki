@@ -555,6 +555,10 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2b89b13badc0caa469cc
 
 > 03199 景泰內府刊初印本
 
+## 皇朝經世文三編
+1st edn: 光緒丁酉秋, ie 1897 \
+Corrected edn: 〃 〃 戊戌三月, ie 1898
+
 ## 皇朝文鑒
 Compilation: 淳熙六年正月, ie 1179
 
