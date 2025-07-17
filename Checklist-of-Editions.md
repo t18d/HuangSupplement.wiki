@@ -27,6 +27,8 @@ https://commons.m.wikimedia.org/wiki/File:SBL076_%E5%94%90%E5%AE%8B%E7%99%BD%E5%
 
 > SBL076 南宋建安刋存38卷
 
+See「《白氏六帖》及其續書研究」.
+
 ##  白氏六帖
 Originally: 經史事類/事類集要 \
 Compilation: c845 \
@@ -697,6 +699,8 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9695HfKmTlS \
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000908
 
 > 014256–74+12363 乾道二年韓仲通泉州初刻本, ie c1166
+
+See「《白氏六帖》及其續書研究」.
 
 ## 快雪堂集
 See「馮夢禎年譜及詩文繫年」in [馮夢禎研究](http://ir.lib.scu.edu.tw:8080/bitstream/987654321/11729/1/104SCU00045015-001.pdf) for dating of individual writings.
