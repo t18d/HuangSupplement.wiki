@@ -531,6 +531,13 @@ https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 成書：1039  
 顧氏補刊本：嘉慶十九年（1814）
 
+## 劍俠駭聞
+
+https://commons.wikimedia.org/wiki/File:NCL-002439648_%E4%B9%9D%E5%8D%81%E5%85%AD%E5%8A%8D%E4%BF%A0%E9%A7%AD%E8%81%9E_v.1.pdf \
+https://commons.wikimedia.org/wiki/File:NCL-002439649_%E4%B9%9D%E5%8D%81%E5%85%AD%E5%8A%8D%E4%BF%A0%E9%A7%AD%E8%81%9E_v.2.pdf
+
+> 2nd edn, 1919
+
 ## 校邠廬抗議
 Preface dated 咸豐十一年十月, ie 1861
 
