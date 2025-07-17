@@ -619,6 +619,17 @@ See「清代《吉林通志》纂修探析」.
 成書：1039  
 顧氏補刊本：嘉慶十九年（1814）
 
+## 見聞隨筆
+Composition: 同治十年刊於天空海闊之居, ie 1871 \
+1st edn: before 〃 〃 十一年十二月十六日, ie c1872
+
+See「晚清筆記小說『見聞隨筆』考述」.
+
+## 見聞續筆
+Composition: 光緒二年刻於天空海闊之居, ie 1876
+
+See「晚清小說家齊學裘及其『見聞續筆』考述」.
+
 ## 劍俠駭聞
 
 https://commons.wikimedia.org/wiki/File:NCL-002439648_%E4%B9%9D%E5%8D%81%E5%85%AD%E5%8A%8D%E4%BF%A0%E9%A7%AD%E8%81%9E_v.1.pdf \
