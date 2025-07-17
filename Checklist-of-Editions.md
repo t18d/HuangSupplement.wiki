@@ -21,6 +21,12 @@ _Ssu k’u_ edn: c1806
 
 See「兩部《八旗通志》比較研究」.
 
+## 白孔六帖
+
+https://commons.m.wikimedia.org/wiki/File:SBL076_%E5%94%90%E5%AE%8B%E7%99%BD%E5%AD%94%E5%85%AD%E5%B8%96.pdf
+
+> SBL076 南宋建安刋存38卷
+
 ##  白氏六帖
 Originally: 經史事類/事類集要 \
 Compilation: c845 \
