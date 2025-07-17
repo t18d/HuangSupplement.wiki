@@ -1328,6 +1328,11 @@ https://books.google.com/books/about/%E7%B9%A1%E5%83%8F%E5%B0%8F%E8%AA%AA.html?i
 
 > i–ix
 
+## 續金瓶梅
+Composition: a1661
+
+See「『續金瓶梅』成書年代新考」.
+
 ## 續資治通鑒長編
 五朝: c1168  
 九朝: c1177
