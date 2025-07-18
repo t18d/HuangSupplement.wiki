@@ -267,6 +267,15 @@ Publication: 民國61, ie 1972
 
 https://commons.m.wikimedia.org/w/index.php?title=File:SSID-10483965_%E8%BF%91%E4%BB%A3%E4%B8%AD%E5%9C%8B%E5%8F%B2%E6%96%99%E5%8F%A2%E5%88%8A_762_%E6%9D%B1%E5%A1%BE%E7%BA%8C%E9%9B%86.pdf&page=242
 
+## 東西洋考
+Foreword dated 萬曆丁巳嘉平月之廿日, ie 1618
+
+https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F1000000000000097754&ID=&NO=1&TYPE=JPEG&DL_TYPE=pdf
+
+> 292-0173 萬曆四十六年王起宗刻本
+
+See「四庫本《東西洋考》版本考述」.
+
 ## 東西洋考每月統記傳
 https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/  
 https://annas-archive.org/md5/fdd1400c26bc8d07076829bf72db6a0c
@@ -995,6 +1004,10 @@ See「中國史學史資料辨析五則」114.
 
 ## 全邊略記
 1st preface dated 崇祯元年著雍执徐月次析木, ie 1628
+
+https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F1000000000000097618&ID=&NO=1&TYPE=JPEG&DL_TYPE=pdf
+
+> 292-0136 崇祯元年刋本
 
 See further「《全邊略記》版本評釋」.
 
