@@ -3,7 +3,7 @@
 ## 澳門記略
 Preface dated 乾隆十六年七夕, ie 1751-8-27
 
-https://www.shuge.org/view/aomen_ji_lve/  
+https://www.shuge.org/view/aomen_ji_lve/ \
 https://books.google.com/books?id=cNhxjiU7yxMC
 
 See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b000771).
@@ -1198,6 +1198,15 @@ https://www.shuge.org/meet/topic/21233/
 
 See『《太平廣記》版本考述』.
 
+## 太平寰宇記
+Composition: a1002
+
+https://www.shuge.org/view/tai_ping_huan_yu_ji/
+
+> Sung fragments + Ch’ing
+
+See「《太平寰宇記》成書再探」.
+
 ## 太平聖惠方
 Composition: 淳化三年二月癸未賜, ie 992-3-25
 
@@ -1651,6 +1660,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999004654
 
 > 02022 明鈔本
+
+See「李吉甫與『元和郡縣圖志』研究」.
 
 ## 元刋雜劇三十種
 https://cadal.edu.cn/cardpage/bookCardPage?ssno=02111071&source=hj
