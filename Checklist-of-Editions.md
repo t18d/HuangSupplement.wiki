@@ -433,6 +433,12 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「《國朝文類》元明刻本新探」&「《國朝文類》元刊小字本探微」.
 
+## 國榷
+Composition: a1658 \
+Editio princeps: 1958
+
+See「談遷及其『國榷』新探」.
+
 ## 國音常用字彙
 Publication: 1932 \
 Phonology: Peking
