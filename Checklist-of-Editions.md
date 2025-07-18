@@ -1600,6 +1600,16 @@ See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及
 
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
 
+## 澤雅堂詩
+### 初刻
+Composition: 1858–72
+1st edn: 同治壬申, ie c1872
+
+### 二集
+1st edn: 光緒庚寅, ie c1890
+
+See「施補華研究」.
+
 ## 增攷孝經鄭氏解補證
 By 東條弘, style 一堂
 
