@@ -993,6 +993,11 @@ Composition: c1789
 
 See「中國史學史資料辨析五則」114.
 
+## 全邊略記
+1st preface dated 崇祯元年著雍执徐月次析木, ie 1628
+
+See further「《全邊略記》版本評釋」.
+
 ## 日本國志
 Composition: 1887  
 Publication: 1895
