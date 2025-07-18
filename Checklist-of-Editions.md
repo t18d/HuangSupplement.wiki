@@ -338,6 +338,11 @@ See「“兩拍”版本考述」.
 ## 二十年目睹之怪現狀
 1st edn: 光緒三十二年廣智書局排印本, ie c1906
 
+## 奉使俄羅斯行程錄
+Composition: 1688-5-30 ~ 1688-9-7
+
+See「張鵬翮年譜」.
+
 ## _A Grammar of the Chinese Colloquial Language_
 … _Commonly Called the Mandarin Dialect_
 
