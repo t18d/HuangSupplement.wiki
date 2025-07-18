@@ -1639,6 +1639,19 @@ https://annas-archive.org/md5/39b41a8cb4c8318e9de6747619b20e22
 
 > 1st edn, 1934
 
+## 元和郡縣圖志
+Rev. edn: 元和九年, ie c814
+
+https://gj.tianyige.com.cn/#/SearchPage/cae005f3e455d8e6a368ca65f3f8024e
+
+> 善1599 明鈔本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=0535
++ \
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999004654
+
+> 02022 明鈔本
+
 ## 元刋雜劇三十種
 https://cadal.edu.cn/cardpage/bookCardPage?ssno=02111071&source=hj
 
