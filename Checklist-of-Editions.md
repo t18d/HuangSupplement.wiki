@@ -1003,6 +1003,11 @@ https://annas-archive.org/md5/3704aa7166512b7b17de4089a1314fb1
 
 > 至治新刋, ie a1323
 
+## 三洲日記
+Composition: 1886–9
+
+See further「清季一個外交家的西洋社會觀」.
+
 ## 商務書館華英音韻字典集成
 https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ?hl=en&gl=US
 
