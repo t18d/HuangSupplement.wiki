@@ -167,6 +167,8 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%B1%8C%E8%BE%A6%E5%A4%B7%E5%8B%
 
 > 清內府鈔本
 
+See further「三朝『籌辦夷務始末』編纂考」.
+
 ## 初刻拍案驚奇
 1st edn: 崇禎元年, ie c1628
 
