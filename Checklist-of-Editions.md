@@ -161,6 +161,12 @@ https://www.shuge.org/meet/topic/25966/
 
 For other versions, see 「《崇禎曆書》存本考」.
 
+## 籌辦夷務始末
+
+https://commons.m.wikimedia.org/wiki/Category:%E7%B1%8C%E8%BE%A6%E5%A4%B7%E5%8B%99%E5%A7%8B%E6%9C%AB
+
+> 清內府鈔本
+
 ## 初刻拍案驚奇
 1st edn: 崇禎元年, ie c1628
 
