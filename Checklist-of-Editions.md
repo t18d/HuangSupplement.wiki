@@ -1046,6 +1046,11 @@ https://commons.m.wikimedia.org/wiki/Category:%E6%99%82%E5%8B%99%E5%A0%B1
 
 > 1896–8
 
+## 使德日記
+Composition: 1878-10-27 ~ 1879-1-21
+
+See further「一本雖薄卻重的晚清出洋大臣日記」.
+
 ## 蜀中廣記
 Composition: 萬曆四十二年, ie c1614
 
