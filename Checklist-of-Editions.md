@@ -77,6 +77,9 @@ https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&j
 
 > 5th edn: 民國六年五月, ie 1917
 
+## 采風記
+1st edn: 光緒乙未冬月袖海山房石印本, ie c1895
+
 ## 參天台五台山記
 Composition: 熙寧五年三月十五日 – 六年六月十二日, ie a1073
 
