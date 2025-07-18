@@ -1096,11 +1096,16 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89
 
 See[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX).
 
+## 四夷考
+1st(?) edn: 萬曆三十四年『蒼霞草』, ie c1606
+
+See「試論葉向高之《四夷考》內容、版本和史料價值」.
+
 ## 四洲志
 By 林則徐 et al.
 
 Composition: 道光二十一年前, ie a1841  
-Publication: q.v. 海國圖志
+Publication: q.v. [海國圖志](#海國圖志)
 
 ## 宋朝事實
 1–30 _chüan_: a1125 \
@@ -1184,7 +1189,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 ## 天方至聖實錄
 Composition: 甲辰正月, ie 1724
 
-See「�『天方至聖實錄』概述」.
+See「『天方至聖實錄』概述」.
 
 ## 天主教要
 Rev. edn: 1605
