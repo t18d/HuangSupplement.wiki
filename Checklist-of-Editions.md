@@ -192,6 +192,12 @@ See further「杜預年譜」.
 ## 大元聖政國朝典章
 q.v. [元典章](#元典章)
 
+## 蕩寇志
+Composition: c1851 \
+1st edn: c1853
+
+See「《蕩寇志》研究」.
+
 ## 德英華文科學字典
 By Richard Wilhelm
 
