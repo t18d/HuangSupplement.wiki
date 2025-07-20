@@ -99,6 +99,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 > 07829–30 南宋蜀刊小字本
 
+See「《冊府元龜》研究」.
+
 ## 插增田虎王慶忠義水滸傳
 古本小說集成：萬曆二十二年（1594）前
 
