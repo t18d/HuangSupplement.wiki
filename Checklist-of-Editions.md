@@ -87,6 +87,18 @@ https://annas-archive.org/md5/611041ed0394646a09fad94890803fe9
 
 > crit. edn based on 東福寺 manuscript: c1220
 
+## 冊府元龜
+Originally: 歷代君臣事跡 \
+Composition: 大中祥符六年八月壬申, ie 1013-9-20
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=CBM1545
+
+> 07828 南宋蜀刊小字本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=1471
+
+> 07829–30 南宋蜀刊小字本
+
 ## 插增田虎王慶忠義水滸傳
 古本小說集成：萬曆二十二年（1594）前
 
