@@ -1036,6 +1036,19 @@ Composition: c1789
 
 See「中國史學史資料辨析五則」114.
 
+## 清異錄
+Composition: a970
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999005602 \
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999009092 \
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999013756
+
+> 02408/03907/07557 明百卷本『說郛』抄本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999008639
+
+> 03528 隆庆壬申春叶氏菉竹堂刻本: 1572
+
 ## 全邊略記
 1st preface dated 崇祯元年著雍执徐月次析木, ie 1628
 
