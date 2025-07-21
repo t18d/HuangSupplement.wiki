@@ -401,16 +401,22 @@ https://annas-archive.org/md5/68e89dad8f542777e9bc57195fe7b9b6
 
 Not to be confused with the [1994 colloquial paraphrase](https://annas-archive.org/md5/06a46583700334f8b977aaa31a15a67a), cited unwittingly in some studies as a Republican source.
 
-## 古今譚概
+## 古今譚槩
 Preface dated 庚申春朝, ie 1620
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999010339
 
-> 04608 明墨憨斋刋本
+> 04608 庚申春朝墨憨斋刻『古今笑』
+
+https://annas-archive.org/md5/e0ae6ccc7975c6b9758367b74a878298
+
+> 明末蘇州閶門葉昆池刻本
 
 https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F1000000000000102715&ID=&NO=1&TYPE=JPEG&DL_TYPE=pdf
 
 > 308-0094 明末刋本
+
+See『馮夢龍「古今譚概」研究』.
 
 ## 古經解彙函
 同治十二年粵東書局刋, ie c1873
