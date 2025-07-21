@@ -1049,6 +1049,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 > 03528 隆庆壬申春叶氏菉竹堂刻本: 1572
 
+See「『清異錄』版本源流考」.
+
 ## 全邊略記
 1st preface dated 崇祯元年著雍执徐月次析木, ie 1628
 
