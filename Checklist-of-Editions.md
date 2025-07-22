@@ -824,6 +824,24 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253ASSID-13359385_%E4%B9%
 ## 九雲夢
 古本小說集成：嘉慶八年高麗刋本, ie c1803
 
+## 郡齋讀書志
+四卷本: a1162 \
+二十卷本: a1170
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9413fkWWg4m
+
+> 003689–93 淳祐九年至十年黎安朝袁州刊宋元遞修本: c1250–
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9441jaZezMp
+
+> 004659–66 嘉慶間阮元進呈影宛委別藏舊鈔衢本: a1820
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999007672
+
+> 02835 嘉慶24年汪氏藝芸書舍刻衢本: c1819
+
+See「《郡齋讀書志》成書重理」&「晁公武《郡齋讀書志》的版本源流和解題特點」.
+
 ## 国民之友
 Publication: 1887–98
 
