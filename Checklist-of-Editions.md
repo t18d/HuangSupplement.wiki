@@ -1118,6 +1118,16 @@ Composition: 1878-10-27 ~ 1879-1-21
 
 See further「一本雖薄卻重的晚清出洋大臣日記」.
 
+## 士禮居藏書題跋記
+Composition: a1825 \
+Preface dated 光緒壬午十二月, ie 1883
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=001926727
+
+> 86404 潘祖蔭滂喜齋刻本: 光緒十年三月, ie 1884
+
+See「黃丕烈題跋輯刻考述」&「黃丕烈年譜新編·未注明時間之題跋」.
+
 ## 蜀中廣記
 Composition: 萬曆四十二年, ie c1614
 
