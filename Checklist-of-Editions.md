@@ -1384,16 +1384,26 @@ Rev. edn: 道光十六年八月, ie 1836
 
 See 「《溫病條辨》著成年代考」.
 
+## 翁文恭公日記
+
+See「《翁文恭公日記》稿本與刊本之比較——兼論翁同龢對日記的刪改」.
+
+## 文館詞林
+Compilation: 顯慶三年十月二日, ie 658-11-2 \
+Konin MS: c823
+
+https://www.wul.waseda.ac.jp/kotenseki/html/he16/he16_00993/index.html
+
+> 光緒十年古逸叢書本: c1884
+
+See further「『文館詞林』編幕研究」&「北京大學圖書館館藏《文館詞林》版本述略」(the second contains agitprop).
+
 ## 文明小史
 Serialisation: 1903–6
 
 q.v. [繡像小說](#繡像小說)
 
 See further「關於《文明小史》的刊行時間」.
-
-## 翁文恭公日記
-
-See「《翁文恭公日記》稿本與刊本之比較——兼論翁同龢對日記的刪改」.
 
 ## 文選
 Compilation: a528
