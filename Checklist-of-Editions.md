@@ -1294,6 +1294,15 @@ Published in Tokyo on 光緒二十九年七月十日, ie 1903-9-1
 
 https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%E8%A5%BF%E5%AD%B8%E6%A1%88.djvu&page=283
 
+## 唐律疏議
+Composition: 開元廿五年六月廿七日, ie 737-7-29
+
+https://www.shidianguji.com/book/SBCK424
+
+> 四部叢刊三編景元刻本
+
+See「《唐律疏議》演變史略」「關於《唐律疏議》的幾個問題」&「《唐律疏議》得名考」.
+
 ## 唐月令
 Text: 開元二十七年三月, ie 739 \
 Commentary: 天寶元年十月三日後二年二月四日前, ie 742-11-4 ~ 743-3-4
