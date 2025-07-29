@@ -1222,6 +1222,17 @@ https://www.shidianguji.com/ens/book/SK1140
 
 See「《宋朝事实》研究」.
 
+## 宋史
+Composition: c1345
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000420
+
+> A01172 至正6年刋本十六卷: c1346
+
+A01206 至正6年刋本一百二十七卷
+
+See「《宋史》版本流變考述」&「新發現的至正刊本《宋史》殘葉」.
+
 ## 宋書
 紀傳：永明六年二月, ie 488  
 志：a513
