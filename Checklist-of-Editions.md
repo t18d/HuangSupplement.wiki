@@ -211,6 +211,19 @@ https://annas-archive.org/md5/10d8b1cdcaf7474afee2dfdd499eab20
 
 See further「杜預年譜」.
 
+## 大明清類天文分野之書
+Composition: 洪武十七年十月, ie 1384
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999027593
+
+> 16446 洪武刋本存21卷
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=CBM1403
+
+> ?洪武刋本
+
+See「『大明清類天文分野之書』的體例特點和資料來源」.
+
 ## 大有妙經
 正統道藏: Ming
 
