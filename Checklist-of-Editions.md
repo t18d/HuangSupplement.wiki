@@ -1234,6 +1234,14 @@ https://commons.m.wikimedia.org/wiki/File:ZHSY000547_%E5%AE%8B%E5%8F%B2_%E5%85%A
 
 > A01206 至正6年刋本一百二十七卷
 
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=6ab694ba1050e45c5bbc1675308970bffDQxNDE40.kJwoznUW4ZPR9KtVKLFs7HcAKzFyHDvPbNym9oY7mZI_&page=30&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 01592 嘉靖三十六年南監修補本: c1557
+
+https://www.wul.waseda.ac.jp/kotenseki/html/bunko11/bunko11_d0292/index.html
+
+> D0292 万暦27年北監本: c1599
+
 See「《宋史》版本流變考述」&「新發現的至正刊本《宋史》殘葉」.
 
 ## 宋書
