@@ -1229,7 +1229,10 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 > A01172 至正6年刋本十六卷: c1346
 
-A01206 至正6年刋本一百二十七卷
+https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000547_%E5%AE%8B%E5%8F%B2_%E5%85%AD%E5%8D%81%E4%B8%89%E5%86%8A_%E5%85%83%E8%84%AB%E8%84%AB%E7%AD%89%E6%92%B01.pdf&page=4 \
+https://commons.m.wikimedia.org/wiki/File:ZHSY000547_%E5%AE%8B%E5%8F%B2_%E5%85%AD%E5%8D%81%E4%B8%89%E5%86%8A_%E5%85%83%E8%84%AB%E8%84%AB%E7%AD%89%E6%92%B02.pdf
+
+> A01206 至正6年刋本一百二十七卷
 
 See「《宋史》版本流變考述」&「新發現的至正刊本《宋史》殘葉」.
 
