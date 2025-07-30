@@ -224,9 +224,6 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「『大明清類天文分野之書』的體例特點和資料來源」.
 
-## 大有妙經
-正統道藏: Ming
-
 ## 大元聖政國朝典章
 q.v. [元典章](#元典章)
 
@@ -1947,6 +1944,15 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000615_%E9%87%8D%E5%8
 > 00878 元刋本: ie a1368
 
 See further「《諸病源候論》版本流傳考」.
+
+## 資暇集
+Composition: a873
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412000003579
+
+> A02763 王國維校明格致叢書本
+
+See the two(!) 2021 master’s theses from Sienyang & Lanchow.
 
 ## 字典集成
 
