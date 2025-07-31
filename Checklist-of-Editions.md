@@ -778,14 +778,24 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%
 > 史846/1734 光緒十九年貴池劉世珩刻本, ie c1893
 
 ## 金石緣
-總評 dated 乾隆十四年仲春, ie 1749
+總評: 乾隆十四年仲春, ie 1749
 古本小說集成：文光堂本
+
+## 金石苑
+### 海東金石苑
+Compilation: 道光十一年, ie c1831
+
+### 三巴孴古志
+Preface: 道光戊申長至日, ie 1848
+
+See「劉喜海《金石苑》考略」.
+
 
 ## 京本通俗小說
 Forged by Miao Ch’üan-sun?
 
 ## 經典文字辨證書
-Preface dated 乾隆昭陽亶安歲九月望日, ie 1783-10-10
+Preface: 乾隆昭陽亶安歲九月望日, ie 1783-10-10
 
 https://commons.m.wikimedia.org/w/index.php?title=File%253ANLC416-06jh008483-16838_%E7%B6%93%E5%85%B8%E6%96%87%E5%AD%97%E8%BE%A8%E8%AD%89%E6%9B%B8_%E9%9F%B3%E5%90%8C%E7%BE%A9%E7%95%B0%E8%BE%A8.pdf&page=4
 
