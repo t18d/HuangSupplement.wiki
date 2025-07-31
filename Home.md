@@ -1,6 +1,3 @@
-Navigate to the relevant section:
-
-
 - [Notes to Contributors](https://github.com/t18d/HuangSupplement/wiki/Notes-to-Contributors)
 - [Checklist of Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions)
 - [Pitfalls in Historical Lexicography](https://t18d.github.io/HuangSupplement/pitfalls/)
