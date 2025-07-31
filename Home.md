@@ -5,6 +5,7 @@ Navigate to the relevant section:
 - [Checklist of Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions)
 - [Pitfalls in Historical Lexicography](https://t18d.github.io/HuangSupplement/pitfalls/)
 - [Bibliography](https://t18d.github.io/HuangSupplement/bibliography/)
+- [A Concordance of Taboo](https://t18d.github.io/taboo-concordance/)
 - [Neutral Mandarin](https://github.com/t18d/HuangSupplement/wiki/Neutral-Mandarin)
 - [Ghost Definitions](https://github.com/t18d/HuangSupplement/wiki/Ghost-Definitions)
 - [Dissertations in Historical Lexicology](https://github.com/t18d/HuangSupplement/wiki/Dissertations-in-Historical-Lexicology)
