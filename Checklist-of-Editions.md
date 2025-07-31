@@ -781,15 +781,21 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%91%E7%9F%B3%E6%96%87%E5%AD%
 總評: 乾隆十四年仲春, ie 1749
 古本小說集成：文光堂本
 
-## 金石苑
+## 金石苑系列
 ### 海東金石苑
 Compilation: 道光十一年, ie c1831
+
+### 蒼玉洞宋人題名
+Preface: 道光十有四年仲夏, ie 1834
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=312001042092
+
+> 古492.40/877 道光十有四年仲秋刋本
 
 ### 三巴孴古志
 Preface: 道光戊申長至日, ie 1848
 
 See「劉喜海《金石苑》考略」.
-
 
 ## 京本通俗小說
 Forged by Miao Ch’üan-sun?
