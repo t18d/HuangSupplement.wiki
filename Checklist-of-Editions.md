@@ -77,6 +77,13 @@ https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&j
 
 > 5th edn: 民國六年五月, ie 1917
 
+## 補寰宇訪碑錄
+Preface dated 同治三年正月, ie 1864
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999004332
+
+> 01813 同治三年孟陬之月刋本
+
 ## 采風記
 1st edn: 光緒乙未冬月袖海山房石印本, ie c1895
 
