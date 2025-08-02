@@ -18,6 +18,7 @@
 
 - [Variant Ideographs in Incunabula](https://github.com/t18d/HuangSupplement/wiki/Variant-Ideographs-in-Incunabula)
 - [The One True Wade](https://t18d.github.io/HuangSupplement/wade/)
+- [Postal Romanisation](https://github.com/t18d/HuangSupplement/wiki/Postal-Romanisation)
 
 ## Lexicology 
 
