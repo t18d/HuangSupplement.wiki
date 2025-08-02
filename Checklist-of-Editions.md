@@ -125,15 +125,19 @@ https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 ## _A Chinese-English Dictionary_
 By Giles
 
+Phonology: 13 dialects 
+
 https://archive.org/details/gileschineseenglishdictionary/
 
 > 1st edn, 1892
 
-https://archive.org/details/chineseenglishdi01gile  
-https://archive.org/details/chineseenglishdi02gile  
+https://archive.org/details/chineseenglishdi01gile \
+https://archive.org/details/chineseenglishdi02gile \
 https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
+
+See further「翟理斯《華英字典》的註音體系」.
 
 ## _Chinese Poems_
 By Ruggieri
