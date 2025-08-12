@@ -1091,12 +1091,19 @@ See「尹湛納希小說傳播研究」.
 古本小說集成：萬曆刋本
 
 ## 黔書
-Preface dated 康熙二十九年九月, ie 1690
+Preface: 康熙二十九年九月, ie 1690
 
 See「探索治黔之法：清代貴州巡撫田雯及其《黔書》述評」.
 
+## 錢塘縣誌
+Prefaces of rev. edn: 康熙戊戌菊月吉旦, ie 1718-10-24; 康熙戊戌重陽前二日, ie 1718-10-30
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001070701
+
+> 地240.15/32 康熙五十七年刋本
+
 ## 潛研堂文集
-Preface dated 嘉慶十一年九月, ie 1806
+Preface: 嘉慶十一年九月, ie 1806
 
 https://commons.m.wikimedia.org/wiki/Category:1806_books_from_China
 
