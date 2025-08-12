@@ -967,16 +967,17 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000601_%E5%90%8F%E5%A
 > 2194 元德安府穆虎彬刻本
 
 ## 兩般秋雨盦隨筆
-Preface dated 道光十七年五月初一, ie 1837-6-3
+Composition: a1834 \
+Foreword: 道光十七年五月初一, ie 1837-6-3
 
 https://catalog.hathitrust.org/Record/100059718
 
 > 79@20@1 道光十七年汪氏振綺堂刻本
 
-See「《兩般秋雨盦隨筆》整理後記」.
+See「《兩般秋雨盦隨筆》整理後記」&「梁紹壬行年考」.
 
 ## 龍龕手鏡
-Preface dated 統和十五年七月一日, ie 997-8-6  
+Preface: 統和十五年七月一日, ie 997-8-6 \
 Phonology: mixed
 
 https://annas-archive.org/md5/d4365b5b81428a08b89b867261f1d372
