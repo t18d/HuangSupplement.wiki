@@ -952,6 +952,13 @@ https://gallica.bnf.fr/ark:/12148/btv1b9006250r
 
 See further『神父的新裝』, 1–10.
 
+## 粟香隨筆
+二筆: 光緒九年季冬刋, ie c1884
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=001114556
+
+> TT 241392
+
 ## 吏學指南
 Composition: 大德五年 (四庫總目), ie c1301
 
