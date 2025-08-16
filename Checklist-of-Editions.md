@@ -896,6 +896,13 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「《郡齋讀書志》成書重理」&「晁公武《郡齋讀書志》的版本源流和解題特點」.
 
+## 堪輿十一種書
+Preface: 天啟二年九月下浣, ie 1622
+
+https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F1000000000000101402&ID=&NO=1&TYPE=JPEG&DL_TYPE=pdf
+
+> 305-0269 天啟二年刋本
+
 ## 国民之友
 Publication: 1887–98
 
