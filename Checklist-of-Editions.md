@@ -446,6 +446,11 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 
 See『馮夢龍「古今譚概」研究』.
 
+## 古今圖書集成
+Compilation: 雍正三年十二月, ie 1726
+
+See further「古今圖書集成館纂修人員考實」.
+
 ## 古經解彙函
 同治十二年粵東書局刋, ie c1873
 
