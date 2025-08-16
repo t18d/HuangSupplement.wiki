@@ -292,6 +292,13 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/Xo
 ## 狄公案
 q.v. [武則天四大奇案](#武則天四大奇案)
 
+## 地理大全
+Foreword: 辛未長夏, ie ?1631
+
+https://cadal.edu.cn/cardpage/bookCardPage?ssno=02055418
+
+> 清三多齋刻本?
+
 ## 地質學簡易教科書
 Publication: 西曆一千九百零二年上海廣智書局承印
 
@@ -1871,6 +1878,9 @@ See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及
 > 定稿於天啟七年（1627），始刊時間當為武位中〈奇器圖後序〉所言的“崇禎改元”之歲，即崇禎元年（1628）；刊刻者為新安汪應魁。  
 
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
+
+## 葬法倒杖
+q.v. [地理大全](#地理大全)
 
 ## 澤雅堂詩
 ### 初刻
