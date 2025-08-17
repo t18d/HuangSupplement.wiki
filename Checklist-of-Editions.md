@@ -408,9 +408,10 @@ https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=006845
 
 > 402･84 嘉熙刋新編四六必用方輿勝覧
 
-http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001054559
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/bmp1upbvuhpsa5ut \
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ad35b39ec62b1bd328e531c2895c2543fDYyOTM10.3lyHUfXckmnNbpojvRqjVnK9LUkAHR_K0l_1_8RSymQ_&page=54&whereString=&sourceWhereString=&SourceID=1&HasImage=
 
-> 地85/5948 淳熙三年刋新編方輿勝覽: c1267
+> 786975–94 淳熙三年刋新編方輿勝覽: c1267
 
 See「祝穆與《方輿勝覽》散論」.
 
