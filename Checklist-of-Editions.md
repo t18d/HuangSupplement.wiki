@@ -1556,6 +1556,16 @@ Publication: 1664
 ## 西洋文化史綱
 Publication: 民國十五年三月初版, ie 1926
 
+## 西遊記
+### 繁本
+Foreword: 壬辰夏端四日, ie 1592
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=CBM2192
+
+> 08616 萬曆壬辰金陵世德堂刋本
+
+See further「《西遊記》現存版本系統敘錄」.
+
 ## 俠女奇緣
 q.v. [兒女英雄傳](#兒女英雄傳)
 
