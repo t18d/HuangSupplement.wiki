@@ -400,6 +400,20 @@ See「“兩拍”版本考述」.
 ## 二十年目睹之怪現狀
 1st edn: 光緒三十二年廣智書局排印本, ie c1906
 
+## 方輿勝覧
+Foreword: 嘉熙己亥良月望日, ie 1239-11-12 \
+Preface: 〃 〃 〃 〃 仲冬既望, ie 1239-12-12
+
+https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=006845
+
+> 402･84 嘉熙刋新編四六必用方輿勝覧
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001054559
+
+> 地85/5948 淳熙三年刋新編方輿勝覽: c1267
+
+See「祝穆與《方輿勝覽》散論」.
+
 ## 奉使俄羅斯行程錄
 Composition: 1688-5-30 ~ 1688-9-7
 
