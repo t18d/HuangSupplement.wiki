@@ -1144,6 +1144,13 @@ https://commons.m.wikimedia.org/wiki/Category:1806_books_from_China
 
 > A03226: editio princeps
 
+## 欽定科場條例
+1st edn: 順治二年
+
+乾隆六年武英殿刻本 > 乾隆十二年 > 乾隆四十四年 > 乾隆五十五年 > 嘉慶八年 > 道光十四年 > 咸豐二年 > 光緒十三年
+
+See『清代避諱研究』129.
+
 ## 清稗類鈔
 1st edn: Nov 1917
 
