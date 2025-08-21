@@ -1198,6 +1198,11 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
+## 社會學講座①
+Publication: 民國五十年(!)十二月, ie 1961
+
+https://catalog.hathitrust.org/Record/100162671
+
 ## 聖經直解
 By Manuel Dias Jr.
 
