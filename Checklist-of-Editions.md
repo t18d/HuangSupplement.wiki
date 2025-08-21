@@ -1950,6 +1950,11 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
 
 See『《增修互注禮部韻略》研究』&「三部宋刻《增修互注禮部韻略》的版本考論」.
 
+## 哲學要領
+Publication: 光緒二十八年十一月初十日, ie 1902-12-9
+
+https://catalog.hathitrust.org/Record/100245052
+
 ## 貞觀政要
 Composition: a729
 
