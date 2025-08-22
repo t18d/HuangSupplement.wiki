@@ -1106,6 +1106,11 @@ https://commons.m.wikimedia.org/wiki/File:NCL-02251_2_%E5%B9%B3%E6%92%AD%E5%85%A
 
 > NCL-02251: c1601
 
+## 祈禱發微總論
+Publication: 主後一九一九年九月
+
+https://commons.m.wikimedia.org/wiki/File:NLC416-07jh011928-5715_%E7%A5%88%E7%A6%B1%E7%99%BC%E5%BE%AE%E7%B8%BD%E8%AB%96.pdf
+
 ## 齊東野語
 2nd preface dated 至元辛卯孟春, ie 1291
 
