@@ -1157,7 +1157,13 @@ https://commons.m.wikimedia.org/wiki/Category:1806_books_from_China
 See『清代避諱研究』129.
 
 ## 清稗類鈔
-1st edn: Nov 1917
+Foreword: 民國六年六月, ie 1917 \
+Preface: 民國五年十二月, ie 1916
+
+https://taiwanebook.ncl.edu.tw/zh-tw/book/NTUL-9900013295 \
+https://taiwanebook.ncl.edu.tw/pdfjs/web/viewer.html?file=/ebkFiles/NTUL-9900013342/NTUL-9900013342.PDF&r2l=true#page=189&zoom=auto,-59,495
+
+> 民國六年十一月初版, ie 1917
 
 ## 清六通
 ie 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
