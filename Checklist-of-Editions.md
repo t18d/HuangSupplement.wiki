@@ -596,7 +596,7 @@ https://www.shuge.org/meet/topic/19484/#:~:text=一百卷
 
 > 地900/875.5 咸豐二年一百卷本：c1852
 
-Dates are approximate because each edition saw multiple revised printings; see  [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229.
+Each edition saw multiple revised reprints; see  [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229 (the author, however, doesn’t distinguish between substantive readings and accidentals).
 
 ## 海國聞見錄
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
@@ -641,29 +641,29 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 > 稿本
 
-### 再述奇
-
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072058
 
-### 三述奇
+> 再述奇
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072060
 
-### 四述奇
+> 三述奇
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072065
 
-### 五述奇
+> 四述奇
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072066
 
-### 六述奇
+> 五述奇
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072135
 
-### 八述奇
+> 六述奇
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072068
+
+> 八述奇
 
 ## 和文漢讀法
 
