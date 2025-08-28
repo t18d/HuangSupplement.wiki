@@ -602,7 +602,7 @@ https://www.shuge.org/meet/topic/19484/#:~:text=一百卷
 
 > 地900/875.5 咸豐二年一百卷本：c1852
 
-Each edition saw multiple revised reprints; see  [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229 (the author, however, doesn’t distinguish between substantive readings and accidentals).
+Each edition saw multiple revised(?) reprints; see  [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229 (the author, however, doesn’t distinguish between substantive readings and accidentals).
 
 ## 海國聞見錄
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
