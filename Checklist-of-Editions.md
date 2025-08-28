@@ -265,13 +265,17 @@ See「19世紀以來西人文獻中的南北官話規範音」.
 
 ### Part I: 字典
 
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ
 
 > i: 1815
 
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/QtrM1IE0rH0C
 
 > ii: 1822
+
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/RyYQAQAAMAAJ
+
+> iii: 1823
 
 ### Part II: 五車韻府
 
