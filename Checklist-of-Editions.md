@@ -122,6 +122,8 @@ https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 
 > ii: 1843
 
+See further ‘A remarkable compilation shift: A genealogical study of Medhurst’s _Chinese and English Dictionary_ (1842–1843)’.
+
 ## _A Chinese-English Dictionary_
 By Giles
 
