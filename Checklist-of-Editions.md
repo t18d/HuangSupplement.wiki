@@ -114,11 +114,11 @@ See「《冊府元龜》研究」.
 ## _Chinese and English Dictionary_
 By Medhurst
 
-https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ?hl=en
+https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ
 
 > i: 1842
 
-https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC?hl=en
+https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 
 > ii: 1843
 
@@ -155,7 +155,7 @@ https://annas-archive.org/scidb/10.2307/40726971
 ## 乘查筆記
 Hsin (2013) was incorrect on the origins of the spelling 槎. It was on the title page of the 1st edn in spite of 查 in the text. The more likely reason is the need of calligraphy: 槎 is in _Shuo wen_ (albeit in its etymological sense), which 查/楂 isn’t.
 
-https://www.google.com/books/edition/%E4%B9%98%E6%9F%A5%E7%AD%86%E8%A8%98/uuMNn1JJ6NsC?hl=en
+https://www.google.com/books/edition/%E4%B9%98%E6%9F%A5%E7%AD%86%E8%A8%98/uuMNn1JJ6NsC
 
 > Title page: 同治戊辰首夏, ie 1868 \
 2nd/3rd prefaces: 同治八年冬十月, ie 1869
@@ -279,17 +279,17 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/RyY
 
 ### Part II: 五車韻府
 
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC
 
 > i: 1819
 
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ?hl=en
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAAAAIAAJ
 
 > ii: 1822
 
 ### Part III
 
-https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC?hl=en&gl=US
+https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC
 
 > 1822
 
@@ -331,7 +331,7 @@ https://annas-archive.org/md5/fdd1400c26bc8d07076829bf72db6a0c
 
 > the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues: 癸巳年六月 – 戊戌年九月
 
-https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ?hl=en
+https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ
 
 > 癸巳年九月 – 甲午年四月 (乙未刋)
 
@@ -362,7 +362,7 @@ For IV and V, the dating of the editors is followed. For the other volumes, the 
 ## 俄漢合璧字彙
 By Попов
 
-https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ?hl=en
+https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ
 
 > 1st edn, 1879
 
@@ -370,7 +370,7 @@ See [俄羅斯漢學家記錄的清末官話](https://nccur.lib.nccu.edu.tw/hand
 
 ### 俄漢合璧増補字彙
 
-https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ?hl=en
+https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ
 
 > 2nd edn, 1896
 
@@ -379,11 +379,11 @@ By W. H. Medhurst
 
 Phonology: M1
 
-https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ?hl=en&gl=US
+https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ
 
 > i: 1847
 
-https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ?hl=en
+https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ
 
 > ii: 1848
 
@@ -491,7 +491,7 @@ See「關於《古詩為焦仲卿妻作》的形成過程與寫作年代」.
 
 ## 官話指南
 
-https://www.google.com/books/edition/%E5%AE%98%E8%A9%B1%E6%8C%87%E5%8D%97/MssxAQAAMAAJ?hl=en
+https://www.google.com/books/edition/%E5%AE%98%E8%A9%B1%E6%8C%87%E5%8D%97/MssxAQAAMAAJ
 
 > 1st edn, 1882
 
@@ -635,7 +635,7 @@ Publication: 1833
 Phonology: M3 (Peking)
 
 https://bibliotecadigital.bnp.gob.pe/items/78d32da6-0fb4-4609-a523-7a4207b8ffbd  
-https://www.google.com/books/edition/Diccionario_china_portuguez/roE-AQAAIAAJ?hl=en
+https://www.google.com/books/edition/Diccionario_china_portuguez/roE-AQAAIAAJ
 
 See [江沙維《漢洋合字彙》音系性質探討](https://fah.um.edu.mo/wp-content/uploads/2021/06/%E6%BE%B3%E9%96%80%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%88%8A48%E6%9C%9F_2016%E4%B8%8B.pdf).
 
@@ -709,7 +709,7 @@ See「《湖海樓叢書》研究」.
 See「清代《戶部則例》的百年編纂與演變」.
 
 ## 華英字典集成
-https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ?hl=en
+https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ
 
 > 3rd edn, 1887
 
@@ -775,7 +775,7 @@ https://commons.wikimedia.org/wiki/File:NCL-002439649_%E4%B9%9D%E5%8D%81%E5%85%A
 ## 校邠廬抗議
 Preface dated 咸豐十一年十月, ie 1861
 
-https://www.google.com/books/edition/%E6%A0%A1%E9%82%A0%E5%BB%AC%E6%8A%97%E8%AD%B0/t3AsAAAAYAAJ?hl=en \
+https://www.google.com/books/edition/%E6%A0%A1%E9%82%A0%E5%BB%AC%E6%8A%97%E8%AD%B0/t3AsAAAAYAAJ \
 https://catalog.hathitrust.org/Record/100368108
 
 > 光緒十年冬豫章刻本: c1884
@@ -785,7 +785,7 @@ See further『校邠廬抗議·匯校』.
 ## 校改國音字典
 Publication: 1924
 
-https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ?hl=en
+https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ
 
 ## 戒庵老人漫筆
 正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7 \
@@ -847,15 +847,15 @@ aka _Cours éclectique, graduel et pratique de langue chinoise parleé_
 
 By Camille Imbault-Huart
 
-https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/-XegQn2VMwwC?hl=en
+https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/-XegQn2VMwwC
 
 > i: 1887
 
-https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/UwuLlgKmVLMC?hl=en
+https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/UwuLlgKmVLMC
 
 > ii: 1888
 
-https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/9WzFbaATfcAC?hl=en
+https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/9WzFbaATfcAC
 
 > iii: 1889
 
@@ -1044,7 +1044,7 @@ By Camille Imbault-Huart
 
 Publication: 1885
 
-https://www.google.com/books/edition/Manuel_de_la_langue_chinoise_parl%C3%A9e_a_l/WHYuAAAAYAAJ?hl=en
+https://www.google.com/books/edition/Manuel_de_la_langue_chinoise_parl%C3%A9e_a_l/WHYuAAAAYAAJ
 
 ## 毛詩草木鳥獸蟲魚疏
 Composition: Six Dynasties
@@ -1060,7 +1060,7 @@ By Mateer
 
 Publication: 1913
 
-https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ?hl=en
+https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ
 
 ## 孽海花
 ### 初集二集
@@ -1216,7 +1216,7 @@ Composition: 1886–9
 See further「清季一個外交家的西洋社會觀」.
 
 ## 商務書館華英音韻字典集成
-https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ?hl=en&gl=US
+https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
@@ -1408,7 +1408,7 @@ Su Hsiao-hua was right when he wrote:
 ## _A Syllabic Dictionary of the Chinese Language_
 By S. Wells Williams 
 
-https://www.google.com/books/edition/A_Syllabic_Dictionary_of_the_Chinese_Lan/2Y02m4wV_GsC?hl=en
+https://www.google.com/books/edition/A_Syllabic_Dictionary_of_the_Chinese_Lan/2Y02m4wV_GsC
 
 > 1874
 
@@ -1520,7 +1520,7 @@ By Hunter
 
 Publication: 1890
 
-https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ?hl=en&gl=US
+https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ
 
 > reprint, 1915
 
@@ -1628,7 +1628,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=da
 ## 新爾雅
 Publication: 光緒二十九年七月, ie 1903
 
-https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ?hl=en
+https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ
 
 ## 新民叢報
 Publication: 1902–7
@@ -1701,7 +1701,7 @@ Publication: 1831
 Phonology: M3 (Peking)
 
 https://permalinkbnd.bnportugal.gov.pt/records/item/249112-diccionario-portuguez-china?offset=8812  
-https://www.google.com/books/edition/Diccionario_portuguez_china_no_estilo_vu/BYE-AQAAIAAJ?hl=en
+https://www.google.com/books/edition/Diccionario_portuguez_china_no_estilo_vu/BYE-AQAAIAAJ
 
 See further「《洋漢合字彙》漢譯釋詞的語言特點」.
 
@@ -1734,11 +1734,11 @@ By Doolittle
 
 Publication: 1972
 
-https://www.google.com/books/edition/A_Vocabulary_and_Hand_book_of_the_Chines/Dia8_N6T3BIC?hl=en
+https://www.google.com/books/edition/A_Vocabulary_and_Hand_book_of_the_Chines/Dia8_N6T3BIC
 
 > i: Part I
 
-https://www.google.com/books/edition/Ying_Hua_Cui_Lin_Yun_Fu/JSE_d75PSCcC?hl=en
+https://www.google.com/books/edition/Ying_Hua_Cui_Lin_Yun_Fu/JSE_d75PSCcC
 
 > ii: Parts II & III
 
@@ -1771,19 +1771,19 @@ See further [衛三畏在漢語語言學上的貢獻](https://kansai-u.repo.nii.
 ## 英華字典
 By Lobscheid
 
-https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ?hl=en
+https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ
 
 > A–C: 1866
 
-https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC?hl=en&gl=US
+https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC
 
 > D–H: 1867
 
-https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC?hl=en
+https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC
 
 > I–Q: 1868
 
-https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C?hl=en
+https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C
 
 > R–Z: 1869
 
@@ -1804,7 +1804,7 @@ https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 ## 英語集全
 By 唐廷樞
 
-https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ?hl=en
+https://www.google.com/books/edition/%E8%8B%B1%E8%AA%9E%E9%9B%86%E5%85%A8/vyRBAQAAMAAJ
 
 ## 庸吏庸言
 Composition: preface dated 道光十年七月既望, ie a1830
@@ -1853,7 +1853,7 @@ https://drive.google.com/drive/mobile/folders/14lQffcfi4HRldaqbL273qr5jqapzT0jk
 ## 語言自邇集
 Phonology: Peking (but see「從『語言自邇集·異讀字音表』看百年來北京音的演變」)
 
-https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC?hl=en&gl=US
+https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%86/-_RY5kIeWlUC
 
 > 1st edn, 1867
 
