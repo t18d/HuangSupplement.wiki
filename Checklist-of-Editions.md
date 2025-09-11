@@ -1341,6 +1341,17 @@ By 林則徐 et al.
 Composition: 道光二十一年前, ie a1841  
 Publication: q.v. [海國圖志](#海國圖志)
 
+## 笥河詩集
+http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/html/D002menu.html
+
+> D002『嶰谷集』手稿
+
+https://annas-archive.org/md5/938aee1cedecf7410854139ad839741e
+
+> CADAL02102962–72 嘉慶九年朱珪椒華吟舫刻本
+
+See further「清朱筠《嶰谷集》手稿考述」.
+
 ## 宋朝事實
 1–30 _chüan_: a1125 \
 31–60 _chüan_: a1155
