@@ -957,6 +957,8 @@ https://www.shuge.org/view/kun_yu_quan_tu/
 
 > Chinois 1526 康熙刻本
 
+See「南懷仁在華事跡考」.
+
 ## 坤輿萬國全圖
 By Ricci
 
