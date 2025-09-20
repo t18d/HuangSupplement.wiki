@@ -949,6 +949,14 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%BF%AB%E9%9B%AA%E5%A0%82%E9%9B%
 
 > NC5428/3243 萬曆四十四年黃汝亨朱之蕃刻本: c1616
 
+## 坤輿圖說
+1st edn: 1674
+
+https://gallica.bnf.fr/ark:/12148/btv1b9006098w \
+https://www.shuge.org/view/kun_yu_quan_tu/
+
+> Chinois 1526 康熙刻本
+
 ## 坤輿萬國全圖
 By Ricci
 
