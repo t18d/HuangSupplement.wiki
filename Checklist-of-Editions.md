@@ -726,6 +726,8 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2b89b13badc0caa469cc
 1st edn: 光緒丁酉秋, ie 1897 \
 Corrected edn: 〃 〃 戊戌三月, ie 1898
 
+See further「關於『經世文編』」&「清『經世文編』研究」.
+
 ## 皇朝文鑒
 Compilation: 淳熙六年正月, ie 1179
 
@@ -1269,6 +1271,16 @@ https://commons.m.wikimedia.org/wiki/File:NLC416-09jh004289-40837_%E6%96%BD%E5%8
 https://commons.m.wikimedia.org/wiki/Category:%E6%99%82%E5%8B%99%E5%A0%B1
 
 > 1896–8
+
+## 時務通攷
+Publication: 光緒二十三年, ie c1897 \
+續編: 光緒二十七年, ie c1901
+
+https://m.ncpssd.cn/Literature/articleinfo?id=GJ2158361&type=Ancient&typename=%E5%8F%A4%E7%B1%8D&nav=5&barcodenum=70038497
+
+> 史720/1040 光緒二十三年點石齋刻本
+
+See further「清末百科全書初探」「清末百科全書新探」.
 
 ## 使德日記
 Composition: 1878-10-27 ~ 1879-1-21
