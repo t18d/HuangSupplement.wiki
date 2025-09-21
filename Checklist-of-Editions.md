@@ -1988,6 +1988,15 @@ See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及
 
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
 
+## 閱微草堂筆記
+灤陽續錄: 嘉慶戊午七夕後三日, ie 1798-8-21
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999012228
+
+> 06083 翁評本: c1812
+
+See「『閱微草堂筆記』版本與評點研究」.
+
 ## 葬法倒杖
 q.v. [地理大全](#地理大全)
 
