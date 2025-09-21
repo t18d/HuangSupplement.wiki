@@ -1943,6 +1943,14 @@ https://annas-archive.org/md5/39b41a8cb4c8318e9de6747619b20e22
 
 > 1st edn, 1934
 
+## 原富
+甲乙丙: 1901 \
+丁戊: 1902
+
+https://cadal.edu.cn/cardpage/bookCardPage?ssno=62003961
+
+See『忘山盧日記』『蘇甘室日記』&『嚴復年譜』.
+
 ## 元和郡縣圖志
 Rev. edn: 元和九年, ie c814
 
