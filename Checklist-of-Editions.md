@@ -1989,7 +1989,12 @@ See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
 
 ## 閱微草堂筆記
+灤陽消夏錄: 1789 \
+如是我聞: 1791 \
+姑妄聽之: 1793 \
 灤陽續錄: 嘉慶戊午七夕後三日, ie 1798-8-21
+
+See「關於《閱微草堂筆記》的版本問題」.
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999012228
 
