@@ -1,5 +1,7 @@
 \* Only in controversial cases is the authorship of a Chinese work stated.
 
+† Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere.
+
 ## 澳門記略
 Preface dated 乾隆十六年七夕, ie 1751-8-27
 
