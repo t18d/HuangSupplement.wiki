@@ -1236,11 +1236,6 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
-## 社會學講座①
-Publication: 民國五十年(!)十二月, ie 1961
-
-https://catalog.hathitrust.org/Record/100162671
-
 ## 聖經直解
 By Manuel Dias Jr.
 
@@ -2037,6 +2032,14 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
 > 012275–9 至正四年余氏勤德堂刊本: c1344
 
 See『《增修互注禮部韻略》研究』&「三部宋刻《增修互注禮部韻略》的版本考論」.
+
+## 趙城金藏
+Cutting: 皇統九年－大定十三年三月, ie c1149–1173 \
+Printing: a1262
+
+http://read.nlc.cn/allSearch/searchList?searchType=10021&showType=1&pageNo=1
+
+See further「《趙城金藏》的幾個問題」.
 
 ## 哲學要領
 Publication: 光緒二十八年十一月初十日, ie 1902-12-9
