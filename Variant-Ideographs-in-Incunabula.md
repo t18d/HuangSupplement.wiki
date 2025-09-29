@@ -5,3 +5,4 @@
 * Liu T’ing, ‘清嘉慶盛氏刻本《閱微草堂筆記》俗字研究’, master's thesis, Hunan University, 2021.
 * Wang Ch'üan, [Actual usage vs prescriptive lexicography from T'ang to Ch'ing](https://github.com/t18d/HuangSupplement/issues/32#issuecomment-2695929143), 2013.
 * Wang T’ien-jan, ‘蜀石經用字特徵管窺’, PKU.
+* Yeh Ch’un-yü, ‘趙城金藏《高僧傳》俗字研究’, master's thesis, Szechwan Teachers College, 2013.
