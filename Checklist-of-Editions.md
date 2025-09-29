@@ -1326,6 +1326,15 @@ Composition: 乾隆九年, ie c1744
 
 See now「《說岳全傳》成書年代新證」&「《說岳全傳》之版本流變」.
 
+## 思溪藏
+Cutting: 1132–1250
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=006235865 \
+https://jodoshuzensho.jp/zojoji_sandaizo/index.html \
+https://www.shuge.org/meet/topic/138208/
+
+See now「南宋湖州《思溪藏》的刊刻歷程」.
+
 ## 四庫全書
 ### 文淵閣
 Final correction: 乾隆五十六年十二月十六日, ie 1792-1-9
