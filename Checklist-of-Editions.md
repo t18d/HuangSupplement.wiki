@@ -428,6 +428,13 @@ Composition: 1688-5-30 ~ 1688-9-7
 
 See「張鵬翮年譜」.
 
+## 高麗藏
+初雕: 1011–29 \
+續雕: a1090 \
+新雕: 1237–51
+
+See「10－14世紀中國與朝鮮半島的漢文大藏經交流」.
+
 ## _A Grammar of the Chinese Colloquial Language_
 … _Commonly Called the Mandarin Dialect_
 
