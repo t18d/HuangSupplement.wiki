@@ -1533,6 +1533,15 @@ Commentary: 天寶元年十月三日後二年二月四日前, ie 742-11-4 ~ 743-
 
 See now「『唐月令』小史」.
 
+## 弢園文錄外編
+五卷本: 1883 \
+十卷本: 1884 \
+十二卷本: c1887
+
+https://commons.m.wikimedia.org/wiki/Category:%E5%BC%A2%E5%9C%92%E6%96%87%E9%8C%84%E5%A4%96%E7%B7%A8
+
+See「《弢園文錄外編》的版本問題」.
+
 ## 陶潜
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=data_892&fid=412004001057
