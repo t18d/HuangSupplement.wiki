@@ -56,6 +56,11 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3AHarvard_drs_51814296_%E
 
 > T5463/3140 康熙乙未汪荃費錫璜續刊本: c1715 (a1688)
 
+## 百喻經
+Translation: c492
+
+See「原文本《百喻經》成書時代以及傳譯諸況略考」.
+
 ## 寶顏堂秘笈
 
 https://listview.lib.harvard.edu/lists/drs-53344703  
