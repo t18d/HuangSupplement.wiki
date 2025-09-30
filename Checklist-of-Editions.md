@@ -1771,6 +1771,12 @@ https://annas-archive.org/md5/1a17564e2737c23d7dea06c34fdb4373
 
 See「《續資治通鑒長編》版本沿革及其史料價值」,『續資治通鑒長編考略』&「《續資治通鑒長編》四庫底本之發現及其文獻價值」.
 
+## 循環日報
+
+https://archive.org/search?query=subject%253A%2522%E5%BE%AA%E7%92%B0%E6%97%A5%E5%A0%B1%2522
+
+> 1874, 1880–6
+
 ## 洋漢合字彙
 By J. A. Gonçalves
 
