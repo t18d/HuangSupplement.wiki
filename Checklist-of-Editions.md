@@ -258,7 +258,7 @@ Printing: a1262
 
 http://read.nlc.cn/allSearch/searchList?searchType=10021&showType=1&pageNo=1
 
-See further「《趙城金藏》的幾個問題」.
+See further「《趙城金藏》的幾個問題」. The 中華大藏經 is a photocopy of this edn, completed by 高麗藏 etc., plus variant readings.
 
 ### 思溪藏
 Cutting: 1132–1250
