@@ -1122,8 +1122,7 @@ Publication: 1913
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ
 
 ## 孽海花
-### 初集二集
-1st edn: 光緒三十一年小説林社本, ie c1905
+初集二集: 光緒三十一年小説林社本, ie c1905
 
 ## 歐陽脩
 Ou-yang himself wrote 脩.
