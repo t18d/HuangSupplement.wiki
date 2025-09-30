@@ -1109,6 +1109,11 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253AHarvard_drs_428495829
 
 See, most recently,「《毛詩草木鳥獸蟲魚疏》創作年代考」.
 
+## 摩訶僧祇律
+Translation: 義熙十四年二月, ie 418
+
+See「摩訶僧祇律私記」in xl.
+
 ## _New terms for new ideas: A study of the Chinese newspaper_
 By Mateer
 
