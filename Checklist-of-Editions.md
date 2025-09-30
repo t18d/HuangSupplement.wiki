@@ -242,6 +242,39 @@ See「『大明清類天文分野之書』的體例特點和資料來源」.
 ## 大元聖政國朝典章
 q.v. [元典章](#元典章)
 
+## 大藏經
+### 高麗藏
+初雕: 1011–29 \
+續雕: a1090 \
+新雕: 1237–51
+
+https://kabc.dongguk.edu/
+
+See「10－14世紀中國與朝鮮半島的漢文大藏經交流」.
+
+### 趙城金藏
+Cutting: 皇統九年－大定十三年三月, ie c1149–1173 \
+Printing: a1262
+
+http://read.nlc.cn/allSearch/searchList?searchType=10021&showType=1&pageNo=1
+
+See further「《趙城金藏》的幾個問題」.
+
+### 思溪藏
+Cutting: 1132–1250
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=006235865 \
+https://jodoshuzensho.jp/zojoji_sandaizo/index.html \
+https://www.shuge.org/meet/topic/138208/
+
+See now「南宋湖州《思溪藏》的刊刻歷程」.
+
+### 磧砂藏
+Cutting: 1216–1322 \
+Phonology: early General Sung
+
+See「《磧砂藏》隨函音義的注音面貌及其成因」.
+
 ## 蕩寇志
 Composition: c1851 \
 1st edn: c1853
@@ -427,13 +460,6 @@ See「祝穆與《方輿勝覽》散論」.
 Composition: 1688-5-30 ~ 1688-9-7
 
 See「張鵬翮年譜」.
-
-## 高麗藏
-初雕: 1011–29 \
-續雕: a1090 \
-新雕: 1237–51
-
-See「10－14世紀中國與朝鮮半島的漢文大藏經交流」.
 
 ## _A Grammar of the Chinese Colloquial Language_
 … _Commonly Called the Mandarin Dialect_
@@ -1147,12 +1173,6 @@ https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/
 
 See「《齊東野語》版本述略」.
 
-## 磧砂藏
-Cutting: 1216–1322 \
-Phonology: early General Sung
-
-See「《磧砂藏》隨函音義的注音面貌及其成因」.
-
 ## 泣紅亭
 Composition: c1875 \
 Editio princeps: 1939 \
@@ -1325,15 +1345,6 @@ https://dl.ndl.go.jp/pid/2938262
 Composition: 乾隆九年, ie c1744
 
 See now「《說岳全傳》成書年代新證」&「《說岳全傳》之版本流變」.
-
-## 思溪藏
-Cutting: 1132–1250
-
-http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=006235865 \
-https://jodoshuzensho.jp/zojoji_sandaizo/index.html \
-https://www.shuge.org/meet/topic/138208/
-
-See now「南宋湖州《思溪藏》的刊刻歷程」.
 
 ## 四庫全書
 ### 文淵閣
@@ -2054,14 +2065,6 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
 > 012275–9 至正四年余氏勤德堂刊本: c1344
 
 See『《增修互注禮部韻略》研究』&「三部宋刻《增修互注禮部韻略》的版本考論」.
-
-## 趙城金藏
-Cutting: 皇統九年－大定十三年三月, ie c1149–1173 \
-Printing: a1262
-
-http://read.nlc.cn/allSearch/searchList?searchType=10021&showType=1&pageNo=1
-
-See further「《趙城金藏》的幾個問題」.
 
 ## 哲學要領
 Publication: 光緒二十八年十一月初十日, ie 1902-12-9
