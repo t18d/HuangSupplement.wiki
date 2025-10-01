@@ -1721,6 +1721,10 @@ https://www.digital.archives.go.jp/file/3610815.html
 
 > 307-0260 初刻本林衡寛政七年十一月抄本: c1795
 
+https://gj.tianyige.com.cn/#/SearchPage/2c09e3f02e6861f65b2ffcc94a4890e4
+
+> 2674 天瑞堂本: a1704
+
 See「方以智《物理小識》版本考述」.
 
 ## 西洋文化史綱
