@@ -791,6 +791,15 @@ https://annas-archive.org/md5/8381611224e3eaf8f166ca02f47299f1
 
 See『宋人總集敘錄』.
 
+## 黃氏日抄
+Composition: 1244–75
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=bc04429f416bb2691fa4cf4289b4702cfDcxNzY10.GpqW22OkU3UiPJfNv0OZaGxL8cqYh2Oz__BNWDwSekw_&page=80&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 05537 南宋末年刋本配補影抄本
+
+See「《黃氏日抄》九十七卷本出版過宋紹定二年本嗎」.
+
 ## Jap. Sin. I-IV
 
 https://arsi.jesuits.global/en/digital-arsi/chinese-books/
