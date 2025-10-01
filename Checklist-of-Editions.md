@@ -1380,7 +1380,7 @@ Composition: 萬曆四十二年, ie c1614
 See further「蜀事之淵藪——略談《蜀中廣記》的出版」.
 
 ## 數書九章
-Composition: 淳祐七年, ie c1247
+Preface: 淳祐七年九月, ie 1247
 
 Withheld by Kuo-t’u
 
