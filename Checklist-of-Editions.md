@@ -824,6 +824,7 @@ https://commons.wikimedia.org/wiki/File:NCL-002439649_%E4%B9%9D%E5%8D%81%E5%85%A
 
 ## 建炎以來繫年要錄
 Composition: 1205
+Notes: c1210
 
 See「《建炎以來系年要錄》著述時間考」.
 
