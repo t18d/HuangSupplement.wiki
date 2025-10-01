@@ -822,6 +822,9 @@ https://commons.wikimedia.org/wiki/File:NCL-002439649_%E4%B9%9D%E5%8D%81%E5%85%A
 
 > 2nd edn, 1919
 
+## 建炎以來繫年要錄
+Composition: 1205
+
 ## 校邠廬抗議
 Preface dated 咸豐十一年十月, ie 1861
 
