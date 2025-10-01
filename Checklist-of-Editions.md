@@ -1130,6 +1130,15 @@ https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ
 ## 孽海花
 初集二集: 光緒三十一年小説林社本, ie c1905
 
+## 農政全書
+Preface: 崇禎己卯仲秋, ie 1639
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=001073057
+
+> 8041 平露堂初刻本
+
+See further「《農政全書》版本說」.
+
 ## 歐陽脩
 Ou-yang himself wrote 脩.
 
