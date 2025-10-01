@@ -466,6 +466,12 @@ Composition: 1688-5-30 ~ 1688-9-7
 
 See「張鵬翮年譜」.
 
+## 格致草
+1st edn: 1635–40s \
+Rev. edn: 1648
+
+See「明末熊明遇《格致草》内容探析」.
+
 ## _A Grammar of the Chinese Colloquial Language_
 … _Commonly Called the Mandarin Dialect_
 
