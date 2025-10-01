@@ -1714,7 +1714,14 @@ Preface dated 大曆十一年六月七日, ie 776-6-27
 Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
 
 ## 物理小識
-Publication: 1664
+Finalisation: c1664
+1st edn: 1667
+
+https://www.digital.archives.go.jp/file/3610815.html
+
+> 307-0260 初刻本林衡寛政七年十一月抄本: c1795
+
+See「方以智《物理小識》版本考述」.
 
 ## 西洋文化史綱
 Publication: 民國十五年三月初版, ie 1926
