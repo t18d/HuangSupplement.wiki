@@ -1374,6 +1374,23 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「黃丕烈題跋輯刻考述」&「黃丕烈年譜新編·未注明時間之題跋」.
 
+## 事林廣記
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=9b6108af46d33c8dd403bd7a19a276e7fDkwODMyNw2.IpKePxEc5n0vV_Ziss3M8HZlpWftttOMro6WbSru_yI_&page=116&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 07897 元祿十二年刋泰定二年本: c1235
+
+https://www.digital.archives.go.jp/file/3611057.html \
+https://commons.wikimedia.org/wiki/Category:%E6%96%B0%E7%B7%A8%E7%BA%82%E5%9C%96%E5%A2%9E%E9%A1%9E%E7%BE%A3%E6%9B%B8%E9%A1%9E%E8%A6%81%E4%BA%8B%E6%9E%97%E5%BB%A3%E8%A8%98
+
+> 別060-0001 西園精舍本: a1333
+
+https://annas-archive.org/md5/32bbb330e4effe750bf0d620de895fb9
+
+> 椿莊書院本: a1333
+
+See「《事林廣記》版本考略」&「《事林廣記》版本述略」.
+
 ## 蜀中廣記
 Composition: 萬曆四十二年, ie c1614
 
