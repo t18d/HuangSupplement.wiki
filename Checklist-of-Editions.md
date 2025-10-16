@@ -676,6 +676,8 @@ https://commons.m.wikimedia.org/wiki/File:NCL-00988_%E6%BC%A2%E9%9A%B8%E5%AD%97%
 
 > NCL-00988 慶元間刊嘉定五年修補本, ie c1212
 
+See further「《漢隸字源》版本考」.
+
 ## 漢洋合字彙
 By J. A. Gonçalves
 
