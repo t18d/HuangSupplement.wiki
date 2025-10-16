@@ -812,8 +812,17 @@ https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 See「清代《吉林通志》纂修探析」.
 
 ## 集韻
-成書：1039  
-顧氏補刊本：嘉慶十九年（1814）
+Cutting: 慶曆三年八月十七日雕印成, ie 1043-9-22
+
+https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=006679
+
+> 510･2 淳熙丁未五月田世卿重刋本: 1187
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/vdujma85yq9uqfll
+
+> 863326–35 南宋中期修補印本 (明州本)
+
+See further「『集韻』的版本和整理」.
 
 ## 見聞隨筆
 Composition: 同治十年刊於天空海闊之居, ie 1871 \
