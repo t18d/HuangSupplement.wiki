@@ -1084,6 +1084,15 @@ https://gallica.bnf.fr/ark:/12148/btv1b9006250r
 
 See further『神父的新裝』, 1–10.
 
+## 隸辨
+Cutting: 康熙戊戌秋九月, ie 1718
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999031626
+
+> 18901 項氏玉淵堂刻本
+
+See further「《隸辨》研究」.
+
 ## 粟香隨筆
 二筆: 光緒九年季冬刋, ie c1884
 
