@@ -1129,6 +1129,12 @@ https://annas-archive.org/md5/d4365b5b81428a08b89b867261f1d372
 
 See「景榆岾寺本《龍龕手鏡》解說」.
 
+https://www.digital.archives.go.jp/file/1069938.html
+
+> 別041-0006 朝鮮本: 1472
+
+See「朝鮮本《龍龕》的成書、體例及價值」.
+
 ## 履齋示兒編
 Composition: preface dated 開禧元祀九月上浣, ie 1205
 
