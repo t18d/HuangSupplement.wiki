@@ -1471,6 +1471,12 @@ https://annas-archive.org/md5/22bae044abd5f1a849fea523c27224ec
 See「四庫提要諸本分析」.
 
 ## 四聲篇海
+雜部: 崇慶本缺失。至元本前題作《己丑重編雜部》，後題作《己丑新集雜部卷終》。
+明刻諸本前題爲《辛卯重編增改雜部》，後題作《崇慶己丑新集雜部至今成化辛卯刪補
+重編卷終》。明刻諸本分平、上、去、入四聲排列，文後增添“䙲”等 16 字。
+
+See「《漢語大字典》（第二版）引《篇海》系字書條目糾謬」.
+
 https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
 
 > 金崇慶間（1212）刊元代修補本
@@ -1478,6 +1484,10 @@ https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
 https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89ec0c67ab311ffDQwODk40.UxptuPVDkqeJtlnZhUmF_Igck78W2MGFEfKNRcXu5V0_&SourceID=1
 
 > 元前至元間刊本
+
+https://annas-archive.org/md5/8d68f2215767fb9d3f928a6ef5ade82f
+
+> 成化七年本
 
 See[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX).
 
