@@ -2325,7 +2325,13 @@ Publication: 1615
 Publication: 1627
 
 ## 字彙補
-Preface dated 康熙五年上巳日, ie 1666-4-6
+Preface dated 康熙五年寎月, ie 1666
+
+https://annas-archive.org/md5/21d635574f073540551ca498e1e161b0
+
+> 康熙五年彙賢齋初刻本
+
+See now「《字彙補》“補字”問題研究」.
 
 ## 字鑑
 Publication: 元至治間, ie 1321–3
