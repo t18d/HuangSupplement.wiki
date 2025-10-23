@@ -1497,7 +1497,17 @@ https://annas-archive.org/md5/8d68f2215767fb9d3f928a6ef5ade82f
 
 > 成化七年本
 
-See[《四聲篇海》研究](https://hdl.handle.net/11296/tuvjyt).
+https://annas-archive.org/md5/546639c73431f7a3f0d8c126d345baad
+
+> 正德後增補成化本
+
+On this edn, see「『續修四庫全書』本『改併五音類聚四聲篇海』版本糾謬」.
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=a8bfad63a8fcc981ae9bc262f833c3c7fDkwNjk5Mg2.m2LxyUQT5Dsy_c99MnEZG_NpCbcYBBDdU2Mm_CaRSU8_&page=21&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 01093 正德乙亥(1515)衍法寺集貲刊本
+
+See further[《四聲篇海》研究](https://hdl.handle.net/11296/tuvjyt).
 
 ## 四夷考
 1st(?) edn: 萬曆三十四年『蒼霞草』, ie c1606
