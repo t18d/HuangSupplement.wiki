@@ -1477,13 +1477,21 @@ See「四庫提要諸本分析」.
 
 See「《漢語大字典》（第二版）引《篇海》系字書條目糾謬」.
 
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=fb6908d66d7dd2a8fa4905d234a79418fDg5MzEwMg2.6tcet50MFudvESsMl1k6nDblwcf9cOsn3HJx_o03Rbs_&page=2&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 01087 金崇慶間刊本
+
 https://rbook.ncl.edu.tw/NCLSearch/Selection/Details/39
 
-> 金崇慶間（1212）刊元代修補本
+> 01088 金崇慶間刊元代修補本
 
 https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=1120301ab9bb41f68e89ec0c67ab311ffDQwODk40.UxptuPVDkqeJtlnZhUmF_Igck78W2MGFEfKNRcXu5V0_&SourceID=1
 
-> 元前至元間刊本
+> 01089 前至元間刊本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000252
+
+> A00039 元修本
 
 https://annas-archive.org/md5/8d68f2215767fb9d3f928a6ef5ade82f
 
