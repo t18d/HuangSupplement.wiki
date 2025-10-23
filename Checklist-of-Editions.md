@@ -1489,7 +1489,7 @@ https://annas-archive.org/md5/8d68f2215767fb9d3f928a6ef5ade82f
 
 > 成化七年本
 
-See[《四聲篇海》研究](http://etd.lib.ndhu.edu.tw/cgi-bin/gs32/gsweb.cgi?o=dstdcdr&s=G0810201004.id#XX).
+See[《四聲篇海》研究](https://hdl.handle.net/11296/tuvjyt).
 
 ## 四夷考
 1st(?) edn: 萬曆三十四年『蒼霞草』, ie c1606
