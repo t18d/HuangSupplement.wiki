@@ -1333,6 +1333,10 @@ Cutting: 光緒十六年羊城富文齋刋版, ie c1890 \
 1st edn: 1895 \
 2nd edn: 1898
 
+https://catalog.hathitrust.org/Record/008420259
+
+> 浙江書局重刋初刻本
+
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001067264
 
 > 地931/894 富文齋改刻本
