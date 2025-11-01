@@ -1328,8 +1328,16 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 See further「《全邊略記》版本評釋」.
 
 ## 日本國志
-Composition: 1887  
-Publication: 1895
+Preface: 光緒十三年夏五月, ie 1887 \
+Cutting: 光緒十六年羊城富文齋刋版, ie c1890 \
+1st edn: 1895 \
+2nd edn: 1898
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001067264
+
+> 地931/894 富文齋改刻本
+
+See「黃遵憲《日本國志》改刻本考論」.
 
 ## 三國志平話
 
