@@ -236,6 +236,12 @@ https://annas-archive.org/md5/10d8b1cdcaf7474afee2dfdd499eab20
 
 See further「杜預年譜」.
 
+## 大河內文書
+
+https://annas-archive.org/md5/073091ac2527c3a6940722540fafa1e2
+
+> 戊寅筆話19－己卯筆話－庚辰筆話3
+
 ## 大明清類天文分野之書
 Composition: 洪武十七年十月, ie 1384
 
