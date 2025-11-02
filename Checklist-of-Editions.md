@@ -1309,6 +1309,14 @@ Composition: c1789
 
 See「中國史學史資料辨析五則」114.
 
+## 清議報
+
+https://archive.org/search?query=subject%3A%22The+China+Discussion%22&sort=title
+
+> i–l
+
+See further「『清議報』停刊考」.
+
 ## 清異錄
 Composition: a970
 
