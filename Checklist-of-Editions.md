@@ -1332,6 +1332,14 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「『清異錄』版本源流考」.
 
+## 訄書
+
+https://annas-archive.org/md5/25265717c37a8b28d78ab917e55d9bb8
+
+> 原刻手写底本
+
+See further「《訄書》《檢論》三種結集過程考實」.
+
 ## 全邊略記
 1st preface dated 崇祯元年著雍执徐月次析木, ie 1628
 
