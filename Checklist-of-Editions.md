@@ -179,6 +179,12 @@ Publication: 1832–51
 
 https://china-bibliographie.univie.ac.at/2010/06/19/chinese-repository-1832-1851/
 
+## _Choix de documents_
+
+https://www.google.com/books/edition/Choix_de_documents_lettres_officielles_p/-u_flc-PW-IC
+
+> 4th edn, 1906
+
 ## 重訂直音篇
 Preface dated 成化十三年臘月, ie 1478
 
