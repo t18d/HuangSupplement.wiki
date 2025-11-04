@@ -933,6 +933,12 @@ Preface: 道光戊申長至日, ie 1848
 
 See「劉喜海《金石苑》考略」.
 
+## 近代中國教育史料
+
+https://annas-archive.org/md5/473ba1c8f62450b4e956c631697fa5e8
+
+> ii, 1928
+
 ## 京本通俗小說
 Forged by Miao Ch’üan-sun?
 
