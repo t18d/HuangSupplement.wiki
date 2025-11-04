@@ -2226,6 +2226,15 @@ See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及
 
 [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
 
+## 月令廣義
+Forewords: 萬曆壬寅仲秋前, ie 1602
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=14&showType=1&indexName=data_442&fid=008096777-9
+
+> 008096777–9 明刋本
+
+See further「『月令廣義』研究」.
+
 ## 閱微草堂筆記
 灤陽消夏錄: 1789 \
 如是我聞: 1791 \
