@@ -1247,6 +1247,11 @@ https://commons.m.wikimedia.org/wiki/File:NLC511-023031404011742-30833_%E5%BD%AD
 
 See further「《彭公案》研究」.
 
+## _"Philosophical Almanac" in Chinese_
+Publication: 1851
+
+https://catalogue.nla.gov.au/catalog/1873768
+
 ## 平播全書
 Preface dated 萬曆辛丑孟秋, ie 1601
 
