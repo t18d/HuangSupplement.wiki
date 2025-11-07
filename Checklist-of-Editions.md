@@ -1897,6 +1897,15 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=da
 
 > D8690500 光緒十六年北京文光樓刊本: c1890
 
+## 新傳理性元雅
+Composition: c1621
+
+https://dl.ndl.go.jp/pid/2561570
+
+> 832-187 青箱舘發行
+
+See「《新傳理性元雅》琴譜研究」.
+
 ## 新爾雅
 Publication: 光緒二十九年七月, ie 1903
 
