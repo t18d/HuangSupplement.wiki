@@ -2,6 +2,16 @@
 
 † Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere.
 
+## 安吳四種
+Compilation: c1844 \
+1st edn: c1846
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999011626
+
+> 05593 稿本
+
+See further「館藏包世臣《安吳四種》校改本的版本價值初探」.
+
 ## 澳門記略
 Preface dated 乾隆十六年七夕, ie 1751-8-27
 
@@ -564,6 +574,9 @@ https://www.google.com/books/edition/%E5%AE%98%E8%A9%B1%E6%8C%87%E5%8D%97/MssxAQ
 Publication: 1892–6
 
 See further「楊浚及其著述與交遊考論」.
+
+## 管情三義
+See [安吳四種](#安吳四種)
 
 ## 灌園集
 Composition: a1086  
