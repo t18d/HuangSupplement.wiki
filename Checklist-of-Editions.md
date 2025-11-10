@@ -1747,6 +1747,13 @@ Composition: 甲辰正月, ie 1724
 
 See「『天方至聖實錄』概述」.
 
+## 天主降生言行紀略
+Cutting: 崇禎八祀乙亥孟秋, ie 1635
+
+https://gallica.bnf.fr/ark:/12148/btv1b90061720
+
+> Chinois 6709
+
 ## 天主教要
 Rev. edn: 1605
 
