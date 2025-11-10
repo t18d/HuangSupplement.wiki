@@ -755,6 +755,14 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 See『東來東往：近代中日之間的語詞概念』.
 
+## \[紅毛番話\]
+Composition: ?a1837 \
+Ed. pr.: 2005
+
+「內田發現的抄本《紅毛番話》——解題與譯解」
+
+> ed. pr.
+
 ## 湖海樓叢書
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%B9%96%E6%B5%B7%E6%A8%93%E5%8F%A2%E6%9B%B8
