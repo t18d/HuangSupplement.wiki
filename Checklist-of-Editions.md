@@ -862,6 +862,12 @@ https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/
 
 See further「『集韻』的版本和整理」.
 
+## 佳人奇遇
+清議報 edn (chs. 1–11.5): 1898–1900 \
+飲冰室合集 edn: 1936
+
+See「現實政治中的文學翻譯——以1935年中國書局《佳人之奇遇》的譯本來源考證為中心」.
+
 ## 見聞隨筆
 Composition: 同治十年刊於天空海闊之居, ie 1871 \
 1st edn: before 〃 〃 十一年十二月十六日, ie c1872
