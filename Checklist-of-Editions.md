@@ -2462,6 +2462,11 @@ See now「《字彙補》“補字”問題研究」.
 ## 字鑑
 Publication: 元至治間, ie 1321–3
 
+## 自由書
+1st publication: 1899–1910
+
+See 乙丑重編飲冰室文集, xlv–xlvi.
+
 ## 祖傳天主十誡
 1st edn: 1583
 
