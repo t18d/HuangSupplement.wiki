@@ -1920,6 +1920,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See further「《西遊記》現存版本系統敘錄」.
 
+## 遐邇貫珍
+Publication: 1853–6
+
+https://annas-archive.org/md5/4bd857b1f07f72c1102b7e4d71042fb3
+
 ## 俠女奇緣
 q.v. [兒女英雄傳](#兒女英雄傳)
 
