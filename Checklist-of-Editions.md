@@ -2017,6 +2017,20 @@ https://archive.org/search?query=subject%253A%2522%E5%BE%AA%E7%92%B0%E6%97%A5%E5
 
 > 1874, 1880–6
 
+## 弇山堂別集
+1st edn: c1590
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999022565
+
+> 13392 翁良瑜雨金堂初刊本
+
+See「《弇山堂別集》成書與版本考」.
+
+## 弇州史料
+Publication: c1614
+
+See further「《弇州史料》的篇目來源及史學價值研究」.
+
 ## 洋漢合字彙
 By J. A. Gonçalves
 
