@@ -2075,6 +2075,15 @@ Translation: 1963
 
 See「尹湛納希小說傳播研究」.
 
+## 譯書彙編
+Publication: 1900–3
+
+https://commons.wikimedia.org/wiki/File:SSID-10490040_%E8%AD%AF%E6%9B%B8%E5%8C%AF%E7%B7%A8.pdf
+
+> Other issues only available from 全國報刊索引
+
+See further「清末中國留日學生刊物——《譯書彙編》研究」&「早期留日學生的國家意識與思想淵源——《譯書彙編》的出版發行考述」.
+
 ## 英國文語凡例傳
 By Morrison
 
