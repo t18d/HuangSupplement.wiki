@@ -1739,6 +1739,16 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%
 
 See「『唐會要』研究」.
 
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999018597
+
+> 10521 明鈔本（國圖A）
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999008960
+
+> 03873 康熙前鈔本（國圖B）: a1661
+
+See now「武英殿本與四庫本《唐會要》非同本考」.
+
 ## 唐律疏議
 Composition: 開元廿五年六月廿七日, ie 737-7-29
 
