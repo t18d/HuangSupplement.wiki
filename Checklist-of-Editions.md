@@ -94,6 +94,9 @@ https://jiaocai.bnu.edu.cn/index.php?m=content&c=index&a=show&catid=12&id=1133&j
 
 > 5th edn: 民國六年五月, ie 1917
 
+## 補漢兵志
+Foreword: 嘉定甲戌, ie c1214
+
 ## 補寰宇訪碑錄
 Preface dated 同治三年正月, ie 1864
 
