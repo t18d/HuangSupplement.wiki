@@ -969,6 +969,21 @@ Preface: 道光戊申長至日, ie 1848
 
 See「劉喜海《金石苑》考略」.
 
+## 金佗稡編/續編
+稡編: 嘉定戊寅, ie c1218 \
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=5e96b9cac1e56128d6b9502fdab3715afDUyNDc50.Jen52FdUqlMK_qkyjB81XbjKe3VLw3xXASwKYAWWSSY_&page=47&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 02714 至正二十三年西湖書院刊本
+
+續編: 紹定戊子, ie c1228
+
+https://wenyuan.aliyun.com/home/book?bookId=170
+
+> 2265.7711.7 至正二十三年朱元祐刻本
+
+See further「岳珂與《金佗粹編》、《金佗續編》研究」.
+
 ## 近代中國教育史料
 
 https://annas-archive.org/md5/473ba1c8f62450b4e956c631697fa5e8
