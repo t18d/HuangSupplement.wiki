@@ -1819,6 +1819,15 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%BC%A2%E5%9C%92%E6%96%87%E9%8C%
 
 See「《弢園文錄外編》的版本問題」.
 
+## 陶靖節先生年譜
+Composition: a1189
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/1zjkwavu61ma95ve + https://annas-archive.org/md5/0fc3755c15d5f5e7cb8c4bad29859e70
+
+> 816279 宋刻遞修本
+
+See「殘宋本吳仁傑《陶靖節先生年譜》的文獻價值」.
+
 ## 陶潜
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=data_892&fid=412004001057
