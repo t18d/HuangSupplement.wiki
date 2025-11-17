@@ -1658,6 +1658,14 @@ https://www.shidianguji.com/ens/book/SK1140
 
 See「《宋朝事实》研究」.
 
+## 宋季三朝政要
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/f85cl1wshaxj5rky
+
+> 830071–72 皇慶元年刻本: c1312
+
+See further「《宋季三朝政要》版本略考」.
+
 ## 宋史
 Composition: c1345
 
