@@ -1422,6 +1422,19 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 
 See further「《全邊略記》版本評釋」.
 
+## 仁齋直指方論
+Composition: c1264
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/10003B==4NYM#7fJ
+
+> 000260–5 宋末建安環溪書院刊本
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/zynnd16yih7o84fn
+
+> 829287–92 景定元年至五年刻本
+
+See further「《仁齋直指方論》版本初探」.
+
 ## 日本國志
 Preface: 光緒十三年夏五月, ie 1887 \
 Cutting: 光緒十六年羊城富文齋刋版, ie c1890 \
