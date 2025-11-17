@@ -728,6 +728,11 @@ https://www.google.com/books/edition/Diccionario_china_portuguez/roE-AQAAIAAJ
 
 See [江沙維《漢洋合字彙》音系性質探討](https://fah.um.edu.mo/wp-content/uploads/2021/06/%E6%BE%B3%E9%96%80%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%88%8A48%E6%9C%9F_2016%E4%B8%8B.pdf).
 
+## 翰苑新書
+Compilation: s.xiii
+
+See further「宋代類書類四六文敘錄」.
+
 ## 航海述奇
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072055
