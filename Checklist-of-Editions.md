@@ -1196,6 +1196,11 @@ https://catalog.hathitrust.org/Record/100059718
 
 See「《兩般秋雨盦隨筆》整理後記」&「梁紹壬行年考」.
 
+## 兩漢筆記
+Composition: a1238
+
+See「錢時及其《兩漢筆記》研究」.
+
 ## 龍龕手鏡
 Preface: 統和十五年七月一日, ie 997-8-6 \
 Phonology: mixed
