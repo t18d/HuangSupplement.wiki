@@ -2548,6 +2548,12 @@ https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%
 
 > 光緒三十二年八月初版, ie 1906
 
+## 周禮訂義
+Composition: a1237 \
+1st edn: a1242
+
+See『「周禮訂義」研究』.
+
 ## 諸病源候總論
 Composition: ‘隋大業六年⋯奉勑撰’, ie c610
 
