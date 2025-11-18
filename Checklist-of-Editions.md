@@ -80,6 +80,15 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%AF%B6%E9%A1%8F%E5%A0%82%E7%A7%
 
 See further「《寶顏堂秘笈》編校研究」.
 
+## 璧水群英待問會元
+Composition: s.xiii med.
+
+https://annas-archive.org/md5/7d87da0313ccbf002eda15f88b521ce4 + https://annas-archive.org/md5/32bbb330e4effe750bf0d620de895fb9
+
+> 麗澤堂活版印本
+
+See further「南宋類書《璧水群英待問會元》考論」.
+
 ## 病榻夢痕錄
 1st edn: 嘉慶元年, ie c1796
 
