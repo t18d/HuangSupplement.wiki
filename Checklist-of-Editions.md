@@ -1214,6 +1214,12 @@ https://annas-archive.org/md5/a3f7f09cbca949c8777e0beb9508c298
 
 See「朝鮮本《龍龕》的成書、體例及價值」.
 
+## 論學繩尺
+Composition: a1274 \
+2nd edn: 成化乙丑二月
+
+See「《論學繩尺》與南宋論體文及南宋論學」with the corrections in「關於《論學繩尺》的箋注者林子長」.
+
 ## 履齋示兒編
 Composition: preface dated 開禧元祀九月上浣, ie 1205
 
