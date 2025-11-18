@@ -2546,6 +2546,15 @@ https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111852_%E9%A6%99%E6%B8%
 
 See「[伍廷芳兄弟與《香港中外新報》的關係](https://m.mp.oeeee.com/a/BAAFRD000020230225767805.html)」.
 
+## 中興禮書+續編
+Compilation: 1184/1202
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999016521
+
+> 09357 蔣光焴鈔本: a1852
+
+See「《中興禮書》及《續編》版本考述」.
+
 ## 中學生理教科書
 Published in Tokyo, distributed in Shanghai
 
