@@ -2137,6 +2137,11 @@ Composition: early Yüan
 
 See「《宣和遺事》史源及編纂考」.
 
+## 學齋佔畢
+Composition: a1253
+
+See further「史繩祖及其《學齋佔畢》研究」.
+
 ## 循環日報
 
 https://archive.org/search?query=subject%253A%2522%E5%BE%AA%E7%92%B0%E6%97%A5%E5%A0%B1%2522
