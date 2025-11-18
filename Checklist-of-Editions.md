@@ -1793,6 +1793,21 @@ Published in Tokyo on 光緒二十九年七月十日, ie 1903-9-1
 
 https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%E8%A5%BF%E5%AD%B8%E6%A1%88.djvu&page=283
 
+## 唐大詔令集
+Foreword: 熙寧三年九月, ie 1070
+
+See further「『唐大詔令集』研究」.
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999013625
+
+> 07400 涵芬樓明代晚期鈔宋本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999008523
+
+> 03408 鐵琴銅劍樓明代晚期鈔宋本
+
+See「國家圖書館藏明鈔本『唐大詔令集』版本考辨」.
+
 ## 唐會要
 –803: a805 \
 805–52: 853 \
