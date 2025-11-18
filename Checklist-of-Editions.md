@@ -2080,6 +2080,15 @@ Publication: 光緒二十九年七月, ie 1903
 
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ
 
+## 新箋決科古今源流至論
+Finalisation: 1237
+
+https://annas-archive.org/md5/600a27ca8cf4798b5605ca02e5a61f45
+
+> 03688 延祐四年圓沙書院刻本
+
+See 王楠「《新箋決科古今源流至論》研究」.
+
 ## 新民叢報
 Publication: 1902–7
 
