@@ -1419,6 +1419,15 @@ https://annas-archive.org/md5/25265717c37a8b28d78ab917e55d9bb8
 
 See further「《訄書》《檢論》三種結集過程考實」.
 
+## 臞軒集
+Composition: a1248
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999012012 or http://read.nlc.cn/allSearch/searchDetail?searchType=30&showType=1&indexName=data_411&fid=05893
+
+> 05893 乾隆翰林院鈔本
+
+See further「大典輯本《臞軒集》誤收詩考」.
+
 ## 全邊略記
 1st preface dated 崇祯元年著雍执徐月次析木, ie 1628
 
