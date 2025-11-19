@@ -2650,6 +2650,12 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See the two(!) 2021 master’s theses from Sienyang & Lanchow.
 
+## 紫微斗數全書
+
+https://www.shuge.org/view/zi_wei_dou_shu_quan_shu/
+
+> 子060-0001 明南陽堂/葆和堂刋本
+
 ## 字典集成
 
 https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
