@@ -2,6 +2,8 @@
 
 † Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere.
 
+‡ For the T’ung numbering of pseudepigrapha, see Appendix 2 of 清代文獻辨偽學研究.
+
 ## 安吳四種
 Compilation: c1844 \
 1st edn: c1846
@@ -1513,6 +1515,9 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
+## 神相全編
+Pseudepigrapha: Ming
+
 ## 聖經直解
 By Manuel Dias Jr.
 
@@ -2651,6 +2656,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 See the two(!) 2021 master’s theses from Sienyang & Lanchow.
 
 ## 紫微斗數全書
+Pseudepigrapha: Ming
 
 https://www.shuge.org/view/zi_wei_dou_shu_quan_shu/
 
