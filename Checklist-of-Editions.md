@@ -1094,6 +1094,16 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 
 > 305-0269 天啟二年刋本
 
+## 可齋類稿
+雜稿: 淳祐壬子夏, ie 1252 \
+續稿: 寶祐甲寅四月, ie 1254
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999014095
+
+> 07707 雜稿清初鈔本
+
+See further「南宋詞人李曾伯生平著述及版本流傳考」.
+
 ## 国民之友
 Publication: 1887–98
 
