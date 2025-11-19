@@ -15,7 +15,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 See further「館藏包世臣《安吳四種》校改本的版本價值初探」.
 
 ## 澳門記略
-Preface dated 乾隆十六年七夕, ie 1751-8-27
+Preface: 乾隆十六年七夕, ie 1751-8-27
 
 https://www.shuge.org/view/aomen_ji_lve/ \
 https://books.google.com/books?id=cNhxjiU7yxMC
@@ -2380,6 +2380,15 @@ https://www.google.com/books/edition/%E8%AA%9E%E8%A8%80%E8%87%AA%E9%82%87%E9%9B%
 > 1st edn, 1867
 
 See also the critical edition of the syllabary in「《語言自邇集·異讀字音表》的探究與校理」.
+
+## 育德堂奏議
+Composition: 1187–1218
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000551
+
+> 01049 宋寧宗朝刋本: a1224
+
+See「宋刻孤本三种——《忠文王纪事实录》、《育德堂奏议》、《水经注》」.
 
 ## 玉篇
 ### 原本
