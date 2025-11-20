@@ -809,6 +809,23 @@ https://annas-archive.org/md5/95003b50698b60c817ac343c3b362ecc
 
 See『東來東往：近代中日之間的語詞概念』.
 
+## 鶴林玉露
+甲乙丙集: 1248, 1251, c1252
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412000001584
+
+> A01482 乙集活字印本: a1565
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999017238
+
+> 09819 丙集鈔本: a1564
+
+https://www.digital.archives.go.jp/file/3611569.html or http://read.nlc.cn/allSearch/searchDetail?searchType=54&showType=1&indexName=data_466&fid=C5775400
+
+> 307-0212 慶長元和間刊本: a1624
+
+See further「『鶴林玉露』版本雜談」.
+
 ## \[紅毛番話\]
 Composition: ?a1837 \
 Ed. pr.: 2005
