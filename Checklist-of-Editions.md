@@ -2283,6 +2283,11 @@ https://commons.wikimedia.org/wiki/File:SSID-10490040_%E8%AD%AF%E6%9B%B8%E5%8C%A
 
 See further「清末中國留日學生刊物——《譯書彙編》研究」&「早期留日學生的國家意識與思想淵源——《譯書彙編》的出版發行考述」.
 
+## 銀海精微
+Composition: a1566
+
+See「《銀海精微》的成書時間、學術淵源、學術成就研究」.
+
 ## 英國文語凡例傳
 By Morrison
 
