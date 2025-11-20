@@ -1,6 +1,6 @@
 \* Only in controversial cases is the authorship of a Chinese work stated.
 
-† Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere.
+† Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere. For works that are first attested in the Ming _Tao-tsang_, see _The Taoist Canon_.
 
 ‡ For the T’ung numbering of pseudepigrapha, see Appendix 2 of 清代文獻辨偽學研究.
 
