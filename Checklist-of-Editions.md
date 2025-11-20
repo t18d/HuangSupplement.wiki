@@ -100,6 +100,19 @@ https://annas-archive.org/md5/7d87da0313ccbf002eda15f88b521ce4 + https://annas-a
 
 See further「南宋類書《璧水群英待問會元》考論」.
 
+## 敝帚稿略
+Composition: a1268
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412000001198
+
+> A01072 四庫底本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999012013
+
+> 05894 翰林院鈔本
+
+See further「論包恢著述及其版本流傳——以《敝帚稿略》為例」.
+
 ## 病榻夢痕錄
 1st edn: 嘉慶元年, ie c1796
 
