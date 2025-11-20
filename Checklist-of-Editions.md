@@ -449,10 +449,10 @@ https://commons.m.wikimedia.org/wiki/File:NLC892-411999004510-106846_%E8%AE%80%E
 > 01932: preface dated 嘉慶十二年三月, ie 1807
 
 ## 度人經
-敦煌本: T’ang  
-正統道藏: Ming
 
 https://annas-archive.org/md5/e6e5a49c033d26111d8ed15607502592
+
+> 敦煌本
 
 ## 敦煌
 ### Pelliot chinois
