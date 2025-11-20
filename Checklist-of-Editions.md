@@ -82,6 +82,15 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%AF%B6%E9%A1%8F%E5%A0%82%E7%A7%
 
 See further「《寶顏堂秘笈》編校研究」.
 
+## 北溪字義
+Composition: a1223
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/10022k5WoWa=#a1F
+
+> 故觀000817–8 元刊本
+
+See further「《北溪字義》版本源流蠡測」.
+
 ## 璧水群英待問會元
 Composition: s.xiii med.
 
