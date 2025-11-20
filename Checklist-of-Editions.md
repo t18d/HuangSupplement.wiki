@@ -1268,6 +1268,23 @@ Composition: a1238
 
 See「錢時及其《兩漢筆記》研究」.
 
+## 柳河東集
+Composition: a819
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=9e2f3ba1b9afaf0b367076622258279cfDQyODA20.dqezPRcxiWJ07ZNOoDInlTrA_Uul_nW6Wm6ZMcsNUPE_&page=144&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 09756 重校添註音辯唐柳先生文集嘉定姑蘇鄭氏刊本: a1224
+
+https://commons.wikimedia.org/wiki/File:SBL107_%E5%94%90%E6%9F%B3%E5%85%88%E7%94%9F%E6%96%87%E9%9B%86.pdf
+
+> SBL107 唐柳先生文集嘉定刋殘本: a1224
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004001150
+
+> 09633 河东先生集咸淳廖瑩中世綵堂刋本: a1274
+
+See「《柳河東集》在宋代的編集與刊刻」.
+
 ## 龍龕手鏡
 Preface: 統和十五年七月一日, ie 997-8-6 \
 Phonology: mixed
