@@ -1016,6 +1016,11 @@ https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%
 正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7 \
 小字：順治五年（1648）
 
+## 津逮秘書
+Publication: 崇禎三年－順治六年
+
+See「汲古閣刻本《津逮秘書》雜考」.
+
 ## 金匱玉函要略方
 Compilation: 治平三年, ie c1066
 
