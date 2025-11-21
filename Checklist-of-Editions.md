@@ -4,6 +4,18 @@
 
 ‡ For the T’ung numbering of pseudepigrapha, see Appendix 2 of 清代文獻辨偽學研究.
 
+## 愛日精廬藏書志
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999025104
+
+> 15069 四卷本: 1820
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=001947627
+
+> 目440 8676 三十六卷本+續志四卷: 1827
+
+See「四卷本《愛日精廬藏書志》的文獻學價值」.
+
 ## 安吳四種
 Compilation: c1844 \
 1st edn: c1846
@@ -1357,7 +1369,7 @@ Rev. edn: a1162
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999013066
 
-> 06801 瞿鏞藏鈔本: a1820
+> 06801 瞿鏞藏鈔本: a1825
 
 See further「《秘書省續編到四庫闕書目》《直齋書録解題》版本考述」.
 
