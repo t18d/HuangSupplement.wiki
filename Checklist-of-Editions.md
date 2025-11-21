@@ -416,9 +416,9 @@ q.v. [武則天四大奇案](#武則天四大奇案)
 ## 地理大全
 Foreword: 辛未長夏, ie ?1631
 
-https://cadal.edu.cn/cardpage/bookCardPage?ssno=02055418
+https://commons.wikimedia.org/wiki/Category:%E5%9C%B0%E7%90%86%E5%A4%A7%E5%85%A8 or https://commons.wikimedia.org/w/index.php?title=File%253A%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E5%AD%98%E7%9B%AE%E5%8F%A2%E6%9B%B8%E5%AD%90%E9%83%A8063%E5%86%8A.pdf&page=57
 
-> 清三多齋刻本?
+> 崇禎三多齋刻本
 
 ## 地質學簡易教科書
 Publication: 西曆一千九百零二年上海廣智書局承印
