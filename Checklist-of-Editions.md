@@ -2278,6 +2278,9 @@ Composition: early Yüan
 
 See「《宣和遺事》史源及編纂考」.
 
+## 學津討原
+Foreword: 嘉慶十一年九月
+
 ## 學齋佔畢
 Composition: a1253
 
