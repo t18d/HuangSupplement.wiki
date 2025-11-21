@@ -915,6 +915,20 @@ See「《黃氏日抄》九十七卷本出版過宋紹定二年本嗎」.
 
 https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 
+## 稽瑞樓書目
+Composition: a1825 \
+1st edn: 1877
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999007701
+
+> 02862 稿本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=001947623
+
+> 目440 867 滂喜齋叢書初刻本
+
+See「陳揆藏書研究」.
+
 ## 吉林通志
 1st edn: memorial dated 光緒二十六年五月十九日, ie 1900
 
