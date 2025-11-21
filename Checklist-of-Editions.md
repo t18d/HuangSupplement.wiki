@@ -2615,6 +2615,23 @@ See「『閱微草堂筆記』版本與評點研究」.
 ## 葬法倒杖
 q.v. [地理大全](#地理大全)
 
+## 葬書
+Pseudepigrapha (T’ung 651): a1161
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2b46ecf1ac6072c576401a4431a4ee35fDcyNzM00.XeKcsIn_tFNomvKNB5Tz5_z9FOzkk6o5j8CrA5H7WMI_&page=95&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 06498 元刋名家地理大全錦囊經一卷
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999012873
+
+> 06615 劉江東家藏善本葬書注釋影明抄本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999029490
+
+> 17444 地理葬書集注弘治十二年刋本: 1499
+
+See「郭璞《葬書》偽書考」.
+
 ## 澤雅堂詩
 ### 初刻
 Composition: 1858–72
