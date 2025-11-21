@@ -1338,6 +1338,15 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253AHarvard_drs_428495829
 
 See, most recently,「《毛詩草木鳥獸蟲魚疏》創作年代考」.
 
+## 秘書省續編到四庫闕書目
+Rev. edn: a1162
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999013066
+
+> 06801 瞿鏞藏鈔本: a1820
+
+See further「《秘書省續編到四庫闕書目》《直齋書録解題》版本考述」.
+
 ## 摩訶僧祇律
 Translation: 義熙十四年二月, ie 418
 
