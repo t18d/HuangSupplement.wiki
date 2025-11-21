@@ -2049,6 +2049,19 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 
 See further「張四維年譜」.
 
+## 通志
+Composition: 紹興三十一年, ie c1161
+
+https://curiosity.lib.harvard.edu/chinese-rare-books/catalog/49-990081080630203941
+
+> 008108063 大德刋本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=54&showType=1&indexName=data_466&fid=B3512100
+
+> 至大二年福州刊本殘二卷
+
+See 王樹民『通志二十略·前言』.
+
 ## 桐城吳先生全書
 Publication: 1904–?1928
 
