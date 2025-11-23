@@ -2717,25 +2717,24 @@ Publication: 1671
 q.v. [字彙辯](#字彙辯)
 
 ## 植物學
-By Williamson–Li–Edkins
-
-Composition: 咸豐丁巳季秋開雕, ie 1857  
+Authors: Williamson–Li–Edkins \
+Composition: 咸豐丁巳季秋開雕, ie 1857 \
 Publication: 咸豐八年二月五日, ie 1858-3-19
 
 https://www.wul.waseda.ac.jp/kotenseki/html/i13/i13_00871/index.html
 
 See「晚清《植物學》一書的外文原本問題」& most recently『晚清植物學譯介及其科學文化意義研究』.
 
-## 智環啟蒙塾課: 初步
-By James Legge
-
-https://julac-hkbu.primo.exlibrisgroup.com/view/delivery/852JULAC_HKBU/12523110870003409
-
 ## 中藏經
-Composition: before 紹興十七年, ie a1147  
+Composition: before 紹興十七年, ie a1147 \
 Phonology: Sung
 
 See「從聲韻看《中藏經》之成書時代」&「《中藏經》成書時代考述」.
+
+## 中日戰輯
+Foreword: 光緒弍拾壹年孟冬, ie 1895
+
+https://catalog.hathitrust.org/Record/008420253
 
 ## 中外新報
 ### 寧波
