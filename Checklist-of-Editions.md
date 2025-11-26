@@ -981,6 +981,10 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=37beea10d077307d251f
 
 > F150R35 萬曆三十九年增訂本: 1611
 
+https://www.google.com/books/edition/_/LNHQy3fWWZQC
+
+> Latin source
+
 See further「漢譯《幾何原本》的版本整理與翻譯研究」.
 
 ## 佳人奇遇
