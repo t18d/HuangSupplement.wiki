@@ -1723,7 +1723,7 @@ See「陸容和他的《菽園雜記》」.
 
 https://commons.wikimedia.org/wiki/File:NJlib-0110749-0001_%E8%8F%BD%E5%9C%92%E9%9B%9C%E8%A8%98%E5%8D%81%E4%BA%94%E5%8D%B7.pdf
 
-> 110749 明毛元仲刻本
+> 110749 嘉靖毛元仲刻本
 
 https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=0d45d042f7c1dbf982d7466a34faeca3fDcxNDQ10.TL55VI57eQ9u_1nHD3urCFla7O8KMalZtkb9jeXui3M_&page=75&whereString=&sourceWhereString=&SourceID=1&HasImage=
 
