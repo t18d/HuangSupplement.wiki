@@ -971,6 +971,18 @@ https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/
 
 See further「『集韻』的版本和整理」.
 
+## 幾何原本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999025241
+
+> 15156 萬曆丁未初刻本: c1607
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=37beea10d077307d251f26d65636cee9fDM3NzA1.zKGNeHUJ9M0qN7iKjW26NlnKe_XuCjCW36no2y9EYsc_&page=6&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> F150R35 萬曆三十九年增訂本: 1611
+
+See further「漢譯《幾何原本》的版本整理與翻譯研究」.
+
 ## 佳人奇遇
 清議報 edn (chs. 1–11.5): 1898–1900 \
 飲冰室合集 edn: 1936
