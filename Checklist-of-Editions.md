@@ -423,6 +423,10 @@ https://commons.wikimedia.org/wiki/Category:%E5%9C%B0%E7%90%86%E5%A4%A7%E5%85%A8
 ## 地質學簡易教科書
 Publication: 西曆一千九百零二年上海廣智書局承印
 
+## 東方雜誌
+
+https://commons.wikimedia.org/wiki/Category:%E6%9D%B1%E6%96%B9%E9%9B%9C%E8%AA%8C
+
 ## 東塾集
 梁–陳刋本：光緒十二年, ie c1886  
 菊坡精舍刋本：光緒十八年, ie c1892
@@ -1573,6 +1577,16 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 > 292-0136 崇祯元年刋本
 
 See further「《全邊略記》版本評釋」.
+
+## 人生植物學
+
+https://commons.wikimedia.org/w/index.php?title=File:CADAL11105295_%E4%BA%BA%E7%94%9F%E6%A4%8D%E7%89%A9%E5%AD%B8.djvu&page=363
+
+> 1st edn, 1930
+
+https://dl.ndl.go.jp/info:ndljp/pid/956604
+
+> Japanese edn, 1918
 
 ## 仁齋直指方論
 Composition: c1264
