@@ -1,6 +1,6 @@
 \* Only in controversial cases is the authorship of a Chinese work stated.
 
-† Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere. For works that are first attested in the Ming _Tao-tsang_, see _The Taoist Canon_.
+† Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere. For works that are first attested in the Ming _Tao-tsang_, see also _The Taoist Canon_.
 
 ‡ For the T’ung numbering of pseudepigrapha, see Appendix 2 of 清代文獻辨偽學研究.
 
@@ -1715,6 +1715,21 @@ https://annas-archive.org/md5/32bbb330e4effe750bf0d620de895fb9
 > 椿莊書院本: a1333
 
 See「《事林廣記》版本考略」&「《事林廣記》版本述略」.
+
+## 菽園雜記
+Composition: a1494
+
+See「陸容和他的《菽園雜記》」.
+
+https://commons.wikimedia.org/wiki/File:NJlib-0110749-0001_%E8%8F%BD%E5%9C%92%E9%9B%9C%E8%A8%98%E5%8D%81%E4%BA%94%E5%8D%B7.pdf
+
+> 110749 明毛元仲刻本
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=0d45d042f7c1dbf982d7466a34faeca3fDcxNDQ10.TL55VI57eQ9u_1nHD3urCFla7O8KMalZtkb9jeXui3M_&page=75&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 05300-0039 明藍格鈔本存十一卷
+
+See further「談《菽園雜記》十五卷本」.
 
 ## 蜀中廣記
 Composition: 萬曆四十二年, ie c1614
