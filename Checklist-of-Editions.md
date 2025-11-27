@@ -796,7 +796,7 @@ See further「宋代類書類四六文敘錄」.
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072055
 
-> 稿本
+> 稿本: 1866
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072058
 
