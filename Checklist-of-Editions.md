@@ -2530,6 +2530,13 @@ https://books.google.com/books?id=ookyAQAAMAAJ&newbks=1&newbks_redir=0&printsec=
 
 See「《庸言》雜誌研究」.
 
+## 遊仙窟
+Composition: a730
+
+https://www.shuge.org/meet/topic/178679/
+
+See「《遊仙窟》的日本古鈔本和古刊本」.
+
 ## 酉陽雜俎
 Composition: a863
 
@@ -2788,7 +2795,7 @@ See「從聲韻看《中藏經》之成書時代」&「《中藏經》成書時�
 
 ## 中華民國暫行民律草案
 
-See [大清民律草案](#大清民律草案)
+q.v. [大清民律草案](#大清民律草案)
 
 ## 中日戰輯
 Foreword: 光緒弍拾壹年孟冬, ie 1895
