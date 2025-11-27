@@ -319,6 +319,16 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「『大明清類天文分野之書』的體例特點和資料來源」.
 
+## 大清民律草案
+總則、債權、物權: 1911 \
+親屬、繼承: 1912
+
+https://commons.wikimedia.org/wiki/File:NLC511-023031404044254-48529_%E6%9C%80%E6%96%B0%E5%A2%9E%E8%A8%82%E6%B0%91%E5%9C%8B%E7%8F%BE%E8%A1%8C%E4%B9%8B%E6%B3%95%E5%BE%8B%E4%B8%AD%E8%8F%AF%E5%85%AD%E6%B3%95%E5%85%A8%E6%9B%B8_%E6%B0%91%E5%BE%8B%E8%8D%89%E6%A1%88%E4%B8%83%E5%86%8A.pdf
+
+> 第五編 繼承
+
+See「《大清民律草案》編訂考」(but note that 宣統三年正月九月 was 1911, not 1912; 宣統二年十二月 was 1911, not 1910).
+
 ## 大元聖政國朝典章
 q.v. [元典章](#元典章)
 
@@ -2775,6 +2785,10 @@ Composition: before 紹興十七年, ie a1147 \
 Phonology: Sung
 
 See「從聲韻看《中藏經》之成書時代」&「《中藏經》成書時代考述」.
+
+## 中華民國暫行民律草案
+
+See [大清民律草案](#大清民律草案)
 
 ## 中日戰輯
 Foreword: 光緒弍拾壹年孟冬, ie 1895
