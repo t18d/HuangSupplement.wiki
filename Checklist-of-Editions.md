@@ -430,8 +430,11 @@ https://commons.wikimedia.org/wiki/Category:%E5%9C%B0%E7%90%86%E5%A4%A7%E5%85%A8
 
 > 崇禎三多齋刻本
 
-## 地質學簡易教科書
-Publication: 西曆一千九百零二年上海廣智書局承印
+## _Doctrina christiana en letra y lengua China_
+
+https://annas-archive.org/md5/d31a704e489384af03445aee82479c71
+
+> R.G.Or. III 246.12
 
 ## 東方雜誌
 
