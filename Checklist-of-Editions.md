@@ -257,7 +257,7 @@ https://commons.m.wikimedia.org/wiki/Category:%E9%87%8D%E8%A8%82%E7%9B%B4%E9%9F%
 第四次進呈：〃 〃 七年七月十九, ie 1634-8-12  
 第五次進呈：〃 〃 七年十一月二十四, ie 1635-1-12
 
-See「《崇禎曆書》的成書前後」.
+See「《崇禎曆書》的成書前後」in『中國天文學史文集』vi.
 
 For authorship of individual books, see[《崇禎曆書》考](https://tpl.ncl.edu.tw/NclService/pdfdownload?filePath=lV8OirTfsslWcCxIpLbUfhQHstx_oOBLmugX_OHwzV0N0viB4eTZsTHJmiChvTan&imgType=Bn5sH4BGpJw=&key=C9sv6KavELDsPL9bC1PQkqVgHT79Bo4WBzltvtrljRQeVVU9OyINO4qBZJhLTxWd&xmlId=0006444977), 138–58.
 
