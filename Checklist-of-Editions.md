@@ -724,6 +724,15 @@ Publication: 1947
 
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
+## 海島逸志
+Preface: 乾隆五十六年八月, ie 1791
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999028639
+
+> 16983 嘉慶丙寅刋本: c1806
+
+See further「王大海《海島逸志》研究」.
+
 ## 海國圖志
 By 林&魏
 
