@@ -751,6 +751,14 @@ Each edition saw multiple revised(?) reprints; see  [『海国図志』版問題
 ## 海國聞見錄
 Preface dated 雍正八年仲冬望日, ie 1730-12-24
 
+## 海錄
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001062988
+
+> 地900/866.1 嘉慶二十五年刋本: 1820
+
+See further「《海錄》作者、版本、內容新論」.
+
 ## _Hand Book of New Terms and Newspaper Chinese_
 By Mateer
 
