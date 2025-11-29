@@ -34,6 +34,14 @@ https://books.google.com/books?id=cNhxjiU7yxMC
 
 See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b000771).
 
+## _Arte de la lengua chio chiu_
+
+https://bipadi.ub.edu/digital/collection/manuscrits/id/29704
+
+> Ms. 1027: 1620
+
+See _The Language of the Sangleys: A Chinese Vernacular in Missionary Sources of the Seventeenth Century_.
+
 ## 八旗通志
 ### 八旗通志初集
 
