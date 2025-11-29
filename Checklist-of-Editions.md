@@ -2559,13 +2559,17 @@ https://www.iiif.ku-orcas.kansai-u.ac.jp/books/0480
 > 民國元年八月二十五日再版, ie 1912
 
 ## 瀛寰志略
-Composition: 1848
+Preface: 道光戊申八月, ie 1848
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999024948
 
 > 14939 稿本
 
 See further「北京圖書館藏徐繼畲《瀛寰志略》謄清修改稿本初考」.
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001064879
+
+> 地900/885 道光戊申刋本
 
 ## 庸吏庸言
 Composition: preface dated 道光十年七月既望, ie a1830
