@@ -673,6 +673,11 @@ Composition: c1281–c1298
 
 See now「周密卒年、交遊情况及其詞作繫年補訂」&「周密生平新考」.
 
+## 國朝典故
+Compilation: 1542
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/jvoya95t6yde2dmu
+
 ## 國朝典彙
 Compilation: a1601 \
 Cutting: c1625
