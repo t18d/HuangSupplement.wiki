@@ -1213,6 +1213,11 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253ASSID-13359385_%E4%B9%
 
 > 5th edn, 1909
 
+## 九尾狐
+Publication: 1908–10
+
+See further「《九尾狐》研究」.
+
 ## 九雲夢
 古本小說集成：嘉慶八年高麗刋本, ie c1803
 
