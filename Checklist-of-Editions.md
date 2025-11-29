@@ -35,6 +35,7 @@ https://books.google.com/books?id=cNhxjiU7yxMC
 See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b000771).
 
 ## _Arte de la lengua chio chiu_
+Phonology: mixed Hokkien
 
 https://bipadi.ub.edu/digital/collection/manuscrits/id/29704
 
