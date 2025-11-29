@@ -1400,6 +1400,14 @@ Composition: a1274 \
 
 See「《論學繩尺》與南宋論體文及南宋論學」with the corrections in「關於《論學繩尺》的箋注者林子長」.
 
+## 呂宋紀略
+Author: 黃可垂 \
+Composition: a1772
+
+See [壺山黃氏傳誌錄](http://www.zzszx.gov.cn/cms/html/zxzzswyh/2022-05-07/780301976.html).
+
+q.v. [小方壺齋輿地叢鈔正編](#小方壺齋輿地叢鈔)
+
 ## 履齋示兒編
 Composition: preface dated 開禧元祀九月上浣, ie 1205
 
