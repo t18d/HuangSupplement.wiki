@@ -2590,6 +2590,25 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 > 地900/885 道光戊申刋本
 
+## 瀛涯勝覽
+初稿本: 1416
+
+q.v. [國朝典故](#國朝典故)
+
+定稿本: 1451
+
+https://commons.wikimedia.org/w/index.php?title=File%253A%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E5%AD%98%E7%9B%AE%E5%8F%A2%E6%9B%B8%E5%8F%B2%E9%83%A8255%E5%86%8A.pdf&page=229
+
+> 淡生堂鈔本
+
+集成本:
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999009734
+
+> 04397 三寶征夷集
+
+See「明代馬歡《瀛涯勝覽》版本考」.
+
 ## 庸吏庸言
 Composition: preface dated 道光十年七月既望, ie a1830
 
