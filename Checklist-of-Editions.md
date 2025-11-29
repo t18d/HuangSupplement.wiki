@@ -434,7 +434,9 @@ https://commons.wikimedia.org/wiki/Category:%E5%9C%B0%E7%90%86%E5%A4%A7%E5%85%A8
 
 https://annas-archive.org/md5/d31a704e489384af03445aee82479c71
 
-> R.G.Or. III 246.12
+> R.G.Or. III 246.12: a1605
+
+See ‘The Manila Incunabula and Early Hokkien Studies’ (part [1](https://www11.ihp.sinica.edu.tw/storage/w2_file/1716usrgSxY.pdf), [2](https://www11.ihp.sinica.edu.tw/storage/w2_file/1745sWSSKnQ.pdf)).
 
 ## 東方雜誌
 
