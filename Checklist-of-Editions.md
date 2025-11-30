@@ -1654,6 +1654,7 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 See further「《全邊略記》版本評釋」.
 
 ## 全體通考
+Preface: 光緒甲申孟夏, ie 1884
 
 https://commons.wikimedia.org/w/index.php?title=File%253ASSID-13142996_%E5%85%A8%E9%AB%94%E9%80%9A%E8%80%83_%E5%8D%B71.pdf&page=3
 
