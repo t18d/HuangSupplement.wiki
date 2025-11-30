@@ -2187,6 +2187,15 @@ Publication: 1904–?1928
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
 
+## 童幼教育
+Preface: 1632
+
+https://gallica.bnf.fr/ark:/12148/btv1b52501696c
+
+> Paris. Chinois 3389
+
+See『童幼教育今註』.
+
 ## 萬國葯方
 By Hunter
 
