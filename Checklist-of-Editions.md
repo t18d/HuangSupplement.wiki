@@ -1653,6 +1653,16 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 
 See further「《全邊略記》版本評釋」.
 
+## 全體通考
+
+https://commons.wikimedia.org/w/index.php?title=File%253ASSID-13142996_%E5%85%A8%E9%AB%94%E9%80%9A%E8%80%83_%E5%8D%B71.pdf&page=3
+
+> 光緒丙戌孟夏十八卷本: 1886
+
+https://commons.wikimedia.org/w/index.php?title=File%253ASSID-13367026_%E5%85%A8%E9%AB%94%E9%80%9A%E8%80%83.pdf&page=4
+
+> 聚珍版八卷本
+
 ## 人生植物學
 
 https://commons.wikimedia.org/w/index.php?title=File:CADAL11105295_%E4%BA%BA%E7%94%9F%E6%A4%8D%E7%89%A9%E5%AD%B8.djvu&page=363
