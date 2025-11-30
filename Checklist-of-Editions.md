@@ -2207,9 +2207,12 @@ https://gallica.bnf.fr/ark:/12148/btv1b52501696c
 
 See『童幼教育今註』.
 
-## 萬國葯方
-By Hunter
+## 萬國公報
+Publication: 1868–1907
 
+https://commons.wikimedia.org/wiki/Category:%E8%90%AC%E5%9C%8B%E5%85%AC%E5%A0%B1
+
+## 萬國葯方
 Publication: 1890
 
 https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQAAIAAJ
