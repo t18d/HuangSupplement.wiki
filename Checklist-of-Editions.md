@@ -2239,6 +2239,19 @@ Publication: 1868–1907
 
 https://commons.wikimedia.org/wiki/Category:%E8%90%AC%E5%9C%8B%E5%85%AC%E5%A0%B1
 
+## 萬國史記
+1st China edn: 1880
+
+https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E5%8F%B2%E8%A8%98/uqQpAAAAYAAJ
+
+> 光緒庚子華國堂刋本: c1900
+
+https://commons.wikimedia.org/wiki/Category:%E4%B8%87%E5%9B%BD%E5%8F%B2%E8%A8%98
+
+> 1st Japanese edn: 1879
+
+See further「《萬國史記》傳入中國考」.
+
 ## 萬國葯方
 Publication: 1890
 
