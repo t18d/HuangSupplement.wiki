@@ -1687,6 +1687,14 @@ https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/
 
 See further「《仁齋直指方論》版本初探」.
 
+## 日本變政考
+
+https://gzdd.gzlib.org.cn/website/gzddDatabase/articleDetails?id=GZDD023425009&filename=GZDD023425009
+
+> 023425009 第二次進呈稿: 1898
+
+See further「康有為的一部未刊印的重要著作——《日本變政考》評介」.
+
 ## 日本國志
 Preface: 光緒十三年夏五月, ie 1887 \
 Cutting: 光緒十六年羊城富文齋刋版, ie c1890 \
