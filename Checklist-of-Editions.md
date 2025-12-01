@@ -295,6 +295,9 @@ Publication: 光緒丁丑鐫, ie c1877
 
 https://books.google.com/books/about/%E5%88%9D%E4%BD%BF%E6%B3%B0%E8%A5%BF%E7%B4%80.html?id=UaopAAAAYAAJ
 
+## 吹景集
+Composition: a1628
+
 ## 春秋經傳集解
 Postface dated 太康三年, ie c282
 
