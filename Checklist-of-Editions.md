@@ -1864,6 +1864,22 @@ Composition: 乾隆九年, ie c1744
 
 See now「《說岳全傳》成書年代新證」&「《說岳全傳》之版本流變」.
 
+## 四百三十二峰草堂詩鈔
+
+https://commons.wikimedia.org/wiki/File:NJlib-0005748BY01-0001_%E5%9B%9B%E7%99%BE%E4%B8%89%E5%8D%81%E4%BA%8C%E5%B3%AF%E8%8D%89%E5%A0%82%E8%A9%A9%E9%88%94%E4%BA%8C%E5%8D%81%E5%8D%B7%E7%A0%94%E6%A0%B0%E9%BD%8B%E6%96%87%E9%9B%86%E4%BA%8C%E5%8D%B7%E7%A0%94%E6%A0%B0%E9%BD%8B%E7%AD%86%E8%A8%98%E4%B8%80%E5%8D%B7.pdf
+
+> 5748 二十卷本: a1800
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/ig7wtc6q3bhpvo7l
+
+> T08406-09 二十二卷本: 1800
+
+https://annas-archive.org/md5/049506a996a6f178e20a15166ca3d4f6
+
+> 二十六卷本: c1802
+
+See「《四百三十二峰草堂詩鈔》的編纂和文獻價值」.
+
 ## 四庫全書
 ### 文淵閣
 Final correction: 乾隆五十六年十二月十六日, ie 1792-1-9
