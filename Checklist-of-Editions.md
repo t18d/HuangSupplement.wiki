@@ -1783,7 +1783,7 @@ https://commons.m.wikimedia.org/wiki/Category:%E6%99%82%E5%8B%99%E5%A0%B1
 Publication: 光緒二十三年, ie c1897 \
 續編: 光緒二十七年, ie c1901
 
-https://m.ncpssd.cn/Literature/articleinfo?id=GJ2158361&type=Ancient&typename=%E5%8F%A4%E7%B1%8D&nav=5&barcodenum=70038497
+https://m.ncpssd.cn/Literature/articleinfo?id=GJ2158361&type=Ancient&typename=%E5%8F%A4%E7%B1%8D&nav=5&barcodenum=70038497 or https://catalog.hathitrust.org/Record/002347513
 
 > 史720/1040 光緒二十三年點石齋刻本
 
