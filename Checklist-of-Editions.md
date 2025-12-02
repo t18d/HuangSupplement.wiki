@@ -2328,7 +2328,7 @@ Preface dated 大曆十一年六月七日, ie 776-6-27
 Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
 
 ## 物理小識
-Finalisation: c1664
+Finalisation: c1664 \
 1st edn: 1667
 
 https://www.digital.archives.go.jp/file/3610815.html
@@ -2341,8 +2341,14 @@ https://gj.tianyige.com.cn/#/SearchPage/2c09e3f02e6861f65b2ffcc94a4890e4
 
 See「方以智《物理小識》版本考述」.
 
-## 西洋文化史綱
-Publication: 民國十五年三月初版, ie 1926
+## 西學畧述
+Composition: 1885
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=GBZX0301014716
+
+> P23550 光緒丙戌仲冬總稅務司初刻本: 1886
+
+See further『《歐洲史略》《西學略述》校注』.
 
 ## 西洋新法曆書
 Completion: 順治二年十一月十九日, ie 1646 \
