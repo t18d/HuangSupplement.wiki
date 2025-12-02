@@ -3083,3 +3083,14 @@ See 乙丑重編飲冰室文集, xlv–xlvi.
 https://archive.org/details/JSI189/page/n81/mode/2up
 
 > as part of [天主實錄](#天主實錄): c1584
+
+## 遵巖先生文集
+Composition: a1559
+
+See「王慎中年譜」.
+
+https://www.digital.archives.go.jp/file/1069481.html
+
+> 集024-0013 嘉靖四十五年劉溱本: 1566
+
+See further「王慎中文集編刻流傳考述」.
