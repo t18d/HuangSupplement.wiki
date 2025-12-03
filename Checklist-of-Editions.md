@@ -2459,6 +2459,15 @@ https://pan.quark.cn/s/6cb3c916e3fd
 
 See「《醒世姻緣傳》版本新探」&「從語音基礎看《醒世姻緣傳》的作者問題」.
 
+## 繡戈袍全傳
+Pseudepigrapha: a1861
+
+https://gallica.bnf.fr/ark:/12148/btv1b10885551g
+
+> Chinois 4181 福文堂刋本: a1861
+
+See「彈詞《倭袍傳》的流傳與諸文本」.
+
 ## 繡像小說
 https://books.google.com/books/about/%E7%B9%A1%E5%83%8F%E5%B0%8F%E8%AA%AA.html?id=BVEtAAAAYAAJ
 
