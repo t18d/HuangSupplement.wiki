@@ -2918,6 +2918,14 @@ https://catalog.hathitrust.org/Record/100058961
 
 > preface dated 文化十一年九月, ie 1814
 
+## 曾文正公家書
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=GBZX0301010938
+
+> 光緒己卯傳忠書局初刻本: c1879
+
+NB Some letters are only available in a modernised orthography via 曾國藩全集.
+
 ## 增修互註禮部韻略
 增入: a1134  
 重增: a1225
