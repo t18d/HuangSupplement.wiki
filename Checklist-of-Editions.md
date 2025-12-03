@@ -2403,6 +2403,13 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=da
 
 > D8690500 光緒十六年北京文光樓刊本: c1890
 
+## 新潮
+Publication: 1919–22
+
+https://commons.wikimedia.org/wiki/Category:%E6%96%B0%E6%BD%AE
+
+See「《新潮》的歷史、內容及編輯思想」&「《新潮》研究·附錄一：《新潮》分類目錄」.
+
 ## 新傳理性元雅
 Composition: c1621
 
