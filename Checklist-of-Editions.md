@@ -1720,6 +1720,33 @@ https://annas-archive.org/md5/3704aa7166512b7b17de4089a1314fb1
 
 > 至治新刋, ie a1323
 
+## 三俠五義
+龍圖耳錄系統：
+
+https://annas-archive.org/md5/ea0baa1321276b06e334417836d16c41
+
+> 鈔本
+
+See further「吳曉鈴藏《忠烈俠義傳》抄本考述」.
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/hcgnrgckv2humxkj
+
+> 謝藍齋抄本
+
+三俠五義系統：
+
+https://annas-archive.org/md5/577ea941bd346833bcf53d0ac1d34892
+
+> 光緒五年夏聚珍堂活字本: 1879
+
+七俠五義系統:
+
+https://annas-archive.org/md5/8634cf0566044d19f892be3019e13c29
+
+> 光緒十六年廣百宋齋石印本: c1890
+
+See now「石玉昆包公案說書底本原貌及小說《三俠五義》成書研究」.
+
 ## 三洲日記
 Composition: 1886–9
 
