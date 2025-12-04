@@ -1541,6 +1541,18 @@ https://commons.m.wikimedia.org/wiki/File:NCL-02251_2_%E5%B9%B3%E6%92%AD%E5%85%A
 
 > NCL-02251: c1601
 
+## 七十家賦鈔
+
+https://annas-archive.org/md5/6befb5f28c7de140f5b156dbc294e457
+
+> 稿本: a1802
+
+See further「手稿本《七十家賦鈔》的學術價值」.
+
+https://annas-archive.org/md5/3a0cc60e20e93365b46924d6519bc4f2
+
+> 道光元年河康氏家塾刻本: c1821
+
 ## 祈禱發微總論
 Publication: 主後一九一九年九月
 
