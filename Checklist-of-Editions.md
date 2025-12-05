@@ -1772,6 +1772,12 @@ https://annas-archive.org/md5/3704aa7166512b7b17de4089a1314fb1
 
 > 至治新刋, ie a1323
 
+## 三俠劍
+Composition: c1916 \
+Serialisation: 1928–1940s
+
+See「長期被忽視的“俗武俠”：論《三俠劍》的淵源與傳播」.
+
 ## 三俠五義
 龍圖耳錄系統：
 
@@ -1833,15 +1839,13 @@ See further「《盛世危言》版本考」.
 q.v. [施公案](#九十七回)
 
 ## 施公案
-### 九十七回
-1st edn: preface dated 嘉慶戊午年孟冬月, ie 1798
+90-_hui_ edn: preface dated 嘉慶戊午年孟冬月, ie 1798
 
 https://annas-archive.org/md5/3a026cc6ff906e610e261fdba35cefb8
 
 > 道光庚寅夏文德堂刋本: 1830
 
-### 五百二十八回
-Preface dated 光緒二十九年蕤賓月, ie 1903
+528-_hui_ edn: preface dated 光緒二十九年蕤賓月, ie 1903
 
 https://commons.m.wikimedia.org/wiki/File:NLC416-09jh004289-40837_%E6%96%BD%E5%85%AC%E6%A1%88.pdf
 
