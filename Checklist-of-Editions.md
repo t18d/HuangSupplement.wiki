@@ -926,13 +926,12 @@ https://www.digital.archives.go.jp/file/3611569.html or http://read.nlc.cn/allSe
 
 See further「『鶴林玉露』版本雜談」.
 
-## \[紅毛番話\]
-Composition: ?a1837 \
-Ed. pr.: 2005
+## \[紅毛番話]
+Composition: ?a1837
 
-「內田發現的抄本《紅毛番話》——解題與譯解」
+「[內田發現的抄本《紅毛番話》——解題與譯解](https://www2.kansai-u.ac.jp/shkky/wakumon/no-10/wakumon10_15_Zhouzhenhe.pdf)」
 
-> ed. pr.
+> ed. pr.: 2005
 
 ## 湖海樓叢書
 
