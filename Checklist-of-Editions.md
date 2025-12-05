@@ -109,6 +109,15 @@ Translation: c492
 
 See「原文本《百喻經》成書時代以及傳譯諸況略考」.
 
+## 稗海
+1st edn: 萬曆壬寅秋桂月, ie 1602
+
+https://www.digital.archives.go.jp/file/1084373.html
+
+> 370-0044 林羅山舊藏半埜堂萬曆刻本
+
+See further「商濬《稗海》研究」.
+
 ## 寶顏堂秘笈
 
 https://listview.lib.harvard.edu/lists/drs-53344703  
