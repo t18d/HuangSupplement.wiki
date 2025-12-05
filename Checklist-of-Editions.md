@@ -83,11 +83,26 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=48bb6463fdf8c77c4c8b
 See「《白氏六帖》及其續書研究」.
 
 ## 百尺梧桐閣集
-### 遺稿詩十卷
+遺稿詩十卷:
 
 https://commons.m.wikimedia.org/w/index.php?title=File%3AHarvard_drs_51814296_%E7%99%BE%E5%B0%BA%E6%A2%A7%E6%A1%90%E9%96%A3%E9%9B%86_v.8_%E9%81%BA%E7%A8%BF.pdf
 
 > T5463/3140 康熙乙未汪荃費錫璜續刊本: c1715 (a1688)
+
+## 百川學海
+Preface: 1273
+
+See「左圭《百川學海》版本流傳考」.
+
+https://annas-archive.org/md5/eba1c05ef57b87164c5d55b990156051
+
+> 陶湘舊藏宋刋本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999022698
+
+> 華珵弘治十四年本: c1501
+
+See now「左圭『百川学海』の諸版本について」.
 
 ## 百喻經
 Translation: c492
