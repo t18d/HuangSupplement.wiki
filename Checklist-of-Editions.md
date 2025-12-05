@@ -2196,6 +2196,15 @@ https://www.shidianguji.com/book/SBCK424
 
 See「《唐律疏議》演變史略」「關於《唐律疏議》的幾個問題」&「《唐律疏議》得名考」.
 
+## 唐詩紀事
+1st edn: c1224
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412000000922
+
+> A00771 嘉靖乙巳錢塘洪楩刋本: c1545
+
+See「『唐詩紀事』校箋前言」.
+
 ## 唐月令
 Text: 開元二十七年三月, ie 739 \
 Commentary: 天寶元年十月三日後二年二月四日前, ie 742-11-4 ~ 743-3-4
