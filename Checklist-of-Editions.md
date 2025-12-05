@@ -825,6 +825,13 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 See further「《海錄》作者、版本、內容新論」.
 
+## 海上塵天影
+Foreword: 光緒丙申荷生日, ie 1896
+
+https://annas-archive.org/md5/e79b49cfed6dbef18611d4d4b333d3fb
+
+> 光緒三十年石印本: c1904
+
 ## _Hand Book of New Terms and Newspaper Chinese_
 By Mateer
 
