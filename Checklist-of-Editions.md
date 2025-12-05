@@ -44,15 +44,13 @@ https://bipadi.ub.edu/digital/collection/manuscrits/id/29704
 See _The Language of the Sangleys: A Chinese Vernacular in Missionary Sources of the Seventeenth Century_.
 
 ## 八旗通志
-### 八旗通志初集
+八旗通志初集:
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=14&showType=1&indexName=data_442&fid=008044354-0
 
 > 1st edn, c1739
 
-### 欽定八旗通志
-
-_Ssu k’u_ edn: c1806
+欽定八旗通志: q.v. [四庫全書](#四庫全書)
 
 See「兩部《八旗通志》比較研究」.
 
@@ -1546,8 +1544,7 @@ See [宋刊本《廬陵歐陽先生文集》考論](http://www.cl.ntu.edu.tw/upl
 ## 彭公案
 鼓詞: 清蒙古車王府藏曲本
 
-### 一百回
-Editio princeps: 光緒十八年立本堂刋本
+100-_hui_ edn: 光緒十八年立本堂刋本
 
 https://commons.m.wikimedia.org/wiki/Category:%E7%B9%AA%E5%9C%96%E5%BD%AD%E5%85%AC%E6%A1%88
 
@@ -1555,7 +1552,7 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%B9%AA%E5%9C%96%E5%BD%AD%E5%85%
 
 Not to be confused with [the 1995 rewriting](https://annas-archive.org/md5/e021dc286b15f22f872b3909344ead97), which has 225 chapters instead of the original’s 100.
 
-### 三百四十一回
+341-_hui_ edn:
 
 https://commons.m.wikimedia.org/wiki/File:NLC511-023031404011600-31399_%E5%BD%AD%E5%85%AC%E6%A1%88_2.pdf  
 https://commons.m.wikimedia.org/wiki/File:NLC511-023031404020152-13614_%E5%BD%AD%E5%85%AC%E6%A1%88_3.pdf  
@@ -1571,7 +1568,7 @@ Publication: 1851
 https://catalogue.nla.gov.au/catalog/1873768
 
 ## 平播全書
-Preface dated 萬曆辛丑孟秋, ie 1601
+Preface: 萬曆辛丑孟秋, ie 1601
 
 https://commons.m.wikimedia.org/w/index.php?title=File:NCL-02251_1_%E5%B9%B3%E6%92%AD%E5%85%A8%E6%9B%B8.pdf  
 https://commons.m.wikimedia.org/wiki/File:NCL-02251_2_%E5%B9%B3%E6%92%AD%E5%85%A8%E6%9B%B8.pdf
@@ -1596,7 +1593,7 @@ Publication: 主後一九一九年九月
 https://commons.m.wikimedia.org/wiki/File:NLC416-07jh011928-5715_%E7%A5%88%E7%A6%B1%E7%99%BC%E5%BE%AE%E7%B8%BD%E8%AB%96.pdf
 
 ## 齊東野語
-2nd preface dated 至元辛卯孟春, ie 1291
+2nd preface: 至元辛卯孟春, ie 1291
 
 https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/ovk7twkfkfpjv49a
 
