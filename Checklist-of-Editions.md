@@ -478,6 +478,19 @@ See ‘The Manila Incunabula and Early Hokkien Studies’ (part [1](https://www1
 
 https://commons.wikimedia.org/wiki/Category:%E6%9D%B1%E6%96%B9%E9%9B%9C%E8%AA%8C
 
+## 東坡先生志林
+1-_chüan_ edn: q.v. [百川學海](#百川學海)
+
+5-_chüan_ edn:
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999023618
+
+> 14045 萬曆乙未刋本: c1595
+
+12-_chüan_ edn: q.v. [稗海](#稗海)
+
+See now「從手稿到書籍——由《東坡外集》看《東坡志林》成書源流」.
+
 ## 東塾集
 梁–陳刋本：光緒十二年, ie c1886  
 菊坡精舍刋本：光緒十八年, ie c1892
