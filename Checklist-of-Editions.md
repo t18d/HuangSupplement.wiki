@@ -2489,7 +2489,15 @@ See「王錫祺《小方壺齋輿地叢鈔》編輯出版理念述論」.
 ## 小五義
 http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=data_466&fid=D8690500
 
-> D8690500 光緒十六年北京文光樓刊本: c1890
+> 光緒庚寅仲夏北京文光樓刊本: 1890
+
+續小五義:
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=54&showType=1&indexName=data_466&fid=D8690700
+
+> 光緒十八年二月文光樓刊本: 1892
+
+See further「正續《小五義》作者考論」.
 
 ## 新潮
 Publication: 1919–22
