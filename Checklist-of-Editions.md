@@ -2650,6 +2650,17 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See further「國家珍貴古籍潘景鄭跋本《野客叢書》」.
 
+## 野叟曝言
+Composition: a1773
+
+See「從餘波匯成汪洋──《野叟曝言》的流傳與改編」.
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=GBZX0301012785
+
+> 光緒辛巳冬月毘陵彚珍樓木活字刻本: c1881
+
+See further「新發現《野叟曝言》同治抄本考述」.
+
 ## 一層樓
 Composition: c1865  
 Editio princeps: 1938  
