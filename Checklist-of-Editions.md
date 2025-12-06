@@ -1524,6 +1524,10 @@ https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ
 ## 南河成案續編
 Cut-off: 道光十三年
 
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001075640
+
+> 地724/84-2 清刻本
+
 ## 孽海花
 初集二集: 光緒三十一年小説林社本, ie c1905
 
