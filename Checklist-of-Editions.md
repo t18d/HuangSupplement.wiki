@@ -476,6 +476,15 @@ See ‘The Manila Incunabula and Early Hokkien Studies’ (part [1](https://www1
 
 https://commons.wikimedia.org/wiki/Category:%E6%9D%B1%E6%96%B9%E9%9B%9C%E8%AA%8C
 
+## 東華錄
+王錄:
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=GBZX0301015778
+
+> 王氏原刻本: a1884
+
+See「王先謙《東華錄》版本考述」in『清學觀瀾』.
+
 ## 東坡先生志林
 1-_chüan_ edn: q.v. [百川學海](#百川學海)
 
