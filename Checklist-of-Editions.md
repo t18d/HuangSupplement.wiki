@@ -1521,6 +1521,9 @@ Publication: 1913
 
 https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ
 
+## 南河成案續編
+Cut-off: 道光十三年
+
 ## 孽海花
 初集二集: 光緒三十一年小説林社本, ie c1905
 
