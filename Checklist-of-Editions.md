@@ -3170,22 +3170,20 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「《中興禮書》及《續編》版本考述」.
 
-## 中學生理教科書
-Published in Tokyo, distributed in Shanghai
-
-光緒二十八年八月十日發行, ie 1902-9-11
-
-## 中學生理衛生教科書
-
-https://commons.m.wikimedia.org/w/index.php?title=File:NLC416-08jh011517-97617_%E4%B8%AD%E5%AD%B8%E7%94%9F%E7%90%86%E8%A1%9B%E7%94%9F%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=141
-
-> 光緒三十二年八月初版, ie 1906
-
 ## 周禮訂義
 Composition: a1237 \
 1st edn: a1242
 
 See『「周禮訂義」研究』.
+
+## 周易口義
+Transcript: a1056
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412000002473
+
+> A01881 康熙二十六年孟春序刋本: 1687
+
+See「胡瑗《周易口義》研究」.
 
 ## 諸病源候總論
 Composition: ‘隋大業六年⋯奉勑撰’, ie c610
