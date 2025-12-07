@@ -2336,6 +2336,16 @@ Publication: 1904–?1928
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
 
+## 童溪易傳
+六十四卦經傳: c1178 \
+Full edn: c1186
+
+https://annas-archive.org/md5/e738e07ac9a62681a0eb75032d55c9cb
+
+> 9582 開禧元年建安劉日新宅三桂堂刻本
+
+See「《童溪易傳》相關問題論析」.
+
 ## 童幼教育
 Preface: 1632
 
