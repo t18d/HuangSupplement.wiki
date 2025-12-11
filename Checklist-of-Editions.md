@@ -2502,6 +2502,10 @@ https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
 
 > 1st edn, 1978
 
+## 湘學報
+1–20: 湘學新報 \
+21–45: 湘學報
+
 ## 小方壺齋輿地叢鈔
 
 https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0019416_%E5%B0%8F%E6%96%B9%E5%A3%BA%E9%BD%8B%E8%BC%BF%E5%9C%B0%E5%8F%A2%E9%88%94%E5%8D%81%E4%BA%8C%E5%B8%99_%E6%B8%85%E7%8E%8B%E9%8C%AB%E7%A5%BA%E7%B7%A8_%E6%B8%85%E5%85%89%E7%B7%92%E9%89%9B%E5%8D%B0%E6%9C%AC.pdf
