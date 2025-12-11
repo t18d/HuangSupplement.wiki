@@ -1523,12 +1523,14 @@ Translation: 義熙十四年二月, ie 418
 
 See「摩訶僧祇律私記」in xl.
 
-## _New terms for new ideas: A study of the Chinese newspaper_
-By Mateer
+## 穆勒名學
+部甲: 1902
 
-Publication: 1913
+https://commons.wikimedia.org/w/index.php?title=File:NCPSSD-71014749_%E7%A9%86%E5%8B%92%E5%90%8D%E5%AD%B8_%E7%AC%AC%E4%B8%80%E5%86%8C.pdf&page=4
 
-https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ
+> 子816/1080 光緒乙巳冬金粟齋鉛印本: c1905
+
+See「金粟齋譯書處與《穆勒名學》的譯刊」.
 
 ## 南河成案續編
 Cut-off: 道光十三年
@@ -1536,6 +1538,12 @@ Cut-off: 道光十三年
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001075640
 
 > 地724/84-2 清刻本
+
+## _New terms for new ideas: A study of the Chinese newspaper_
+Author: Mateer \
+Publication: 1913
+
+https://www.google.com/books/edition/New_Terms_for_New_Ideas/oUVCAQAAMAAJ
 
 ## 孽海花
 初集二集: 光緒三十一年小説林社本, ie c1905
