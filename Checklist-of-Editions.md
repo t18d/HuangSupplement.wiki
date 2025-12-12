@@ -3149,8 +3149,7 @@ Foreword: 光緒弍拾壹年孟冬, ie 1895
 https://catalog.hathitrust.org/Record/008420253
 
 ## 中外新報
-### 寧波
-1854–58: Macgowan
+寧波: 1854–58
 
 https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111860_%E4%B8%AD%E5%A4%96%E6%96%B0%E5%A0%B1_v.1_no.2.pdf \
 https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111873_%E4%B8%AD%E5%A4%96%E6%96%B0%E5%A0%B1_v.1_no.4.pdf \
@@ -3164,14 +3163,18 @@ https://da.dl.itc.u-tokyo.ac.jp/portal/en/assets/623fad25-2482-5d73-4db6-7ee8b0c
 
 See「寧波最早的近代中文報刊《中外新報》（1854-1861）原件及其日本版之考究」.
 
-### 香港
-1864–
+香港: 1864–
 
 https://commons.m.wikimedia.org/wiki/File:Harvard_drs_433111852_%E9%A6%99%E6%B8%AF%E4%B8%AD%E5%A4%96%E6%96%B0%E5%A0%B1.pdf
 
 > 庚午年二月十六日, ie 1870-3-17
 
 See「[伍廷芳兄弟與《香港中外新報》的關係](https://m.mp.oeeee.com/a/BAAFRD000020230225767805.html)」.
+
+## 中西兵略指掌
+3rd foreword: 光緒丁酉八月, ie 1897
+
+http://124.134.220.209:8100/index.php?ac=detail&id=3405248
 
 ## 中興禮書+續編
 Compilation: 1184/1202
