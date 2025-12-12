@@ -2188,11 +2188,14 @@ https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=043754
 > 558･6 南宋前期刊: ?c1147
 
 ## 泰西水法
-1st & 3rd forewords: 萬曆壬子夏, ie 1612
+Authors: de Ursis & 徐光啓 \
+1st/3rd forewords & preface: 萬曆壬子夏, ie 1612
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999023359
 
 > 13813 萬曆壬子刋本
+
+See further「耶穌會士熊三拔及其中文著述研究」.
 
 ## 泰西學案
 Preface dated 陽曆八月 & signed in Tokyo  
