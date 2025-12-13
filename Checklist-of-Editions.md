@@ -1571,6 +1571,12 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=ee9470db0d8748e89613
 
 See [宋刊本《廬陵歐陽先生文集》考論](http://www.cl.ntu.edu.tw/uploads/root/%E4%B8%AD%E5%9C%8B%E6%96%87%E5%AD%B8%E7%A0%94%E7%A9%B6/52-2.pdf) & [歐陽脩文集宋代版本研究](https://ndltd.ncl.edu.tw/cgi-bin/gs32/gsweb.cgi/login?o=dnclcdr&s=id=%22110NTU05045004%22.&searchmode=basic).
 
+## 滂喜齋叢書
+Alias: 八囍齋 \
+Publication: 1867–84
+
+See「潘祖蔭《滂喜齋叢書》《功順堂叢書》等編刻考」.
+
 ## 彭公案
 鼓詞: 清蒙古車王府藏曲本
 
