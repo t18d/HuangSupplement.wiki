@@ -28,7 +28,7 @@ Use a table such as the one in Fang and Fang (2013) to convert years from the Ch
 3. e 0306 0307
 4. Convert as Hex/UTF-32
 
-## early Japanese lexicography
+## Japanese lexicography, early
 
 [_Genkai_](https://catalog.hathitrust.org/Record/008399961) | [Web _Genkai_](https://www.babelbible.net/genkai/genkai.cgi?mode=help&no=1)
 
@@ -44,12 +44,16 @@ If a word is first attested in a later edition of a dictionary, try and trace it
 
 Use [Uchida (2013)](http://hdl.handle.net/10112/7597) as a guide.
 
-## joint authors
+## joint authorship
 
 Use an en-dash between names of joint authors:
 ```
 …,汪榮寶–葉瀾『新爾雅·釋法』33,
 ```
+
+## numerals
+
+[On the “Hangzhou-style” Numerals in ISO/IEC 10646-1](https://unicode.org/L2/L2000/Hangzhou.pdf)
 
 ## periodicals
 
@@ -83,7 +87,7 @@ For Unicode lookalikes, use Latin punctuation in mixed contexts but [CJK punctua
 
 Use corner brackets instead of italics to cite Chinese titles.
 
-## transcribing typography
+## typography, transcribing
 
 Scan:
 
