@@ -1139,6 +1139,12 @@ Publication: 1924
 
 https://www.google.com/books/edition/%E6%A0%A1%E6%94%B9%E5%9C%8B%E9%9F%B3%E5%AD%97%E5%85%B8/p2Y-AQAAIAAJ
 
+## 敎育叢書
+
+https://www.google.com/books/edition/%E6%95%8E%E8%82%B2%E5%8F%A2%E6%9B%B8/8rrhNWLHaQUC
+
+> 二集: 1902
+
 ## 戒庵老人漫筆
 正文：preface dated 萬曆二十五年仲秋乙酉日, ie 1597-10-7 \
 小字：順治五年（1648）
