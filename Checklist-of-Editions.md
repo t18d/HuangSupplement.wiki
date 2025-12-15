@@ -2782,7 +2782,12 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=9
 > searchable by lemma
 
 ## 英華大辭典
-By 顏惠慶
+Alias: _An English and Chinese Standard Dictionary_
+
+A–L: https://www.google.com/books/edition/An_English_and_Chinese_Standard_Dictiona/2WM-AQAAIAAJ \
+M–Z: https://www.google.com/books/edition/An_English_and_Chinese_standard_dictiona/omY-AQAAIAAJ
+
+or
 
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
