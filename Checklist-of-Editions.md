@@ -2390,6 +2390,18 @@ Publication: 1868–1907
 
 https://commons.wikimedia.org/wiki/Category:%E8%90%AC%E5%9C%8B%E5%85%AC%E5%A0%B1
 
+## 萬國公法
+Translator: WAP Martin \
+進呈本: 1864 \
+Cutting: 同治三年孟冬月, ie 1864 \
+Tung’s foreword: 〃 〃 〃 〃 十有二月下浣, ie 1865
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999009262
+
+> 04013 亰都崇實館刋本: 1865
+
+See「《萬國公法》版本考述——兼談清末漢籍的東傳與回流」.
+
 ## 萬國史記
 1st China edn: 1880
 
