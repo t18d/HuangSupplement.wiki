@@ -1679,11 +1679,21 @@ https://taiwanebook.ncl.edu.tw/pdfjs/web/viewer.html?file=/ebkFiles/NTUL-9900013
 > 民國六年十一月初版, ie 1917
 
 ## 清六通
-ie 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志
-
+Alias: 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志 \
 Composition: c1789
 
 See「中國史學史資料辨析五則」114.
+
+## 清實錄
+聖祖仁皇帝實錄: 雍正九年十二月二十日, ie 1732
+
+See『清實錄研究』.
+
+https://hanchi.ihp.sinica.edu.tw/mql/login.html
+
+> 中華書局影印本
+
+See「影印出版《清實錄》的底本選擇」.
 
 ## 清議報
 
