@@ -1502,6 +1502,11 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253AHarvard_drs_428495829
 
 See, most recently,「《毛詩草木鳥獸蟲魚疏》創作年代考」.
 
+## 眉語
+Publication: 1914-11 ~ 1916-5
+
+See「民初小說期刊《眉語》刊行情況考述」.
+
 ## 秘書省續編到四庫闕書目
 Rev. edn: a1162
 
