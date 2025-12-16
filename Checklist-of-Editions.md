@@ -1226,23 +1226,6 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253ANLC416-06jh008483-168
 
 > 經訓堂叢書乾隆四十九年刋, ie c1784
 
-## 京話指南
-aka _Cours éclectique, graduel et pratique de langue chinoise parleé_
-
-By Camille Imbault-Huart
-
-https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/-XegQn2VMwwC
-
-> i: 1887
-
-https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/UwuLlgKmVLMC
-
-> ii: 1888
-
-https://www.google.com/books/edition/Cours_%C3%A9clectique_graduel_et_pratique_de/9WzFbaATfcAC
-
-> iii: 1889
-
 ## 經義考
 Composition: c1699
 
@@ -1265,8 +1248,7 @@ https://commons.m.wikimedia.org/wiki/Category:Scans_from_the_Seikado_Bunko_Libra
 > Seikado’s 220+ deletion requests were discussed at https://commons.m.wikimedia.org/wiki/Commons:Village_pump/Copyright/Archive/2023/03#Scans_of_ancient_books.
 
 ## 九經三傳沿革例
-By 岳浚
-
+Author: 岳浚 \
 Composition: a1753
 
 See further「北京大學圖書館藏影鈔本《相臺岳氏刊正九經三傳沿革例》發微」.
@@ -1285,6 +1267,11 @@ See further「《九尾狐》研究」.
 
 ## 九雲夢
 古本小說集成：嘉慶八年高麗刋本, ie c1803
+
+## 救世主耶穌基督行論之要畧傳
+Cutting: 道光甲午年夏, ie 1834
+
+https://www.google.com/books/edition/%E6%95%91%E4%B8%96%E4%B8%BB%E8%80%B6%E7%A9%8C%E5%9F%BA%E7%9D%A3%E8%A1%8C%E8%AB%96%E4%B9%8B%E8%A6%81%E7%95%A7%E5%82%B3/B_UraWMGW_YC
 
 ## 郡齋讀書志
 四卷本: a1162 \
