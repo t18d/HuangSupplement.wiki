@@ -22,6 +22,7 @@
 
 ## Lexicology 
 
+- [The Semantics of Era Names](https://github.com/t18d/HuangSupplement/wiki/The-Semantics-of-Era-Names)
 - [Ghost Definitions](https://github.com/t18d/HuangSupplement/wiki/Ghost-Definitions)
 - [Dissertations in Historical Lexicology](https://github.com/t18d/HuangSupplement/wiki/Dissertations-in-Historical-Lexicology)
 
