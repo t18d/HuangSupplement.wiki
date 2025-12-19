@@ -1521,6 +1521,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See further「《秘書省續編到四庫闕書目》《直齋書録解題》版本考述」.
 
+## 民報
+Publication: 1905–10
+
+https://archive.org/search?query=subject%3A%22Min+Pao%22&sort=title
+
 ## 摩訶僧祇律
 Translation: 義熙十四年二月, ie 418
 
