@@ -810,7 +810,7 @@ In a letter dated 1843-3-20, Wei wrote: ‘托空言以徵往事，遂成聖武�
 
 > 十五卷本 (lost): 1843
 
-https://www.shuge.org/meet/topic/19484/#:~:text=19203
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999032149
 
 > 19203 道光二十四年五十卷本：c1844
 
@@ -818,11 +818,11 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=2973f0969ecd46a68de8
 
 > 22044 道光二十四年五十卷本：c1844
 
-https://www.shuge.org/meet/topic/19484/#:~:text=六十卷
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001063006
 
 > 地900/875.3 道光二十九年六十卷本：c1849
 
-https://www.shuge.org/meet/topic/19484/#:~:text=一百卷
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001063009
 
 > 地900/875.5 咸豐二年一百卷本：c1852
 
