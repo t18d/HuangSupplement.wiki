@@ -78,7 +78,7 @@ Make sure you don’t [reinvent the wheel](https://t18d.github.io/HuangSupplemen
 
 - Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250)
 
-- Chang, 中國古代紀時考 or 古代紀時考述
+- Chang, 古代紀時考述 or 中國古代紀時考
 
 &nbsp;  
 † These _supplement_ the grammars by Chou, Yang–He and Pulleyblank.
