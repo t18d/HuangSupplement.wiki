@@ -74,9 +74,11 @@ Unsigned item:
 
 Make sure you don’t [reinvent the wheel](https://t18d.github.io/HuangSupplement/pitfalls/#reinventing-the-wheel):
 
-- [Basic references for pre-Han and Han Chinese](https://github.com/t18d/HuangSupplement/blob/main/assets/Basic%20references%20for%20pre-Han%20and%20Han%20Chinese.pdf)† (props Derek Herforth)
+- Herforth, [Basic references for pre-Han and Han Chinese](https://github.com/t18d/HuangSupplement/blob/main/assets/Basic%20references%20for%20pre-Han%20and%20Han%20Chinese.pdf)†
 
 - Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250)
+
+- Chang, 中國古代紀時考 or 古代紀時考述
 
 &nbsp;  
 † These _supplement_ the grammars by Chou, Yang–He and Pulleyblank.
