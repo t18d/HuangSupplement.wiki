@@ -621,6 +621,12 @@ Publication: 1911–7
 
 See「『婦女時報』研究」.
 
+## 婦女雜誌
+
+https://commons.wikimedia.org/wiki/Category:%E5%A9%A6%E5%A5%B3%E9%9B%9C%E8%AA%8C
+
+> 1915–25
+
 ## 格致草
 1st edn: 1635–40s \
 Rev. edn: 1648
