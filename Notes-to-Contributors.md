@@ -2,7 +2,7 @@
 
 &nbsp;  
 &nbsp;  
-You are encouraged to start by picking an [open issue](https://github.com/t18d/HuangSupplement/issues) and request that it be assigned to you, or try your hand at one of the [draft entries](https://github.com/t18d/HuangSupplement/blob/main/wip.csv).
+You are encouraged to start by picking an [open issue](https://github.com/t18d/HuangSupplement/issues) and request that it be assigned to you, or try your hand at one of the [draft entries](https://github.com/t18d/HuangSupplement/blob/main/scratch/wip.csv).
 
 For things not covered here or in Conventions, follow the _New Hart’s Rules_.
 
@@ -15,6 +15,8 @@ Use a table such as the one in Fang and Fang (2013) to convert years from the Ch
 
 ### day to day
 - [兩千年中西曆轉換](https://sinocal.sinica.edu.tw/) 
+
+See further Chang,「古代紀時考述」.
 
 ## diacritics
 
@@ -77,8 +79,6 @@ Make sure you don’t [reinvent the wheel](https://t18d.github.io/HuangSupplemen
 - Herforth, [Basic references for pre-Han and Han Chinese](https://github.com/t18d/HuangSupplement/blob/main/assets/Basic%20references%20for%20pre-Han%20and%20Han%20Chinese.pdf)†
 
 - Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250)
-
-- Chang, 古代紀時考述 or 中國古代紀時考
 
 &nbsp;  
 † These _supplement_ the grammars by Chou, Yang–He and Pulleyblank.
