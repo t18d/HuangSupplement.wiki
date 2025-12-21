@@ -769,6 +769,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「《國朝文類》元明刻本新探」&「《國朝文類》元刊小字本探微」.
 
+## 國風報
+Publication: 1910–1
+
+See further「梁啓超與《國風報》」.
+
 ## 國榷
 Composition: a1658 \
 Editio princeps: 1958
