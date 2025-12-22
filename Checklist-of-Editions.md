@@ -726,6 +726,15 @@ See further「呂南公研究」.
 成書：1007  
 定名『大宋重修廣韻』：1008
 
+## 圭齋文集
+Composition: 1314–57
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999014115
+
+> 07730 成化七年八月跋刋本二印本: 1471
+
+See「歐陽玄《圭齋文集》版本考」.
+
 ## 癸辛雜識
 Composition: c1281–c1298
 
