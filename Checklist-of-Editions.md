@@ -1902,9 +1902,16 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 ## 神相全編
 Pseudepigrapha: Ming
 
-## 聖經直解
-By Manuel Dias Jr.
+## 聖經約錄
+Author: Ricci \
+Publication: 1605
 
+https://annas-archive.org/md5/55fc37dbf7cae5f62176145d8b66fc21
+
+> normalised
+
+## 聖經直解
+Author: Manuel Dias Jr. \
 Composition: 崇禎丙子孟夏望日, ie 1636-5-19
 
 https://archive.org/details/JapSin-1-70/page/n743/mode/2up
