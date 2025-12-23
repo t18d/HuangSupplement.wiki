@@ -722,6 +722,19 @@ https://commons.m.wikimedia.org/w/index.php?title=File:%E6%96%87%E6%B7%B5%E9%96%
 
 See further「呂南公研究」.
 
+## 廣陽雜記
+Composition: a1695
+
+https://annas-archive.org/md5/5b1065ba635b6e497cdf9df3de18c170
+
+> GJ/EB/119394 周星詒同治乙丑二月鈔本: 1865
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=54b79607f58c18983e91528ab13dccb9fDczNzI20.H0j7VKkdKsuY4TAmpMK9WxtMJGnZxVJUXF2i3KSabFU_&page=111&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 07510 德清戴氏長留閣鈔本: 1868
+
+See「劉獻廷《廣陽雜記》抄刻本研究」.
+
 ## 廣韻
 成書：1007  
 定名『大宋重修廣韻』：1008
