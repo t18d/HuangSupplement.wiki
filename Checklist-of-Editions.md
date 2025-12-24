@@ -1479,6 +1479,16 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「《柳河東集》在宋代的編集與刊刻」.
 
+## 六合叢談
+Alias: ~~Universal Miscellany~~ Shanghai Serial
+
+See「[《六合丛谈》之缘起](http://www2.kansai-u.ac.jp/shkky/wakumon/no-08/wakumon8_9_han%20qi.pdf)」.
+
+1/1–13: 1857 \
+2/1–2: 1858
+
+https://annas-archive.org/md5/3407f789f63c42bddbe1c3b2bfdb1543
+
 ## 龍龕手鏡
 Preface: 統和十五年七月一日, ie 997-8-6 \
 Phonology: mixed
