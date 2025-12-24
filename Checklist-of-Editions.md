@@ -1899,6 +1899,11 @@ https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%
 
 > 1st edn, 1902 (Ku Hung-ming’s preface)
 
+## 少年世界
+Publication: 1920 (12 issues + 1)
+
+See「《少年世界》的社會調查述論」.
+
 ## 神相全編
 Pseudepigrapha: Ming
 
