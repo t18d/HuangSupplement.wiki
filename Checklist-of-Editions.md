@@ -1564,6 +1564,17 @@ Translation: 義熙十四年二月, ie 418
 
 See「摩訶僧祇律私記」in xl.
 
+## 牡丹亭
+Composition: 萬曆戊戌秋, ie 1598
+
+See now「《牡丹亭》不可能成書於萬曆十六年」.
+
+https://commons.wikimedia.org/wiki/File:NCL-15096_%E7%89%A1%E4%B8%B9%E4%BA%AD%E9%82%84%E9%AD%82%E8%A8%98.pdf
+
+> 15096 萬曆丁巳夏石林居士序刋本: 1617
+
+See further「《牡丹亭》傳奇現存明清版本敘錄」.
+
 ## 穆勒名學
 部甲: 1902
 
