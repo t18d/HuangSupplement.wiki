@@ -2667,6 +2667,11 @@ https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%
 
 > for dates, see [NDL](https://ndlsearch.ndl.go.jp/books/R100000002-Ia0000053545)
 
+## 新青年
+Publication: 1915–26 (monthly/quarterly/randomly)
+
+See「《新青年》雜誌編輯出版史實考略」.
+
 ## 新文化辭書
 1st edn: 民國十二年十月, ie 1923  
 2nd edn: 民國十三年三月, ie 1924
