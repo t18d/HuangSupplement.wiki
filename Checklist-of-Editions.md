@@ -1090,6 +1090,9 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「陳揆藏書研究」.
 
+## 集成報
+Extant issues: 1897–8
+
 ## 吉林通志
 1st edn: memorial dated 光緒二十六年五月十九日, ie 1900
 
