@@ -274,6 +274,12 @@ https://www.google.com/books/edition/Choix_de_documents_lettres_officielles_p/-u
 
 > 4th edn, 1906
 
+## 重訂法國志略
+
+https://www.google.com/books/edition/%E9%87%8D%E8%A8%82%E6%B3%95%E5%9C%8B%E5%BF%97%E7%95%A5/vNYeAQAAMAAJ?hl=en
+
+> 光緒己丑弢園老民校刋本: c1889
+
 ## 重訂直音篇
 Preface dated 成化十三年臘月, ie 1478
 
