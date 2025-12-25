@@ -2925,13 +2925,6 @@ https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C
 
 > R–Z: 1869
 
-## 英吉利文話之凡例
-By Morrison
-
-Publication: 1823
-
-https://commons.m.wikimedia.org/w/index.php?title=File:NDL2558134_%E8%8B%B1%E5%90%89%E5%88%A9%E6%96%87%E8%A9%B1%E4%B9%8B%E5%87%A1%E4%BE%8B_2%E5%B7%BB.(1).pdf
-
 ## 英文書翰鑰
 Preface: July 1910
 
@@ -2992,6 +2985,15 @@ https://books.google.com/books?id=ookyAQAAMAAJ&newbks=1&newbks_redir=0&printsec=
 > 2/4–6 (1914)
 
 See「《庸言》雜誌研究」.
+
+## 遊歷美利加圖經
+Title page: 光緒十五年冬, ie c1889
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001071936
+
+> 地987/895
+
+See further「傅雲龍遊歷美洲圖經研究」.
 
 ## 遊仙窟
 Composition: a730
