@@ -954,7 +954,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072068
 
-> 八述奇
+> 地980/917-8 八述奇: 1906 (preface)/c1909 (title page)
 
 ## 河洛真數
 Pseudepigrapha (T’ung 177)
