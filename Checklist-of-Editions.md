@@ -1550,6 +1550,18 @@ Publication: 1885
 
 https://www.google.com/books/edition/Manuel_de_la_langue_chinoise_parl%C3%A9e_a_l/WHYuAAAAYAAJ
 
+## 馬氏文通
+Authors: 馬建忠&馬相伯
+
+See「『馬氏文通』的作者談」.
+
+i–vi: 1898 \
+vii–x: 1900
+
+See「『馬氏文通』出版年代考」.
+
+https://catalog.hathitrust.org/Record/002323273
+
 ## 毛詩草木鳥獸蟲魚疏
 Composition: Six Dynasties
 
