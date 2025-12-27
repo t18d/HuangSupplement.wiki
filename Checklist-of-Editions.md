@@ -2794,6 +2794,17 @@ https://archive.org/search?query=subject%253A%2522%E5%BE%AA%E7%92%B0%E6%97%A5%E5
 
 > 1874, 1880–6
 
+## 顔氏家訓
+Composition: a591
+
+See『顏之推研究·顏之推年譜』.
+
+https://annas-archive.org/md5/9fcba86af752d7cbb829d05ea5faf75a
+
+> 754329–31 元廉臺田家覆宋刋本: a1368
+
+See further『顏之推及其家訓之研究』.
+
 ## 弇山堂別集
 1st edn: c1590
 
