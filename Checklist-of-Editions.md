@@ -1082,6 +1082,8 @@ See「《黃氏日抄》九十七卷本出版過宋紹定二年本嗎」.
 
 https://arsi.jesuits.global/en/digital-arsi/chinese-books/
 
+See further _Chinese Books and Documents in the Jesuit Archives in Rome, 14th-20th Centuries: A Descriptive Catalogue_.
+
 ## 稽瑞樓書目
 Composition: a1825 \
 1st edn: 1877
@@ -2418,6 +2420,18 @@ https://annas-archive.org/md5/c02e7c77a9daaaf6ef0c13de3e2f96ab
 See [Dudink (2002)](https://lirias.kuleuven.be/retrieve/459198).
 
 > p. 41, top of the page; add to 7449 “(Shengjing yuelu)” and after 7375 replace “(Shengjing yuelu)” with “(no title)” (id.)
+
+## 天主聖教啓蒙
+Composition: ‘Hie catechismus non cum Imaginibus Passionis Dominicae fuit impressus jam ante annum 1600’, ie a1600 \
+Publication: ?1619
+
+See _Chinese Books and Documents in the Jesuit Archives in Rome, 14th–20th Centuries: A Descriptive Catalogue_.
+
+https://archive.org/details/tianzhushengjiao00roch
+
+https://annas-archive.org/md5/18c4d8c78c55639efaedee9b9cfa49ec
+
+> Borgia Cinese 336.5
 
 ## 天主實錄
 By Ruggieri
