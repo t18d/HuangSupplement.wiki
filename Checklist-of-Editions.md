@@ -3349,6 +3349,11 @@ See「[伍廷芳兄弟與《香港中外新報》的關係](https://m.mp.oeeee.c
 
 http://124.134.220.209:8100/index.php?ac=detail&id=3405248
 
+## 中西聞見錄
+Publication: 1872–5
+
+https://commons.wikimedia.org/wiki/Category:%E4%B8%AD%E8%A5%BF%E8%81%9E%E8%A6%8B%E9%8C%84
+
 ## 中興禮書+續編
 Compilation: 1184/1202
 
