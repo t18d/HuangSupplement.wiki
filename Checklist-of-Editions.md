@@ -639,6 +639,13 @@ Rev. edn: 1648
 
 See「明末熊明遇《格致草》内容探析」.
 
+## 格致彙編
+Publication: 1876–92
+
+https://commons.wikimedia.org/wiki/Category:%E6%A0%BC%E8%87%B4%E5%BD%99%E7%B7%A8
+
+See further「《格致匯編》創刊和停刊的緣由」.
+
 ## _A Grammar of the Chinese Colloquial Language_
 … _Commonly Called the Mandarin Dialect_
 
@@ -2000,7 +2007,7 @@ https://commons.wikimedia.org/w/index.php?title=File%253ANLC511-027031202010729-
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%99%82%E5%8B%99%E5%A0%B1
 
-> 1896–8
+> 1896–8 (wrong title pages)
 
 ## 時務通攷
 Publication: 光緒二十三年, ie c1897 \
