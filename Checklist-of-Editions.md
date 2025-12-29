@@ -2408,6 +2408,16 @@ Composition: 甲辰正月, ie 1724
 
 See「『天方至聖實錄』概述」.
 
+## 天演論
+MS: ?1895 \
+Publication: 1898
+
+https://annas-archive.org/md5/b0cbd44a0fc6ac2d61c9aaa9973e1ff2
+
+> synoptic edn
+
+See further「1895—1898年嚴復思想的演進——基於《天演論》版本差異的考察」.
+
 ## 天主降生言行紀略
 Cutting: 崇禎八祀乙亥孟秋, ie 1635
 
