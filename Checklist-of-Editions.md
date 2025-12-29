@@ -2633,6 +2633,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=
 
 See further『《歐洲史略》《西學略述》校注』.
 
+## 西學原始考
+Afterword: 光緒庚寅閏花朝, ie 1890
+
+https://commons.wikimedia.org/w/index.php?title=File:NCPSSD-71020920_%E8%A5%BF%E5%AD%B8%E8%BC%AF%E5%AD%98%EF%BC%88%E5%85%AD%E7%A8%AE%EF%BC%89_%E7%AC%AC%E4%BA%8C%E5%86%8C.pdf&page=3
+
 ## 西洋新法曆書
 Completion: 順治二年十一月十九日, ie 1646 \
 Ssu-k’u: 新法算書
