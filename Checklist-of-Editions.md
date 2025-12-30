@@ -741,6 +741,21 @@ https://commons.m.wikimedia.org/w/index.php?title=File:%E6%96%87%E6%B7%B5%E9%96%
 
 See further「呂南公研究」.
 
+## 廣東新語
+MS: a1687
+
+See「《廣東新語》成書時間考辨」.
+
+https://gzdd.gzlib.org.cn/website/gzddDatabase/articleDetails?id=GZDD023409001&filename=GZDD023409001
+
+> 康熙庚辰春序木天閣刻本: 1700
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=002329361
+
+> 康熙間水天閣刻本
+
+See further「《廣東新語》水天閣本考」.
+
 ## 廣陽雜記
 Composition: a1695
 
