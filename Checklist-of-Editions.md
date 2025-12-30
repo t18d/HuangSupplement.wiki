@@ -3037,6 +3037,12 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「明代馬歡《瀛涯勝覽》版本考」.
 
+## 飲冰室文集
+
+https://commons.wikimedia.org/wiki/Category:%E9%A3%B2%E5%86%B0%E5%AE%A4%E6%96%87%E9%9B%86
+
+> 壬寅+乙丑
+
 ## 庸吏庸言
 Composition: preface dated 道光十年七月既望, ie a1830
 
