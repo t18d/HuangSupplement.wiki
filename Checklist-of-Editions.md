@@ -3340,6 +3340,8 @@ Publication: 咸豐八年二月五日, ie 1858-3-19
 
 https://www.wul.waseda.ac.jp/kotenseki/html/i13/i13_00871/index.html
 
+> イ13 00871
+
 See「晚清《植物學》一書的外文原本問題」& most recently『晚清植物學譯介及其科學文化意義研究』.
 
 ## 中藏經
