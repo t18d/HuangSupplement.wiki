@@ -134,6 +134,12 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/10022k5WoWa=#a1F
 
 See further「《北溪字義》版本源流蠡測」.
 
+## 北洋官報
+Publication: 1902–12 \
+北洋學報: 1902–6
+
+See「《北洋官報》研究」.
+
 ## 璧水群英待問會元
 Composition: s.xiii med.
 
