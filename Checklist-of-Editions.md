@@ -1303,12 +1303,6 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=
 
 See『「經義考」研究』.
 
-## 静嘉堂文庫所藏宋元版
-
-https://commons.m.wikimedia.org/wiki/Category:Scans_from_the_Seikado_Bunko_Library
-
-> Seikado’s 220+ deletion requests were discussed at https://commons.m.wikimedia.org/wiki/Commons:Village_pump/Copyright/Archive/2023/03#Scans_of_ancient_books.
-
 ## 九經三傳沿革例
 Author: 岳浚 \
 Composition: a1753
@@ -1950,6 +1944,12 @@ See now「石玉昆包公案說書底本原貌及小說《三俠五義》成書�
 Composition: 1886–9
 
 See further「清季一個外交家的西洋社會觀」.
+
+## 静嘉堂文庫
+
+https://commons.m.wikimedia.org/wiki/Category:Scans_from_the_Seikado_Bunko_Library
+
+> Seikado’s 220+ deletion requests were discussed at https://commons.m.wikimedia.org/wiki/Commons:Village_pump/Copyright/Archive/2023/03#Scans_of_ancient_books.
 
 ## 商務書館華英音韻字典集成
 https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ
