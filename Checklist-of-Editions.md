@@ -1303,6 +1303,15 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=
 
 See『「經義考」研究』.
 
+## 鏡史
+1st afterword: 康熙辛酉七月, ie 1681
+
+https://hongyeshan.com/post/55055.html
+
+> 線普長748514
+
+See further「明清之際西方光學知識在中國的傳播及其影響——孫雲球《鏡史》研究」.
+
 ## 九經三傳沿革例
 Author: 岳浚 \
 Composition: a1753
