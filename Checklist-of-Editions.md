@@ -318,6 +318,9 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%B1%8C%E8%BE%A6%E5%A4%B7%E5%8B%
 
 See further「三朝『籌辦夷務始末』編纂考」.
 
+## 初等國文典
+q.v. [中等國文典](#中等國文典)
+
 ## 初刻拍案驚奇
 1st edn: 崇禎元年, ie c1628
 
@@ -3373,6 +3376,20 @@ Composition: before 紹興十七年, ie a1147 \
 Phonology: Sung
 
 See「從聲韻看《中藏經》之成書時代」&「《中藏經》成書時代考述」.
+
+## 中等國文典
+
+https://commons.wikimedia.org/w/index.php?title=File%253ANLC416-13jh005084-59446_%E5%88%9D%E7%AD%89%E5%9C%8B%E6%96%87%E5%85%B8.pdf&page=312
+
+> 1st edn of 初等國文典: 光緒三十三年四月, ie 1907
+
+學部官報 renaming: 光緒三十三年七月, ie 1907
+
+https://commons.wikimedia.org/w/index.php?title=File%253ANLC416-14jh005190-68784_%E4%B8%AD%E7%AD%89%E5%9C%8B%E6%96%87%E5%85%B8.pdf&page=317
+
+> 1st edn of 中等國文典: 宣統元年孟夏月, ie 1909
+
+See further「章士釗《中等國文典》考述」.
 
 ## 中華民國暫行民律草案
 
