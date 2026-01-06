@@ -3009,7 +3009,7 @@ See further [衛三畏在漢語語言學上的貢獻](https://kansai-u.repo.nii.
 ## 英華字典
 By Lobscheid
 
-https://www.google.com/books/edition/English_and_Chinese_Dictionary/nUEaAQAAMAAJ
+https://www.google.com/books/edition/English_and_Chinese_dictionary/jDyYYhtnHeoC
 
 > A–C: 1866
 
