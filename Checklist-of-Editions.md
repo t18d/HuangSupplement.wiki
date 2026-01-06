@@ -582,7 +582,26 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ
 > 2nd edn, 1896
 
 ## _English and Chinese Dictionary_
-By W. H. Medhurst
+Author: Lobscheid
+
+https://www.google.com/books/edition/English_and_Chinese_dictionary/jDyYYhtnHeoC
+
+> A–C: 1866
+
+https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC
+
+> D–H: 1867
+
+https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC
+
+> I–Q: 1868
+
+https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C
+
+> R–Z: 1869
+
+## _English and Chinese Dictionary_
+Author: W. H. Medhurst
 
 Phonology: M1
 
@@ -3005,25 +3024,6 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 > searchable by lemma
 
 See further [衛三畏在漢語語言學上的貢獻](https://kansai-u.repo.nii.ac.jp/record/12373/files/KU-1100-20130327-02.pdf).
-
-## 英華字典
-By Lobscheid
-
-https://www.google.com/books/edition/English_and_Chinese_dictionary/jDyYYhtnHeoC
-
-> A–C: 1866
-
-https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC
-
-> D–H: 1867
-
-https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC
-
-> I–Q: 1868
-
-https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C
-
-> R–Z: 1869
 
 ## 英文書翰鑰
 Preface: July 1910
