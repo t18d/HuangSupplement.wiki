@@ -1494,6 +1494,12 @@ https://gallica.bnf.fr/ark:/12148/btv1b9006250r
 
 See further『神父的新裝』, 1–10.
 
+## 禮拜六
+1–100: 1914–6 \
+101–200: 1921–3
+
+See further「《禮拜六》週刊研究」.
+
 ## 隸辨
 Cutting: 康熙戊戌秋九月, ie 1718
 
