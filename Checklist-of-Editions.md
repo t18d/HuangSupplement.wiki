@@ -600,6 +600,12 @@ https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C
 
 > R–Z: 1869
 
+https://www.google.com/books/edition/An_American_Dictionary_of_the_English_La/NTDHtWHX9woC
+
+> Webster’s Revised and Enlarged edn: 1849
+
+See further ‘The encounter of English and Chinese lexicographical traditions: A genealogical study of Wilhelm Lobscheid’s _English and Chinese Dictionary_ (1866–1869)’.
+
 ## _English and Chinese Dictionary_
 Author: W. H. Medhurst
 
