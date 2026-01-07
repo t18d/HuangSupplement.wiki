@@ -667,6 +667,13 @@ https://commons.wikimedia.org/wiki/Category:%E5%A9%A6%E5%A5%B3%E9%9B%9C%E8%AA%8C
 
 > 1915–25
 
+## 格物入門
+Author: WAP Martin
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=312001053353
+
+> 科10 9956 戊辰仲春月刋本: 1868
+
 ## 格致草
 1st edn: 1635–40s \
 Rev. edn: 1648
