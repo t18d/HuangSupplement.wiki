@@ -2032,6 +2032,9 @@ Publication: 1920 (12 issues + 1)
 
 See「《少年世界》的社會調查述論」.
 
+## 少年中國
+Publication: 1919–24
+
 ## 神相全編
 Pseudepigrapha: Ming
 
