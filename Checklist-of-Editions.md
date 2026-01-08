@@ -3343,7 +3343,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=
 NB Some letters are only available in a modernised orthography via 曾國藩全集.
 
 ## 增修互註禮部韻略
-增入: a1134  
+增入: a1134 \
 重增: a1225
 
 https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/zv3qjm487w46zw44
@@ -3355,6 +3355,11 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
 > 012275–9 至正四年余氏勤德堂刊本: c1344
 
 See『《增修互注禮部韻略》研究』&「三部宋刻《增修互注禮部韻略》的版本考論」.
+
+## 張文襄公奏議
+Publication: 1928
+
+See also『周秀鸞經濟史學論文選·「『張文襄公全集·奏議』校勘表」』.
 
 ## 哲學要領
 Publication: 光緒二十八年十一月初十日, ie 1902-12-9
