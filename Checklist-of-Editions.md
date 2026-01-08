@@ -670,6 +670,9 @@ https://commons.wikimedia.org/wiki/Category:%E5%A9%A6%E5%A5%B3%E9%9B%9C%E8%AA%8C
 
 > 1915–25
 
+## 改造
+q.v. [解放與改造](#解放與改造)
+
 ## 格物入門
 Author: WAP Martin
 
