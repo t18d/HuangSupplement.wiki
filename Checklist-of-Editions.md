@@ -231,12 +231,12 @@ https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 
 See further ‘A remarkable compilation shift: A genealogical study of Medhurst’s _Chinese and English Dictionary_ (1842–1843)’.
 
-## _A Chinese-English Dictionary_
-By Giles
-
+## _A Chinese–English Dictionary_
+Author: Giles \
 Phonology: 13 dialects 
 
-https://archive.org/details/gileschineseenglishdictionary/
+https://www.google.com/books/edition/A_Chinese_English_dictionary/ip5nSHMnzCMC \
+https://www.google.com/books/edition/A_Chinese_English_dictionary/835zC34d8PgC
 
 > 1st edn, 1892
 
