@@ -3430,6 +3430,9 @@ https://commons.wikimedia.org/w/index.php?title=File%253ANLC416-14jh005190-68784
 
 See further「章士釗《中等國文典》考述」.
 
+## 中國新報
+Publication: 1907–8
+
 ## 中華民國暫行民律草案
 
 q.v. [大清民律草案](#大清民律草案)
