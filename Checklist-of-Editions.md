@@ -1978,6 +1978,12 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 See「黃遵憲《日本國志》改刻本考論」.
 
+## 三朝遼事實錄
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999004715
+
+> 02041 崇禎己卯上巳日跋刋本: a1639
+
 ## 三國志平話
 
 https://annas-archive.org/md5/3704aa7166512b7b17de4089a1314fb1
