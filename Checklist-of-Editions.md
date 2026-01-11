@@ -1104,9 +1104,12 @@ https://commons.wikimedia.org/wiki/Category:%E5%8D%8E%E5%8C%97%E6%9C%88%E6%8A%A5
 See further「首次發現的《華北月報》與華北一詞的濫觴」.
 
 ## 華英字典集成
-https://www.google.com/books/edition/An_English_and_Chinese_dictionary/w18-AQAAIAAJ
+
+https://www.google.com/books/edition/An_English_and_Chinese_Dictionary/xhcXAAAAYAAJ
 
 > 3rd edn, 1887
+
+See also [字典集成](#字典集成).
 
 ## 寰宇通志
 Compilation: 景泰七年, ie c1456
