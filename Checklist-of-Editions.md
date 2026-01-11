@@ -1720,6 +1720,12 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 > 地724/84-2 清刻本
 
+## 南条文雄
+
+https://annas-archive.se/md5/122c2a787829f0b61159a3f48c2d37a3
+
+> 楊仁山全集
+
 ## _New terms for new ideas: A study of the Chinese newspaper_
 Author: Mateer \
 Publication: 1913
