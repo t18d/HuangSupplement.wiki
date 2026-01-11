@@ -2847,6 +2847,8 @@ https://commons.m.wikimedia.org/wiki/Category:%E6%96%B0%E6%B0%91%E5%8F%A2%E5%A0%
 ## 新青年
 Publication: 1915–26 (monthly/quarterly/randomly)
 
+https://commons.wikimedia.org/wiki/Category:La_Jeunesse
+
 See「《新青年》雜誌編輯出版史實考略」.
 
 ## 新文化辭書
