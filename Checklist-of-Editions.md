@@ -3016,16 +3016,8 @@ Composition: a1566
 
 See「《銀海精微》的成書時間、學術淵源、學術成就研究」.
 
-## 英國文語凡例傳
-By Morrison
-
-Publication: 1823
-
-https://books.google.com/books/about/Grammar_of_the_English_Language.html?id=zUJxqhLiYcEC
-
 ## 英華萃林韻府
-By Doolittle
-
+Author: Doolittle \
 Publication: 1972
 
 https://www.google.com/books/edition/A_Vocabulary_and_Hand_book_of_the_Chines/Dia8_N6T3BIC
@@ -3053,8 +3045,7 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 > 1st edn, 1908
 
 ## 英華韵府歷階
-By S. Wells Williams
-
+Author: S. Wells Williams \
 Phonology: M1
 
 https://www.library.gov.mo/chnoldbook/#/book/b34kdhxeaza42su/0-1
@@ -3537,6 +3528,8 @@ https://www.shuge.org/view/zi_wei_dou_shu_quan_shu/
 https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
 
 > 1st edn, 1868 + 2nd edn, 1875
+
+See also [華英字典集成](#華英字典集成).
 
 ## 字彙
 Publication: 1615
