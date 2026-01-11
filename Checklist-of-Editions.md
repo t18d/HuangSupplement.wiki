@@ -311,6 +311,9 @@ https://www.shuge.org/meet/topic/25966/
 For other versions, see 「《崇禎曆書》存本考」.
 
 ## 籌辦夷務始末
+道光: 咸豐六年九月
+咸豐: 同治六年四月
+同治: 光緒六年八月, ie 1880
 
 https://commons.m.wikimedia.org/wiki/Category:%E7%B1%8C%E8%BE%A6%E5%A4%B7%E5%8B%99%E5%A7%8B%E6%9C%AB
 
