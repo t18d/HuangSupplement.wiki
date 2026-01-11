@@ -349,6 +349,15 @@ https://annas-archive.org/md5/10d8b1cdcaf7474afee2dfdd499eab20
 
 See further「杜預年譜」.
 
+## 純常子枝語
+Composition: a1904
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=878b1057e5fe7a2e98a6565e11c4760dfDczNDg30.PriMuEoJIqX_Cf59s7G01OYYfi4PnQpbfz0V1iKLfGg_&page=107&whereString=&sourceWhereString=&SourceID=1&HasImage=
+
+> 07228 40冊手稿本
+
+See further「文廷式《純常子枝語》61冊本考論」.
+
 ## 大河內文書
 
 https://annas-archive.org/md5/073091ac2527c3a6940722540fafa1e2
