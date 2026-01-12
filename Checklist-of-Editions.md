@@ -1016,13 +1016,15 @@ See further「宋代類書類四六文敘錄」.
 
 ## 航海述奇
 
+https://annas-archive.in/md5/b4c07103d623c67a44ae32c61f51e919
+
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072055
 
 > 地980/917 稿本: 1866
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072058
 
-> 再述奇
+> 再述奇: 1868–69
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001072060
 
