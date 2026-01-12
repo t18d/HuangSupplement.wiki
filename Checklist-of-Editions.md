@@ -3391,6 +3391,13 @@ Publication: 1928
 
 See also『周秀鸞經濟史學論文選·「『張文襄公全集·奏議』校勘表」』.
 
+## 哲學概論
+Publication: 1902
+
+https://annas-archive.li/md5/3a372d859d3c0a64bcb88ee14f607131
+
+See『王國維哲學譯稿研究』.
+
 ## 哲學要領
 Publication: 光緒二十八年十一月初十日, ie 1902-12-9
 
