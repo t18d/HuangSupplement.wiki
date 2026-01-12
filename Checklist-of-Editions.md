@@ -92,7 +92,7 @@ Preface: 1273
 
 See「左圭《百川學海》版本流傳考」.
 
-https://annas-archive.org/md5/eba1c05ef57b87164c5d55b990156051
+https://annas-archive.li/md5/eba1c05ef57b87164c5d55b990156051
 
 > 陶湘舊藏宋刋本
 
@@ -143,7 +143,7 @@ See「《北洋官報》研究」.
 ## 璧水群英待問會元
 Composition: s.xiii med.
 
-https://annas-archive.org/md5/7d87da0313ccbf002eda15f88b521ce4 + https://annas-archive.org/md5/32bbb330e4effe750bf0d620de895fb9
+https://annas-archive.li/md5/7d87da0313ccbf002eda15f88b521ce4 + https://annas-archive.org/md5/32bbb330e4effe750bf0d620de895fb9
 
 > 麗澤堂活版印本
 
@@ -192,7 +192,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 ## 參天台五台山記
 Composition: 熙寧五年三月十五日 – 六年六月十二日, ie a1073
 
-https://annas-archive.org/md5/611041ed0394646a09fad94890803fe9
+https://annas-archive.li/md5/611041ed0394646a09fad94890803fe9
 
 > crit. edn based on 東福寺 manuscript: c1220
 
@@ -264,7 +264,7 @@ https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up
 
 > Jap. Sin. II-159
 
-https://annas-archive.org/scidb/10.2307/40726971
+https://annas-archive.li/scidb/10.2307/40726971
 
 > editio princeps
 
@@ -348,12 +348,12 @@ Composition: a1628
 ## 春秋經傳集解
 Postface dated 太康三年, ie c282
 
-https://annas-archive.org/md5/af7a1f69827af97d5c075bd3f3238d1d  
-https://annas-archive.org/md5/ce16bccda9f09fd3b04a313c4e619322
+https://annas-archive.li/md5/af7a1f69827af97d5c075bd3f3238d1d  
+https://annas-archive.li/md5/ce16bccda9f09fd3b04a313c4e619322
 
 > 7283 春秋左傳正義慶元六年紹興府刻宋元遞修本, ie c1200
 
-https://annas-archive.org/md5/10d8b1cdcaf7474afee2dfdd499eab20
+https://annas-archive.li/md5/10d8b1cdcaf7474afee2dfdd499eab20
 
 > 550･3 嘉定九年興國軍學刊本, ie c1216
 
@@ -370,7 +370,7 @@ See further「文廷式《純常子枝語》61冊本考論」.
 
 ## 大河內文書
 
-https://annas-archive.org/md5/073091ac2527c3a6940722540fafa1e2
+https://annas-archive.li/md5/073091ac2527c3a6940722540fafa1e2
 
 > 戊寅筆話19－己卯筆話－庚辰筆話3
 
@@ -500,7 +500,7 @@ https://commons.wikimedia.org/wiki/Category:%E5%9C%B0%E7%90%86%E5%A4%A7%E5%85%A8
 
 ## _Doctrina christiana en letra y lengua China_
 
-https://annas-archive.org/md5/d31a704e489384af03445aee82479c71
+https://annas-archive.li/md5/d31a704e489384af03445aee82479c71
 
 > R.G.Or. III 246.12: a1605
 
@@ -553,7 +553,7 @@ See「四庫本《東西洋考》版本考述」.
 
 ## 東西洋考每月統記傳
 https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/  
-https://annas-archive.org/md5/fdd1400c26bc8d07076829bf72db6a0c
+https://annas-archive.li/md5/fdd1400c26bc8d07076829bf72db6a0c
 
 > the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues: 癸巳年六月 – 戊戌年九月
 
@@ -574,7 +574,7 @@ https://commons.m.wikimedia.org/wiki/File:NLC892-411999004510-106846_%E8%AE%80%E
 
 ## 度人經
 
-https://annas-archive.org/md5/e6e5a49c033d26111d8ed15607502592
+https://annas-archive.li/md5/e6e5a49c033d26111d8ed15607502592
 
 > 敦煌本
 
@@ -730,11 +730,11 @@ https://books.google.com/books?id=Ka0yXAH5vowC
 ## 古今情海
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_511&fid=023031404020243  
-https://annas-archive.org/md5/68e89dad8f542777e9bc57195fe7b9b6
+https://annas-archive.li/md5/68e89dad8f542777e9bc57195fe7b9b6
 
 > 民國四年十二月初版, ie 1915
 
-Not to be confused with the [1994 colloquial paraphrase](https://annas-archive.org/md5/06a46583700334f8b977aaa31a15a67a), cited unwittingly in some studies as a Republican source.
+Not to be confused with the [1994 colloquial paraphrase](https://annas-archive.li/md5/06a46583700334f8b977aaa31a15a67a), cited unwittingly in some studies as a Republican source.
 
 ## 古今譚槩
 Preface dated 庚申春朝, ie 1620
@@ -743,7 +743,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 > 04608 庚申春朝墨憨斋刻『古今笑』
 
-https://annas-archive.org/md5/e0ae6ccc7975c6b9758367b74a878298
+https://annas-archive.li/md5/e0ae6ccc7975c6b9758367b74a878298
 
 > 明末蘇州閶門葉昆池刻本
 
@@ -819,7 +819,7 @@ See further「《廣東新語》水天閣本考」.
 ## 廣陽雜記
 Composition: a1695
 
-https://annas-archive.org/md5/5b1065ba635b6e497cdf9df3de18c170
+https://annas-archive.li/md5/5b1065ba635b6e497cdf9df3de18c170
 
 > GJ/EB/119394 周星詒同治乙丑二月鈔本: 1865
 
@@ -904,7 +904,7 @@ https://upload.wikimedia.org/wikipedia/commons/c/c6/SSID-11257088_%E5%9C%8B%E9%9
 
 ## 國語
 
-https://annas-archive.org/md5/ab7026018fc1c343553d5ccc2f039417
+https://annas-archive.li/md5/ab7026018fc1c343553d5ccc2f039417
 
 > 07471 宋刻宋元遞修本 (公序本): c1149–a1307
 
@@ -969,7 +969,7 @@ See further「《海錄》作者、版本、內容新論」.
 ## 海上塵天影
 Foreword: 光緒丙申荷生日, ie 1896
 
-https://annas-archive.org/md5/e79b49cfed6dbef18611d4d4b333d3fb
+https://annas-archive.li/md5/e79b49cfed6dbef18611d4d4b333d3fb
 
 > 光緒三十年石印本: c1904
 
@@ -1047,7 +1047,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 ## 河洛真數
 Pseudepigrapha (T’ung 177)
 
-https://annas-archive.org/md5/95003b50698b60c817ac343c3b362ecc
+https://annas-archive.li/md5/95003b50698b60c817ac343c3b362ecc
 
 > 萬曆二十年李學詩刻本: 1592
 
@@ -1146,15 +1146,15 @@ See further「關於『經世文編』」&「清『經世文編』研究」.
 ## 皇朝文鑒
 Compilation: 淳熙六年正月, ie 1179
 
-https://annas-archive.org/md5/d5e8cc0da6ba574815f00c173b4c97b7  
-https://annas-archive.org/md5/5ec541690718b7f40b3dc68b65d78765
+https://annas-archive.li/md5/d5e8cc0da6ba574815f00c173b4c97b7  
+https://annas-archive.li/md5/5ec541690718b7f40b3dc68b65d78765
 
 > 9070 麻沙劉將仕宅刻本（+鈔配+明覆刻本配補): c1179
 
-https://annas-archive.org/md5/348bd9b03d0fb612ec73dd1ee1d4e374  
-https://annas-archive.org/md5/fed238575db1fde80e99014230a9bf12  
-https://annas-archive.org/md5/0e1d3af70aa89b6c6f635abcc9d055b7  
-https://annas-archive.org/md5/8381611224e3eaf8f166ca02f47299f1
+https://annas-archive.li/md5/348bd9b03d0fb612ec73dd1ee1d4e374  
+https://annas-archive.li/md5/fed238575db1fde80e99014230a9bf12  
+https://annas-archive.li/md5/0e1d3af70aa89b6c6f635abcc9d055b7  
+https://annas-archive.li/md5/8381611224e3eaf8f166ca02f47299f1
 
 > 6664 嘉泰四年新安郡齋刻本: c1204
 
@@ -1303,7 +1303,7 @@ See「汲古閣刻本《津逮秘書》雜考」.
 ## 金匱玉函要略方
 Compilation: 治平三年, ie c1066
 
-https://annas-archive.org/md5/9bc21cd1ab0c8862c38731918a0aec84
+https://annas-archive.li/md5/9bc21cd1ab0c8862c38731918a0aec84
 
 > 828968-69 洪武二十八年鈔本: c1395
 
@@ -1358,7 +1358,7 @@ See further「岳珂與《金佗粹編》、《金佗續編》研究」.
 
 ## 近代中國教育史料
 
-https://annas-archive.org/md5/473ba1c8f62450b4e956c631697fa5e8
+https://annas-archive.li/md5/473ba1c8f62450b4e956c631697fa5e8
 
 > ii, 1928
 
@@ -1497,7 +1497,7 @@ By Ricci
 
 Publication: 1602
 
-https://annas-archive.org/md5/8a21a8ffaa62c857e2e11accc6ab161a
+https://annas-archive.li/md5/8a21a8ffaa62c857e2e11accc6ab161a
 
 > editio princeps of the text: 2001
 
@@ -1506,7 +1506,7 @@ For different versions of the map, see most recently [奧地利藏《坤輿萬�
 ## 困學紀聞
 Composition: 1279–87
 
-https://annas-archive.org/md5/55eeaa1d632cfe514dc4716997139bd6
+https://annas-archive.li/md5/55eeaa1d632cfe514dc4716997139bd6
 
 > 11340 泰定二年慶元路儒學刻本, ie c1325
 
@@ -1604,13 +1604,13 @@ See「[《六合丛谈》之缘起](http://www2.kansai-u.ac.jp/shkky/wakumon/no-
 1/1–12: 1857 \
 1/13, 2/1–2: 1858
 
-https://annas-archive.org/md5/3407f789f63c42bddbe1c3b2bfdb1543
+https://annas-archive.li/md5/3407f789f63c42bddbe1c3b2bfdb1543
 
 ## 龍龕手鏡
 Preface: 統和十五年七月一日, ie 997-8-6 \
 Phonology: mixed
 
-https://annas-archive.org/md5/d4365b5b81428a08b89b867261f1d372
+https://annas-archive.li/md5/d4365b5b81428a08b89b867261f1d372
 
 > 江原道金剛山榆岾寺藏本 (i) + [景江安傅氏雙鑑樓藏宋刊本 (ii)] + 崔南善氏藏本 (iii–iv): a1259
 > 
@@ -1618,7 +1618,7 @@ https://annas-archive.org/md5/d4365b5b81428a08b89b867261f1d372
 
 See「景榆岾寺本《龍龕手鏡》解說」.
 
-https://annas-archive.org/md5/a3f7f09cbca949c8777e0beb9508c298
+https://annas-archive.li/md5/a3f7f09cbca949c8777e0beb9508c298
 
 > 別041-0006 朝鮮本: 1472
 
@@ -1732,7 +1732,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 ## 南条文雄
 
-https://annas-archive.se/md5/122c2a787829f0b61159a3f48c2d37a3
+https://annas-archive.li/md5/122c2a787829f0b61159a3f48c2d37a3
 
 > 楊仁山全集
 
@@ -1757,8 +1757,8 @@ See further「《農政全書》版本說」.
 ## 歐陽脩
 Ou-yang himself wrote 脩.
 
-https://annas-archive.org/md5/c7dfdd0ac2b12e8410e4ebde3956b67e  
-https://annas-archive.org/md5/b65a5f727f36ba6dbb7d1d463c067c20
+https://annas-archive.li/md5/c7dfdd0ac2b12e8410e4ebde3956b67e  
+https://annas-archive.li/md5/b65a5f727f36ba6dbb7d1d463c067c20
 
 > 5239 居士集紹興衢州刋本: a1162
 
@@ -1783,7 +1783,7 @@ https://commons.m.wikimedia.org/wiki/Category:%E7%B9%AA%E5%9C%96%E5%BD%AD%E5%85%
 
 > 49812608 光緒十九年仲秋上海書局石印本: 1893
 
-Not to be confused with [the 1995 rewriting](https://annas-archive.org/md5/e021dc286b15f22f872b3909344ead97), which has 225 chapters instead of the original’s 100.
+Not to be confused with [the 1995 rewriting](https://annas-archive.li/md5/e021dc286b15f22f872b3909344ead97), which has 225 chapters instead of the original’s 100.
 
 341-_hui_ edn:
 
@@ -1810,13 +1810,13 @@ https://commons.m.wikimedia.org/wiki/File:NCL-02251_2_%E5%B9%B3%E6%92%AD%E5%85%A
 
 ## 七十家賦鈔
 
-https://annas-archive.org/md5/6befb5f28c7de140f5b156dbc294e457
+https://annas-archive.li/md5/6befb5f28c7de140f5b156dbc294e457
 
 > 稿本: a1802
 
 See further「手稿本《七十家賦鈔》的學術價值」.
 
-https://annas-archive.org/md5/3a0cc60e20e93365b46924d6519bc4f2
+https://annas-archive.li/md5/3a0cc60e20e93365b46924d6519bc4f2
 
 > 道光元年合河康氏家塾刻本: 1821
 
@@ -1924,7 +1924,7 @@ See「『清異錄』版本源流考」.
 
 ## 訄書
 
-https://annas-archive.org/md5/25265717c37a8b28d78ab917e55d9bb8
+https://annas-archive.li/md5/25265717c37a8b28d78ab917e55d9bb8
 
 > 原刻手写底本
 
@@ -2014,7 +2014,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 ## 三國志平話
 
-https://annas-archive.org/md5/3704aa7166512b7b17de4089a1314fb1
+https://annas-archive.li/md5/3704aa7166512b7b17de4089a1314fb1
 
 > 至治新刋, ie a1323
 
@@ -2027,7 +2027,7 @@ See「長期被忽視的“俗武俠”：論《三俠劍》的淵源與傳播�
 ## 三俠五義
 龍圖耳錄系統：
 
-https://annas-archive.org/md5/ea0baa1321276b06e334417836d16c41
+https://annas-archive.li/md5/ea0baa1321276b06e334417836d16c41
 
 > 鈔本
 
@@ -2039,13 +2039,13 @@ https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/
 
 三俠五義系統：
 
-https://annas-archive.org/md5/577ea941bd346833bcf53d0ac1d34892
+https://annas-archive.li/md5/577ea941bd346833bcf53d0ac1d34892
 
 > 光緒五年夏聚珍堂活字本: 1879
 
 七俠五義系統:
 
-https://annas-archive.org/md5/8634cf0566044d19f892be3019e13c29
+https://annas-archive.li/md5/8634cf0566044d19f892be3019e13c29
 
 > 光緒十六年廣百宋齋石印本: c1890
 
@@ -2082,7 +2082,7 @@ Pseudepigrapha: Ming
 Author: Ricci \
 Publication: 1605
 
-https://annas-archive.org/md5/55fc37dbf7cae5f62176145d8b66fc21
+https://annas-archive.li/md5/55fc37dbf7cae5f62176145d8b66fc21
 
 > normalised
 
@@ -2108,7 +2108,7 @@ q.v. [施公案](#九十七回)
 ## 施公案
 90-_hui_ edn: preface dated 嘉慶戊午年孟冬月, ie 1798
 
-https://annas-archive.org/md5/3a026cc6ff906e610e261fdba35cefb8
+https://annas-archive.li/md5/3a026cc6ff906e610e261fdba35cefb8
 
 > 道光庚寅夏文德堂刋本: 1830
 
@@ -2165,7 +2165,7 @@ https://commons.wikimedia.org/wiki/Category:%E6%96%B0%E7%B7%A8%E7%BA%82%E5%9C%96
 
 > 別060-0001 西園精舍本: a1333
 
-https://annas-archive.org/md5/32bbb330e4effe750bf0d620de895fb9
+https://annas-archive.li/md5/32bbb330e4effe750bf0d620de895fb9
 
 > 椿莊書院本: a1333
 
@@ -2224,7 +2224,7 @@ https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/
 
 > T08406-09 二十二卷本: 1800
 
-https://annas-archive.org/md5/049506a996a6f178e20a15166ca3d4f6
+https://annas-archive.li/md5/049506a996a6f178e20a15166ca3d4f6
 
 > 二十六卷本: c1802
 
@@ -2246,10 +2246,10 @@ https://commons.m.wikimedia.org/wiki/Category:Wenyuange_Siku_Quanshu
 浙本：乾隆六十年十月, ie 1795  
 殿本：乾隆六十年十一月十六, ie 1795-12-26
 
-https://annas-archive.org/md5/527dbe3e8a3621e508764d7ec440d593  
-https://annas-archive.org/md5/1a401a1dbee7c0c6709bcff6996f3156  
-https://annas-archive.org/md5/9852bf5acee83e3c8a5e9e520aedf5a2  
-https://annas-archive.org/md5/22bae044abd5f1a849fea523c27224ec
+https://annas-archive.li/md5/527dbe3e8a3621e508764d7ec440d593  
+https://annas-archive.li/md5/1a401a1dbee7c0c6709bcff6996f3156  
+https://annas-archive.li/md5/9852bf5acee83e3c8a5e9e520aedf5a2  
+https://annas-archive.li/md5/22bae044abd5f1a849fea523c27224ec
 
 > 故殿025488–025631
 
@@ -2283,11 +2283,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 > A00039 元修本
 
-https://annas-archive.org/md5/8d68f2215767fb9d3f928a6ef5ade82f
+https://annas-archive.li/md5/8d68f2215767fb9d3f928a6ef5ade82f
 
 > 成化七年本
 
-https://annas-archive.org/md5/546639c73431f7a3f0d8c126d345baad
+https://annas-archive.li/md5/546639c73431f7a3f0d8c126d345baad
 
 > 正德後增補成化本
 
@@ -2315,7 +2315,7 @@ http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/html/D002menu.html
 
 > D002『嶰谷集』手稿
 
-https://annas-archive.org/md5/938aee1cedecf7410854139ad839741e
+https://annas-archive.li/md5/938aee1cedecf7410854139ad839741e
 
 > CADAL02102962–72 嘉慶九年朱珪椒華吟舫刻本
 
@@ -2374,8 +2374,8 @@ https://commons.m.wikimedia.org/wiki/Commons:Library_back_up_project/file_list/R
 
 > NCL-01471 南宋初期刊宋元明初遞修九行本（本紀第四 – 列傳第五十六）
 
-https://annas-archive.org/md5/fb07c571b81ea936108b913516e53992  
-https://annas-archive.org/md5/8f4480745bd05a9e8dd8ba200a6b7c97
+https://annas-archive.li/md5/fb07c571b81ea936108b913516e53992  
+https://annas-archive.li/md5/8f4480745bd05a9e8dd8ba200a6b7c97
 
 > 07347 宋刻宋元明遞修本, aka 三朝本: c1531
 
@@ -2511,7 +2511,7 @@ See「《弢園文錄外編》的版本問題」.
 ## 陶靖節先生年譜
 Composition: a1189
 
-https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/1zjkwavu61ma95ve + https://annas-archive.org/md5/0fc3755c15d5f5e7cb8c4bad29859e70
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/1zjkwavu61ma95ve + https://annas-archive.li/md5/0fc3755c15d5f5e7cb8c4bad29859e70
 
 > 816279 宋刻遞修本
 
@@ -2532,7 +2532,7 @@ See「『天方至聖實錄』概述」.
 MS: ?1895 \
 Publication: 1898
 
-https://annas-archive.org/md5/b0cbd44a0fc6ac2d61c9aaa9973e1ff2
+https://annas-archive.li/md5/b0cbd44a0fc6ac2d61c9aaa9973e1ff2
 
 > synoptic edn
 
@@ -2550,7 +2550,7 @@ Rev. edn: 1605
 
 > The 1605 copy (discovered in 1934 by Pasquale d’Elia in APF) is still lost… It has never been published somewhere. (Dudink)
 
-https://annas-archive.org/md5/c02e7c77a9daaaf6ef0c13de3e2f96ab
+https://annas-archive.li/md5/c02e7c77a9daaaf6ef0c13de3e2f96ab
 
 > R.G.Or. III. 221.5: not long after 1605 (id.)
 
@@ -2566,7 +2566,7 @@ See _Chinese Books and Documents in the Jesuit Archives in Rome, 14th–20th Cen
 
 https://archive.org/details/tianzhushengjiao00roch
 
-https://annas-archive.org/md5/18c4d8c78c55639efaedee9b9cfa49ec
+https://annas-archive.li/md5/18c4d8c78c55639efaedee9b9cfa49ec
 
 > Borgia Cinese 336.5
 
@@ -2620,7 +2620,7 @@ https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%
 六十四卦經傳: c1178 \
 Full edn: c1186
 
-https://annas-archive.org/md5/e738e07ac9a62681a0eb75032d55c9cb
+https://annas-archive.li/md5/e738e07ac9a62681a0eb75032d55c9cb
 
 > 9582 開禧元年建安劉日新宅三桂堂刻本: c1205
 
@@ -2682,7 +2682,7 @@ By 吳瑭 (style 鞠通)
 
 Composition: a1811
 
-https://annas-archive.org/md5/94ee75a2aa74850fd50807a62a09f470
+https://annas-archive.li/md5/94ee75a2aa74850fd50807a62a09f470
 
 > 1st edn: 嘉慶癸酉年鐫問心堂藏版, ie c1813
 
@@ -2714,14 +2714,14 @@ See further「關於《文明小史》的刊行時間」.
 ## 文選
 Compilation: a528
 
-8575: https://annas-archive.org/md5/1a83e04e9614418144f6c4eb97951741  
+8575: https://annas-archive.li/md5/1a83e04e9614418144f6c4eb97951741  
 平圖018205–018208: https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/117081KcrOL47
 > 天聖明道間刋遞修本, ie a1034
 
-https://annas-archive.org/md5/0c0c9e9647719f3a5cd197e122f0540f
+https://annas-archive.li/md5/0c0c9e9647719f3a5cd197e122f0540f
 > 足利學校藏紹興二十八年前明州本, ie a1158
 
-9647: https://annas-archive.org/md5/d0f7830f9b5b8beccd4f55554b10096d
+9647: https://annas-archive.li/md5/d0f7830f9b5b8beccd4f55554b10096d
 > 淳熙八年（1181）尤刻本
 
 ## 五經蠡測
@@ -2787,17 +2787,17 @@ See further「《西遊記》現存版本系統敘錄」.
 ## 遐邇貫珍
 Publication: 1853–6
 
-https://annas-archive.org/md5/4bd857b1f07f72c1102b7e4d71042fb3
+https://annas-archive.li/md5/4bd857b1f07f72c1102b7e4d71042fb3
 
 ## 俠女奇緣
 q.v. [兒女英雄傳](#兒女英雄傳)
 
 ## 現代漢語詞典
-https://annas-archive.org/md5/124f0465bbff5b66a6b09f72c026d1a1
+https://annas-archive.li/md5/124f0465bbff5b66a6b09f72c026d1a1
 
 > 試用本, 1965/73
 
-https://annas-archive.org/md5/49f00397df680a44c34f558362469ea7
+https://annas-archive.li/md5/49f00397df680a44c34f558362469ea7
 
 > 1st edn, 1978
 
@@ -2859,7 +2859,7 @@ https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ
 ## 新箋決科古今源流至論
 Finalisation: 1237
 
-https://annas-archive.org/md5/600a27ca8cf4798b5605ca02e5a61f45
+https://annas-archive.li/md5/600a27ca8cf4798b5605ca02e5a61f45
 
 > 03688 延祐四年圓沙書院刻本
 
@@ -2928,8 +2928,8 @@ See「『續金瓶梅』成書年代新考」.
 五朝: c1168  
 九朝: c1177
 
-https://annas-archive.org/md5/6d3439b50697f256c60a00e154433aba  
-https://annas-archive.org/md5/b02b4b5c530cad8e257fe7b15e5997ce
+https://annas-archive.li/md5/6d3439b50697f256c60a00e154433aba  
+https://annas-archive.li/md5/b02b4b5c530cad8e257fe7b15e5997ce
 
 > 00461 宋刋五朝本 (缺卷七十五、七十六)
 
@@ -2941,7 +2941,7 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253ASBL040_%E7%BA%8C%E8%B
 
 > SBL040 宋刋五朝本 (缺57卷)
 
-https://annas-archive.org/md5/1a17564e2737c23d7dea06c34fdb4373
+https://annas-archive.li/md5/1a17564e2737c23d7dea06c34fdb4373
 
 > 四庫底本: a1773
 
@@ -2971,7 +2971,7 @@ Composition: a591
 
 See『顏之推研究·顏之推年譜』.
 
-https://annas-archive.org/md5/9fcba86af752d7cbb829d05ea5faf75a
+https://annas-archive.li/md5/9fcba86af752d7cbb829d05ea5faf75a
 
 > 754329–31 元廉臺田家覆宋刋本: a1368
 
@@ -3180,7 +3180,7 @@ https://dl.ndl.go.jp/pid/2559569
 
 > 2559569 弘治六年七月刋本, ie 1493
 
-https://annas-archive.org/md5/f3e7a366459d2006032e45ebbcd910e5
+https://annas-archive.li/md5/f3e7a366459d2006032e45ebbcd910e5
 
 > Liu (2014), the first truly critical edn.
 
@@ -3213,7 +3213,7 @@ See「宋刻孤本三种——《忠文王纪事实录》、《育德堂奏议�
 ### 原本
 Composition: 梁大同九年（543）
 
-https://annas-archive.org/md5/a299d48617b9a52f0287129d33aea8e8
+https://annas-archive.li/md5/a299d48617b9a52f0287129d33aea8e8
 
 > 殘卷校點+佚文輯錄（2018）
  
@@ -3235,8 +3235,8 @@ Preface: 紹熙四年冬至日, ie 1193
 ## 援鶉堂筆記
 初刻二十八卷: c1819
 
-https://annas-archive.org/md5/fd5a0947600fbee5e0b70b11f4fcfa50  
-https://annas-archive.org/md5/ff6f790109d1691af12f25c2eee82abf
+https://annas-archive.li/md5/fd5a0947600fbee5e0b70b11f4fcfa50  
+https://annas-archive.li/md5/ff6f790109d1691af12f25c2eee82abf
 
 > 重刻五十卷: preface dated 道光十有六年正月, ie c1836
 
@@ -3246,7 +3246,7 @@ See「《援鶉堂筆記》版本考」.
 Composition: a1321  
 新集: 至治二年六月, ie 1322
 
-https://annas-archive.org/md5/df4c0296189ec5fb158af9429060efdc
+https://annas-archive.li/md5/df4c0296189ec5fb158af9429060efdc
 
 > 014275–314 延祐七年至至治二年建陽書坊刊本
 
@@ -3255,7 +3255,7 @@ See「《元典章》研究綜述」.
 ## 元典章校補釋例
 Composition: 1931
 
-https://annas-archive.org/md5/39b41a8cb4c8318e9de6747619b20e22
+https://annas-archive.li/md5/39b41a8cb4c8318e9de6747619b20e22
 
 > 1st edn, 1934
 
@@ -3409,7 +3409,7 @@ https://catalog.hathitrust.org/Record/100245052
 ## 貞觀政要
 Composition: a729
 
-https://annas-archive.org/md5/1f845c77b84e22a181e294344f5ec0a6
+https://annas-archive.li/md5/1f845c77b84e22a181e294344f5ec0a6
 
 > Harada’s editio maior
 
@@ -3424,7 +3424,7 @@ See further「西夏文《貞觀政要》底本來源考」&「《貞觀政要�
 ## 正則英文教科書
 1st edn: 光緒廿九年七月, ie 1903
 
-https://annas-archive.org/md5/480d76efe02c2641e92ed99be056b5a2
+https://annas-archive.li/md5/480d76efe02c2641e92ed99be056b5a2
 
 > ii: 2nd edn, 1904
 
@@ -3560,7 +3560,7 @@ https://www.shuge.org/view/zi_wei_dou_shu_quan_shu/
 
 ## 字典集成
 
-https://annas-archive.org/md5/f2e333a0a04495d6b8fc451c60593674
+https://annas-archive.li/md5/f2e333a0a04495d6b8fc451c60593674
 
 > 1st edn, 1868 + 2nd edn, 1875
 
@@ -3575,7 +3575,7 @@ Publication: 1627
 ## 字彙補
 Preface dated 康熙五年寎月, ie 1666
 
-https://annas-archive.org/md5/21d635574f073540551ca498e1e161b0
+https://annas-archive.li/md5/21d635574f073540551ca498e1e161b0
 
 > 康熙五年彙賢齋初刻本
 
