@@ -552,6 +552,10 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 See「四庫本《東西洋考》版本考述」.
 
 ## 東西洋考每月統記傳
+Publication: 1833–39
+
+See now「《察世俗每月統記傳》《東西洋考每月統記傳》最後三期之發現」.
+
 https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/  
 https://annas-archive.li/md5/fdd1400c26bc8d07076829bf72db6a0c
 
