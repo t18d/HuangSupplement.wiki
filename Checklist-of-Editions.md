@@ -1787,6 +1787,13 @@ Publication: 1867–84
 
 See「潘祖蔭《滂喜齋叢書》《功順堂叢書》等編刻考」.
 
+## 培遠堂偶存稿
+Composition: 1771
+
+https://annas-archive.li/md5/6d6e3bf28f6a09df3c9b87a2839d5e9c
+
+> 乾隆(?)刻本
+
 ## 彭公案
 鼓詞: 清蒙古車王府藏曲本
 
