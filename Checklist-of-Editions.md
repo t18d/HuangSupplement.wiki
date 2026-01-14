@@ -1792,7 +1792,7 @@ Composition: 1771
 
 https://annas-archive.li/md5/6d6e3bf28f6a09df3c9b87a2839d5e9c
 
-> 乾隆(?)刻本
+> 乾隆刻本
 
 ## 彭公案
 鼓詞: 清蒙古車王府藏曲本
