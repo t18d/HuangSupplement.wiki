@@ -213,6 +213,13 @@ See「《冊府元龜》研究」.
 ## 插增田虎王慶忠義水滸傳
 古本小說集成：萬曆二十二年（1594）前
 
+## 察世俗每月統記傳
+Publication: 1815–22
+
+https://commons.wikimedia.org/wiki/Category:%E5%AF%9F%E4%B8%96%E4%BF%97%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3
+
+See「《察世俗每月統記傳》《東西洋考每月統記傳》最後三期之發現」.
+
 ## 昌言報
 Publication: 1898-8-17 ~ 11-19
 
