@@ -505,6 +505,9 @@ https://commons.wikimedia.org/wiki/Category:%E5%9C%B0%E7%90%86%E5%A4%A7%E5%85%A8
 
 > 崇禎三多齋刻本
 
+## 點石齋畫報
+Publication: 1884–98
+
 ## _Doctrina christiana en letra y lengua China_
 
 https://annas-archive.li/md5/d31a704e489384af03445aee82479c71
