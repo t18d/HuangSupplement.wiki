@@ -239,7 +239,7 @@ https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 See further ‘A remarkable compilation shift: A genealogical study of Medhurst’s _Chinese and English Dictionary_ (1842–1843)’.
 
 ## _A Chinese and English Dictionary_
-Author: Lobscheid \
+Author: Lobscheid
 
 https://www.google.com/books/edition/A_Chinese_and_English_Dictionary/v-id2N1huHkC
 
