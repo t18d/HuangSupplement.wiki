@@ -1385,6 +1385,12 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253ANLC416-06jh008483-168
 
 > 經訓堂叢書乾隆四十九年刋, ie c1784
 
+## 經濟敎科書
+Original: Wadagaki Kenzō (1901) \
+Publication: 1902
+
+https://annas-archive.li/md5/d0b954d192bf4f9d6c0e47fb721028af
+
 ## 經義考
 Composition: c1699
 
