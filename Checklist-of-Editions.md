@@ -3616,6 +3616,12 @@ https://archive.org/details/JSI189/page/n81/mode/2up
 
 > as part of [天主實錄](#天主實錄): c1584
 
+## 最新代數學教科書
+
+https://commons.wikimedia.org/w/index.php?title=File%253ANLC416-08jh008699-8084_%E6%9C%80%E6%96%B0%E4%BB%A3%E6%95%B8%E5%AD%B8%E6%95%99%E7%A7%91%E6%9B%B8.pdf&page=386
+
+> 1st edn: 1904
+
 ## 遵巖先生文集
 Composition: a1559
 
