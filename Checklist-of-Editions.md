@@ -1185,6 +1185,11 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=bc04429f416bb2691fa4
 
 See「《黃氏日抄》九十七卷本出版過宋紹定二年本嗎」.
 
+## 黃遠生遺箸
+1st edn: 1920
+
+https://commons.wikimedia.org/wiki/Category:%E9%81%A0%E7%94%9F%E9%81%BA%E8%91%97
+
 ## Jap. Sin. I-IV
 
 https://arsi.jesuits.global/en/digital-arsi/chinese-books/
