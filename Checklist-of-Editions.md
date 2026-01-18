@@ -1578,7 +1578,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 See further「《隸辨》研究」.
 
 ## 粟香隨筆
-二筆: 光緒九年季冬刋, ie c1884
+二筆: 光緒九年季冬刋, ie c1884 \
+五筆: 1898
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=001114556
 
