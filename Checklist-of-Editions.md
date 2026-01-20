@@ -3195,7 +3195,7 @@ https://books.google.com/books?id=ookyAQAAMAAJ&newbks=1&newbks_redir=0&printsec=
 
 See「《庸言》雜誌研究」.
 
-## 遊歷美利加圖經
+## 游厯美利加圖經
 Title page: 光緒十五年冬, ie c1889
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001071936
@@ -3204,8 +3204,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 See further「傅雲龍遊歷美洲圖經研究」.
 
-## 遊歷圖經餘記
-Inscription: 光緒十五年冬, ie c1889
+## 游厯圖經餘記
+Title page: 光緒十五年冬, ie c1889
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001071772
 
