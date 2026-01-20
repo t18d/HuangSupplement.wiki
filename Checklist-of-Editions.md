@@ -169,6 +169,13 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 
 > XD104 嘉慶間刋本
 
+## 博物通書
+Alias: _"Philosophical Almanac" in Chinese_ \
+Author: Macgowan \
+Publication: 1851
+
+https://catalogue.nla.gov.au/catalog/1873768
+
 ## 博物學初步講義
 1st edn: 民國元年十二月, ie 1912
 
@@ -1836,13 +1843,6 @@ https://commons.m.wikimedia.org/wiki/File:NLC511-023031404011742-30833_%E5%BD%AD
 > 新文化書局民國二三年十二月四版: 1934
 
 See further「《彭公案》研究」.
-
-## _"Philosophical Almanac" in Chinese_
-Alias: 博物通書 \
-Author: Macgowan \
-Publication: 1851
-
-https://catalogue.nla.gov.au/catalog/1873768
 
 ## 平播全書
 Preface: 萬曆辛丑孟秋, ie 1601
