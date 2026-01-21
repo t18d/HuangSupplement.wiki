@@ -2082,7 +2082,7 @@ https://commons.wikimedia.org/wiki/File:Harvard_drs_430433744_%E4%B8%89%E6%9C%9D
 
 > T/4686/3820 Kuo’s siglum C
 
-See「《三朝要典》研究」.
+Erudition’s dating of the PKU copy came from 毀禁書叢刊. See further「《三朝要典》研究」.
 
 ## 三國志平話
 
