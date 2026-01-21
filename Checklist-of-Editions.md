@@ -1,8 +1,8 @@
-\* Only in controversial cases is the authorship of a Chinese work stated.
+_Only in controversial cases is the authorship of a Chinese work stated._
 
-† Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere. For works that are first attested in the Ming _Tao-tsang_, see also _The Taoist Canon_.
+_Books published after 1900 are not included if the edition cited can be readily located through Wikimedia Commons, HathiTrust or the Han-wen database. Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere._
 
-‡ For the T’ung numbering of pseudepigrapha, see Appendix 2 of 清代文獻辨偽學研究.
+_For works that are first attested in the Ming_ Tao-tsang, _see also_ The Taoist Canon. _For the T’ung numbering of pseudepigrapha, see Appendix 2 of_ 清代文獻辨偽學研究.
 
 ## 愛日精廬藏書志
 
