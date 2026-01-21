@@ -2075,6 +2075,15 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 > 02041 崇禎己卯上巳日跋刋本: a1639
 
+## 三朝要典
+Composition: 天啓六年五月, ie 1626
+
+https://commons.wikimedia.org/wiki/File:Harvard_drs_430433744_%E4%B8%89%E6%9C%9D%E8%A6%81%E5%85%B8_v.1.pdf
+
+> T/4686/3820 Kuo’s siglum C
+
+See「《三朝要典》研究」.
+
 ## 三國志平話
 
 https://annas-archive.li/md5/3704aa7166512b7b17de4089a1314fb1
