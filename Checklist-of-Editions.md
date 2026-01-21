@@ -1926,6 +1926,14 @@ https://taiwanebook.ncl.edu.tw/pdfjs/web/viewer.html?file=/ebkFiles/NTUL-9900013
 
 > 民國六年十一月初版, ie 1917
 
+## 清代詩文集彙編
+
+https://annas-archive.li/md5/60c8eb2b337ac2523892932bf553278f
+
+> 總目錄・索引
+
+See「《清代詩文集匯編》立項與編纂選目述略」, a summary of Tai Yi’s editorial decisions (& more useful than Tai’s collected works).
+
 ## 清六通
 Alias: 續文獻通考 皇朝文獻通考 續通典 皇朝通典 續通志 皇朝通志 \
 Composition: c1789
