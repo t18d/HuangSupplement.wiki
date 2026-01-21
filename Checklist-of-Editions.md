@@ -140,6 +140,17 @@ Publication: 1902–12 \
 
 See「《北洋官報》研究」.
 
+## 備急千金要方
+Composition: a681
+
+See「孫思邈生平問題十二講之一——孫思邈生卒年考(下)」.
+
+https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0002202_%E5%82%99%E6%80%A5%E5%8D%83%E9%87%91%E8%A6%81%E6%96%B9%E4%B8%89%E5%8D%81%E5%8D%B7_%E5%94%90%E5%AD%AB%E6%80%9D%E9%82%88%E6%92%B0_%E5%AE%8B%E6%9E%97%E5%84%84%E7%AD%89%E6%A0%A1%E6%AD%A3_%E5%BD%B1%E5%AE%8B%E6%9C%AC%E5%8D%83%E9%87%91%E6%96%B9%E6%94%B7%E7%95%B0_%E6%97%A5%E6%9C%AC%E5%A4%9A%E7%B4%80%E5%85%83%E5%A0%85_%E5%A4%9A%E7%B4%80%E5%85%83%E6%98%95_%E5%B0%8F%E5%B3%B6%E5%B0%9A%E8%B3%AA%E7%B8%BD%E9%96%B1_%E6%97%A5%E6%9C%AC%E5%BD%B1%E5%AE%8B%E5%88%BB%E6%9C%AC.pdf
+
+> 馮1483 影宋刻本: a1279
+
+See「孫思邈《備急千金要方》的版本考查」.
+
 ## 璧水群英待問會元
 Composition: s.xiii med.
 
