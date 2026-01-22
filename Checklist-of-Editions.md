@@ -3616,6 +3616,19 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000615_%E9%87%8D%E5%8
 
 See further「《諸病源候論》版本流傳考」.
 
+## 朱子語類
+Composition: a1200
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999008576
+
+> 03459 明翻成化九年刋本: 1473
+
+See「明成化九年（1473）江西藩司覆宋刊本《朱子語類》及其翻刻本考述」.
+
+https://annas-archive.li/md5/1f5232d9761d95d375ccd0a66f614766
+
+> (normalised) variant readings in the Korean copy
+
 ## 資暇集
 Composition: a873
 
