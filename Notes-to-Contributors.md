@@ -1,24 +1,36 @@
-<p align="right">… die Nachweisung des Schriftstellers der ein <br> jedes Wort gebraucht hat, eine chronologische <br> Bestimmung enthalten müsse: es folgt also, <br> dass nicht der erste, der beste; sondern der <br> älteste als erste Auctorität für das Wort, das <br> zur Sprache kommt, angeführt werden muss <br> <br> <strong>—F. Passow</strong></p>
+<p align="right"><em>… die Nachweisung des Schriftstellers, <br>
+der ein jedes Wort gebraucht hat, eine <br>
+chronologische Bestimmung enthalten müsse: <br>
+es folgt also, dass nicht der erste, der beste; <br>
+sondern der älteste als erste Auctorität <br>
+für das Wort, das zur Sprache <br>
+kommt, angeführt werden muss</em> <br>
+<br>
+<strong>—F. Passow</strong></p>
 
 &nbsp;  
 &nbsp;  
 You are encouraged to start by picking an [open issue](https://github.com/t18d/HuangSupplement/issues) and request that it be assigned to you, or try your hand at one of the [draft entries](https://github.com/t18d/HuangSupplement/blob/main/scratch/wip.csv).
 
-For things not covered here or in Conventions, follow the _New Hart’s Rules_.
+For things not covered here or in the Conventions, follow the _New Hart’s Rules_.
 
-## calendars
+## Calendars
 
 ### year to year
-Use a table such as the one in Fang and Fang (2013) to convert years from the Chinese calendar. Do not confuse it with the similarly titled Wan, Wan and Ch’en (1978 and repr.), which is deliberately inaccurate, or Ch’en (2019), a mere compendium of monarchs.
+Use Fang and Fang (2013) to convert years from the Chinese calendar. 
 
-- Fang, Shih-ming, and Fang Hsiao-fen, _Chung kuo li shih chi nien piao_ (Shanghai, 2013).
+- Fang and Fang, 中國歷史紀年表 (Shanghai, 2013).
+
+> [!WARNING]
+> Do not confuse it with the similarly titled Wan, Wan and Ch’en (1978 and repr.), which is deliberately inaccurate, or Ch’en (2019), a mere compendium of monarchs.
 
 ### day to day
 - [兩千年中西曆轉換](https://sinocal.sinica.edu.tw/) 
 
-See further Chang,「古代紀時考述」.
+> [!TIP]
+> See further Chang, ‘古代紀時考述’, 儒家典籍與思想研究, 9 (2017), 221–301.
 
-## diacritics
+## Diacritics
 
 1. Check the code in https://www.unicode.org/charts/PDF/U0300.pdf
 2. Convert to character using https://r12a.github.io/app-conversion/
