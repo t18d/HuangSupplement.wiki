@@ -30,6 +30,21 @@ Use Fang and Fang (2013) to convert years from the Chinese calendar.
 > [!TIP]
 > See further Chang, ‘古代紀時考述’, 儒家典籍與思想研究, 9 (2017), 221–301.
 
+## Chinese, pre-modern
+
+One can’t do serious work on Mandarin Chinese without mastering the classical language. Start with the following:
+
+- the standard grammars, viz. Yang and He (2001), Pulleyblank (1995) and Chou (1959–62).
+- Meng, 之乎者也非口語論 (Nanking, 2017).
+- Herforth, [Basic references for pre-Han and Han Chinese](https://github.com/t18d/HuangSupplement/blob/main/assets/Basic%20references%20for%20pre-Han%20and%20Han%20Chinese.pdf), 2013.
+- Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250) (Stockholm, 1954).
+
+> [!TIP]
+> These two cover the same ground. Chang was responsible for two fascicles in Wang et al. so the other fascicles may offer better analysis than Chang (2023).
+> 
+> - Wang et al., 王力古漢語字典 (Peking, 2000).
+> - Chang, 古漢語大字典 (Peking, 2023).
+
 ## Diacritics
 
 1. Check the code in https://www.unicode.org/charts/PDF/U0300.pdf
@@ -42,66 +57,42 @@ Use Fang and Fang (2013) to convert years from the Chinese calendar.
 3. e 0306 0307
 4. Convert as Hex/UTF-32
 
-## Japanese lexicography, early
+## Dictionaries
+
+When a lemma is attested in a later edition of a dictionary, see if you can trace it to an earlier edition. Use [Uchida (2013)](http://hdl.handle.net/10112/7597) as a guide.
+
+## Japanese lexicography, earlier
 
 [_Genkai_](https://catalog.hathitrust.org/Record/008399961) | [Web _Genkai_](https://www.babelbible.net/genkai/genkai.cgi?mode=help&no=1)
 
-[Japanese language studies in the Shōwa period: a guide to Japanese reference and research materials](https://quod.lib.umich.edu/c/cjs/ahc4455.0001.001/--japanese-language-studies-in-the-showa-period-a-guide)
+[Heibonsha _Daijiten_](https://catalog.hathitrust.org/Record/007169330)
 
-[_Daijiten_](https://catalog.hathitrust.org/Record/007169330)
+> [!TIP]
+> See further [Japanese language studies in the Shōwa period: a guide to Japanese reference and research materials](https://quod.lib.umich.edu/c/cjs/ahc4455.0001.001/--japanese-language-studies-in-the-showa-period-a-guide).
 
-> Heibonsha, US access only
-
-## editions of dictionary
-
-If a word is first attested in a later edition of a dictionary, try and trace it to the earliest edition you can lay hands on.
-
-Use [Uchida (2013)](http://hdl.handle.net/10112/7597) as a guide.
-
-## joint authorship
-
-Use an en-dash between names of joint authors:
-```
-…,汪榮寶–葉瀾『新爾雅·釋法』33,
-```
-
-## numerals
+## Numerals
 
 [On the “Hangzhou-style” Numerals in ISO/IEC 10646-1](https://unicode.org/L2/L2000/Hangzhou.pdf)
 
-## periodicals
+## Periodicals
 
-With byline:
-```
-…,"A. Williamson in『六合叢談』1/3, 7",…
-```
+- Year goes in the Year column.
+- Cell should be quoted when it contains a comma.
 
-* Year to be omitted because it’ll be in the Year column anyway.
-* Cell to be quoted when it contains a comma.
+**Example:**
 
-Unsigned item:
-```
-…,"『六合叢談』1/8, 9",…
+```csv
+# p. 1 of 文牘 in issue 127 of 學部官報
+…,『學部官報』127「文牘」1,…
 ```
 
-## pre-modern Chinese
-
-Make sure you don’t [reinvent the wheel](https://t18d.github.io/HuangSupplement/pitfalls/#reinventing-the-wheel):
-
-- Herforth, [Basic references for pre-Han and Han Chinese](https://github.com/t18d/HuangSupplement/blob/main/assets/Basic%20references%20for%20pre-Han%20and%20Han%20Chinese.pdf)†
-
-- Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250)
-
-&nbsp;  
-† These _supplement_ the grammars by Chou, Yang–He and Pulleyblank.
-
-## punctuation
+## Punctuation
 
 For Unicode lookalikes, use Latin punctuation in mixed contexts but [CJK punctuation](https://www.unicode.org/charts/PDF/U3000.pdf) in Chinese/Japanese-only contexts.
 
-Use corner brackets instead of italics to cite Chinese titles.
+Use corner brackets instead of italics when citing Chinese titles.
 
-## typography, transcribing
+## Typography
 
 Scan:
 
