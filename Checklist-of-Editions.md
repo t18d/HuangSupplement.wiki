@@ -1704,13 +1704,6 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See further「《履齋示兒編》的學術得失與版本流傳考略」.
 
-## _Manuel de la langue chinoise parlée_
-By Camille Imbault-Huart
-
-Publication: 1885
-
-https://www.google.com/books/edition/Manuel_de_la_langue_chinoise_parl%C3%A9e_a_l/WHYuAAAAYAAJ
-
 ## 馬氏文通
 Authors: 馬建忠&馬相伯
 
