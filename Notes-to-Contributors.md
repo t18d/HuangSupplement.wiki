@@ -75,7 +75,7 @@ When a lemma is attested in a later edition of a dictionary, see if you can trac
 Record the surname of western authors, not the fancy Chinese name they assumed:
 
 ```
-…,Ruggieri『天主聖教實錄』(Jap. Sin. I-54),
+…,Ruggieri『天主聖教實錄』20+ (Jap. Sin. I-54),
 ```
 
 ## Numerals
