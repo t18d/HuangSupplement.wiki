@@ -70,6 +70,14 @@ When a lemma is attested in a later edition of a dictionary, see if you can trac
 > [!TIP]
 > See further [Japanese language studies in the Shōwa period: a guide to Japanese reference and research materials](https://quod.lib.umich.edu/c/cjs/ahc4455.0001.001/--japanese-language-studies-in-the-showa-period-a-guide).
 
+## Names
+
+Record the surname of western authors, not the fancy Chinese name they assumed:
+
+```
+…,Ruggieri『天主聖教實錄』(Jap. Sin. I-54),
+```
+
 ## Numerals
 
 [On the “Hangzhou-style” Numerals in ISO/IEC 10646-1](https://unicode.org/L2/L2000/Hangzhou.pdf)
@@ -94,42 +102,33 @@ Use corner brackets instead of italics when citing Chinese titles.
 
 ## Typography
 
-Scan:
-
-![](https://github.com/user-attachments/assets/e97a5876-71a8-49c9-80d1-a0663a67d237)
-
-CSV:
-```
-批判,/,verb,1916,批判<sup>新</sup> … 評騭,赫美玲『官話』s.v. Criticize,
-```
-
-### small caps
-
-Scan:
-
-<img src="https://github.com/user-attachments/assets/f1e3f177-b2b3-47ba-a818-34f270201fae" width=50%>
+- Use [FSung and 部件檢索](http://fgwang.blogspot.com/) to reproduce the ideographs as closely as possible.
+- Study the following examples and others in the Supplement:
 
 &nbsp;  
-CSV:
+![An entry in Hemeling’s dictionary](https://github.com/user-attachments/assets/e97a5876-71a8-49c9-80d1-a0663a67d237)
 
-```
-Chorus, join
-```
-
-## western authors
-
-Give the surname for books:
-```
-Ruggieri『天主聖教實錄』
+```csv
+# Use markup for superscript, transcribe 隲 exactly, and preserve the capital ‘C’ in lemma
+…,批判<sup>新</sup> … 評隲,"Hemeling, _English–Chinese Dictionary_, s.v. Criticize",
 ```
 
-Otherwise, add the initial(s):
+&nbsp;  
+<img src="https://github.com/user-attachments/assets/f1e3f177-b2b3-47ba-a818-34f270201fae" width=50%>
+
+```csv
+# Use lowercase for small caps 
+…,"Chorus, join 齊唱",…
 ```
-…,"A. Williamson in『六合叢談』1/3, 7",…
+
+### warichu
+```csv
+# Transcribe warichu in this way
+…,"「<span class=""warichu"">咨劄</span>河南<span class=""warichu"">巡撫學司</span>鄧州𧕽業學堂准作爲中等蠶桑指出各節應由學司飭改補報文」",…
 ```
 
-## year of publication
+## Year
 
-Always record the year in which a source was first published. Periodical contributions, in particular, were sometimes republished in a book.
+Record the year in which a source was first published, not that of a reprint.
 
-Where the year of composition is known to be different from that of eventual publication, record the former in parentheses after the latter.
+Where the year of composition is known to be different from that of publication, record the former in parentheses after the latter.
