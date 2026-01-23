@@ -2777,7 +2777,10 @@ q.v. [繡像小說](#繡像小說)
 See further「關於《文明小史》的刊行時間」.
 
 ## 文選
-Compilation: a528
+Compilation: a528 \
+Commentary: a690
+
+See「李善生平及其著述考略」.
 
 8575: https://annas-archive.li/md5/1a83e04e9614418144f6c4eb97951741  
 平圖018205–018208: https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/117081KcrOL47
