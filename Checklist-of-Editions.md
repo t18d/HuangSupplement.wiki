@@ -3598,6 +3598,19 @@ Composition: a1237 \
 
 See『「周禮訂義」研究』.
 
+## 周禮注疏
+Composition: a655
+
+https://annas-archive.li/md5/94d038d14d979e8dd6b4c5d6045d8476
+
+> 4921 紹興兩浙東路茶鹽司刻宋元遞修本
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9693a=xZ4Rm#1eF
+
+> 014146–77 紹熙間兩浙東路茶鹽司刊元明遞修本
+
+See further「《周禮注疏》分卷探析」&「賈公彥《周禮疏》研究」.
+
 ## 周易口義
 Transcript: a1056
 
