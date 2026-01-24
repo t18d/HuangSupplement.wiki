@@ -3601,7 +3601,8 @@ Composition: a1237 \
 
 See『「周禮訂義」研究』.
 
-## 周禮注疏
+## 周禮疏
+Alias: 周禮注疏, 周禮正義 \
 Composition: a655
 
 https://annas-archive.li/md5/94d038d14d979e8dd6b4c5d6045d8476
