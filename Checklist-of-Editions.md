@@ -1108,6 +1108,31 @@ https://www.digital.archives.go.jp/file/3611569.html or http://read.nlc.cn/allSe
 
 See further「『鶴林玉露』版本雜談」.
 
+## 紅樓夢
+脂批系統：
+
+https://annas-archive.li/md5/86e9f7ecf3719e4ad6a6342559ec5fd7
+
+> 己卯本: c1759
+
+https://annas-archive.li/md5/724ea951ae65b6121d4dd6f96b502282
+
+> 庚辰本: 1760
+
+紅樓夢系統:
+
+https://annas-archive.li/md5/8a2c08815fbc6ba4ba2788499a836446
+
+> 舒序本: c1789
+
+程本系統:
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=003290079
+
+> 19626 程甲本: 1791
+
+See further「高校圖書館紅樓夢版本收藏述略」.
+
 ## \[紅毛番話]
 Composition: ?a1837
 
