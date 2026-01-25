@@ -1109,7 +1109,7 @@ https://www.digital.archives.go.jp/file/3611569.html or http://read.nlc.cn/allSe
 See further「『鶴林玉露』版本雜談」.
 
 ## 紅樓夢
-脂批系統：
+脂本系統：
 
 https://annas-archive.li/md5/86e9f7ecf3719e4ad6a6342559ec5fd7
 
@@ -1123,7 +1123,7 @@ https://annas-archive.li/md5/724ea951ae65b6121d4dd6f96b502282
 
 https://annas-archive.li/md5/8a2c08815fbc6ba4ba2788499a836446
 
-> 舒序本: c1789
+> 舒序本: 1789
 
 程本系統:
 
