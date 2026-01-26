@@ -1133,6 +1133,8 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See further「高校圖書館紅樓夢版本收藏述略」.
 
+Ch’en Lin’s [hypothesis](https://blog.sina.com.cn/s/blog_4a4c11510102xdpr.html) about the 同文書局 edn is invalidated with the discovery of the 1884 edn; see「杜春耕藏同文書局初刊《增評補圖石頭記》考論」(Chang 2025). His case for forgery by T’ao, however, is unwittingly strengthened by「董康與己卯本及陶洙」(Shen 2022).
+
 ## \[紅毛番話]
 Composition: ?a1837
 
