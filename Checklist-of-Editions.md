@@ -302,6 +302,8 @@ Composition: 同治五年八月二十八日, ie 1866
 | 意必有好事者搨其文擕至中國與古金石文一一考核不難辨認而確知爲何時制作 (三月十一日) | reads 攜 for 擕 | yes | deleted |
 | Poem (四月二十二日) | 眞如孟郊詩… | 眞如李長吉詩… | deleted |
 
+See [Ch’en Lin on the possible censorship involved](http://archive.today/R6zV7) and「文人西游與西“學”東漸」.
+
 Early draft serialised in 1871’s 中國教會新報.
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001069105
