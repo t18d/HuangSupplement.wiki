@@ -435,6 +435,12 @@ https://commons.wikimedia.org/wiki/File:NLC511-023031404044254-48529_%E6%9C%80%E
 
 See「《大清民律草案》編訂考」(but note that 宣統三年正月九月 was 1911, not 1912; 宣統二年十二月 was 1911, not 1910).
 
+## 大唐衆經音義
+Alias: 玄應音義 \
+Composition: a663
+
+See further『大唐衆經音義校注·前言』.
+
 ## 大元聖政國朝典章
 q.v. [元典章](#元典章)
 
