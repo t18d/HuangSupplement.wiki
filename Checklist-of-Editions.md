@@ -1639,6 +1639,16 @@ See further『神父的新裝』, 1–10.
 
 See further「《禮拜六》週刊研究」.
 
+## 禮記注
+
+https://annas-archive.li/md5/b37ac07b850ce7a710bf058b0f3149ea
+
+> 843 淳熙四年撫州公使庫刻本: c1177
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000030
+
+> 08640 两浙东路茶盐司绍熙三年刻宋元递修本 (aka 越刊八行本): c1192
+
 ## 隸辨
 Cutting: 康熙戊戌秋九月, ie 1718
 
