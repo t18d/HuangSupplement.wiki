@@ -2746,6 +2746,15 @@ https://gallica.bnf.fr/ark:/12148/btv1b52501696c
 
 See『童幼教育今註』.
 
+## 圖書編
+Composition: c1577
+
+https://www.digital.archives.go.jp/file/1084514.html
+
+> 子130-0001 萬曆癸丑二月敘刋本: 1613
+
+See further「章潢《圖書編》研究」&「章潢《圖書編》研究 ——明中晚期的經世著作與西學東漸圖像交流」(two dissertations from 2017!).
+
 ## 萬國公報
 Publication: 1868–1907
 
