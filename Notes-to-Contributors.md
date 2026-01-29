@@ -45,6 +45,13 @@ One can’t do serious work on Mandarin Chinese without mastering the classical 
 > - Wang et al., 王力古漢語字典 (Peking, 2000).
 > - Chang, 古漢語大字典 (Peking, 2023).
 
+To consult native speakers’ intuitions, the first port of call is:
+
+- Tsung et al. (eds), 故訓匯纂 (Peking, 2003).
+
+> [!WARNING]
+> The _yeh_-less glosses can’t be recovered from the lemmata due to rule §3.2.
+
 ## Diacritics
 
 1. Check the code in https://www.unicode.org/charts/PDF/U0300.pdf
