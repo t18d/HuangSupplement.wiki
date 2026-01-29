@@ -50,7 +50,7 @@ To consult native speakers’ intuitions, the first port of call is:
 - Tsung et al. (eds), 故訓匯纂 (Peking, 2003).
 
 > [!WARNING]
-> The _yeh_-less glosses can’t be recovered from the lemmata due to rule §3.2.
+> The _yeh_-less glosses can’t be recovered from this work due to rule §3.2.
 
 ## Diacritics
 
