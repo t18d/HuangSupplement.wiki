@@ -244,7 +244,7 @@ Publication: 1898-8-17 ~ 11-19
 See「“張之洞檔案”閲讀筆記之四：張之洞與《時務報》、《昌言報》——兼論張之洞與黄遵憲的關係」.
 
 ## _Chinese and English Dictionary_
-By Medhurst
+Author: Medhurst
 
 https://www.google.com/books/edition/Chinese_and_English_Dictionary/75JFAAAAcAAJ
 
@@ -496,13 +496,12 @@ Composition: 1583-6-19 (Zamponi)
 See [Per una nuova immagine del dizionario portoghese-cinese attribuito a Ricci e Ruggieri](https://www.academia.edu/18469660/Zamponi_R_2012_Per_una_nuova_immagine_del_dizionario_portoghese_cinese_attribuito_a_Matteo_Ricci_e_Michele_Ruggieri_In_Humanitas_Attualit%C3%A0_di_Ricci_Testi_fortuna_interpretazioni_ed_by_F_Mignini_Quodlibet_Macerata_pp_65_101?source=swp_share).
 
 ## _A Dictionary of the Chinese Language_
-By R. Morrison
-
+Author: Morrison \
 Phonology: M1
 
 See「19世紀以來西人文獻中的南北官話規範音」.
 
-### Part I: 字典
+Part I: 字典
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/5LE-AAAAcAAJ
 
@@ -516,7 +515,7 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_in/RyY
 
 > iii: 1823
 
-### Part II: 五車韻府
+Part II: 五車韻府
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/tbstS37c_uwC
 
@@ -526,11 +525,15 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAA
 
 > ii: 1822
 
-### Part III
+See further「馬禮遜『華英字典・五車韻府』版本系統和私藏『五車韻府』」.
+
+Part III
 
 https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/XoANI5aL2ocC
 
 > 1822
+
+See, most recently,『馬禮遜《華英字典》詞彙研究』.
 
 ## 狄公案
 q.v. [武則天四大奇案](#武則天四大奇案)
