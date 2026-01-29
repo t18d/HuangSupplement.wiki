@@ -265,7 +265,9 @@ https://www.google.com/books/edition/A_Chinese_and_English_Dictionary/v-id2N1huH
 
 ## _A Chinese–English Dictionary_
 Author: Giles \
-Phonology: 13 dialects 
+Phonology: 13 dialects
+
+See further「翟理斯《華英字典》的註音體系」.
 
 https://www.google.com/books/edition/A_Chinese_English_dictionary/ip5nSHMnzCMC \
 https://www.google.com/books/edition/A_Chinese_English_dictionary/835zC34d8PgC
@@ -278,7 +280,7 @@ https://archive.org/details/chineseenglishdi03gile
 
 > 2nd, 1912
 
-See further「翟理斯《華英字典》的註音體系」.
+See further「從翟理斯《華英字典》的修訂看國語的近代化」.
 
 ## _Chinese Poems_
 By Ruggieri
