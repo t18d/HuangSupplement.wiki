@@ -283,8 +283,7 @@ https://archive.org/details/chineseenglishdi03gile
 See further「從翟理斯《華英字典》的修訂看國語的近代化」.
 
 ## _Chinese Poems_
-By Ruggieri
-
+Author: Ruggieri \
 Composition: 1582–8
 
 https://archive.org/stream/JS-II-159/JS-2-159#page/n0/mode/1up
@@ -386,7 +385,7 @@ https://books.google.com/books/about/%E5%88%9D%E4%BD%BF%E6%B3%B0%E8%A5%BF%E7%B4%
 Composition: a1628
 
 ## 春秋經傳集解
-Postface dated 太康三年, ie c282
+Postface: 太康三年, ie c282
 
 https://annas-archive.li/md5/af7a1f69827af97d5c075bd3f3238d1d  
 https://annas-archive.li/md5/ce16bccda9f09fd3b04a313c4e619322
@@ -486,8 +485,7 @@ Composition: c1851 \
 See「《蕩寇志》研究」.
 
 ## 德英華文科學字典
-By Richard Wilhelm
-
+Author: Richard Wilhelm \
 1st edn: 1911
 
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
@@ -535,7 +533,7 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/Xo
 
 > 1822
 
-See, most recently,『馬禮遜《華英字典》詞彙研究』.
+See, most recently,『馬禮遜《華英字典》詞彙研究』&「馬禮遜《華英字典》收釋習語俗諺探略」.
 
 ## 狄公案
 q.v. [武則天四大奇案](#武則天四大奇案)
