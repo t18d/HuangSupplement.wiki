@@ -525,7 +525,7 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language/6zkOAA
 
 > ii: 1822
 
-See further「馬禮遜『華英字典・五車韻府』版本系統和私藏『五車韻府』」.
+See further「《華英字典·五車韻府》與明清字韻書關係考述」&「馬禮遜『華英字典・五車韻府』版本系統和私藏『五車韻府』」.
 
 Part III
 
