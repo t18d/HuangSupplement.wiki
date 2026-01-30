@@ -2868,6 +2868,15 @@ q.v. [繡像小說](#繡像小說)
 
 See further「關於《文明小史》的刊行時間」.
 
+## 文筌
+Composition: 至順三年七月, ie 1332
+
+https://commons.wikimedia.org/w/index.php?title=File:NCL-14585_%E6%96%B0%E5%88%8A%E5%A2%9E%E5%85%A5%E6%96%87%E7%AD%8C%E8%AB%B8%E5%84%92%E5%A5%A7%E8%AB%96%E7%AD%96%E5%AD%B8%E7%B5%B1%E5%AE%97.pdf&page=2
+
+> 14585 元麻沙坊刻本
+
+See「《文筌》：構建科舉背景下的文體學體系」.
+
 ## 文選
 Compilation: a528 \
 Commentary: a690
