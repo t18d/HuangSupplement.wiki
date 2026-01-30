@@ -2557,6 +2557,19 @@ https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=043754
 
 > 558･6 南宋前期刊: ?c1147
 
+## 泰西人身說槩
+Composition: c1634
+
+https://gallica.bnf.fr/ark:/12148/btv1b9002913n
+
+> Chinois 5130 明(?)鈔本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999004214
+
+> 01741 清鈔本 (‘錯漏較多’)
+
+See further「新發現的海內外現藏《泰西人身說概》諸版本考論」; note, however, that omission of the last stroke in 玄 doesn’t prove a pre-K’ang Hsi date (Huang 2024: 54).
+
 ## 泰西水法
 Authors: de Ursis & 徐光啓 \
 1st/3rd forewords & preface: 萬曆壬子夏, ie 1612
