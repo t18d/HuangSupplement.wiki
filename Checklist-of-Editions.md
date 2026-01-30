@@ -2080,6 +2080,11 @@ https://commons.wikimedia.org/w/index.php?title=File%253ASSID-13367026_%E5%85%A8
 
 > 聚珍版八卷本
 
+## 人身圖說
+Composition: a1638
+
+See「《泰西人身說概》與《人身圖說》研究」& s.v. [泰西人身說㮣](#泰西人身說㮣).
+
 ## 人生植物學
 
 https://commons.wikimedia.org/w/index.php?title=File:CADAL11105295_%E4%BA%BA%E7%94%9F%E6%A4%8D%E7%89%A9%E5%AD%B8.djvu&page=363
