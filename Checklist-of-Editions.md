@@ -2557,7 +2557,7 @@ https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=043754
 
 > 558･6 南宋前期刊: ?c1147
 
-## 泰西人身說槩
+## 泰西人身說㮣
 Composition: c1634
 
 https://gallica.bnf.fr/ark:/12148/btv1b9002913n
