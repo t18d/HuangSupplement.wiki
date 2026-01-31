@@ -243,6 +243,11 @@ Publication: 1898-8-17 ~ 11-19
 
 See「“張之洞檔案”閲讀筆記之四：張之洞與《時務報》、《昌言報》——兼論張之洞與黄遵憲的關係」.
 
+## 檉華館全集
+Cutting: 光緒七年十月, ie 1881
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=GBZX0301014093
+
 ## _Chinese and English Dictionary_
 Author: Medhurst
 
@@ -2943,6 +2948,11 @@ https://commons.wikimedia.org/w/index.php?title=File:NCPSSD-71020920_%E8%A5%BF%E
 Completion: 順治二年十一月十九日, ie 1646 \
 Ssu-k’u: 新法算書
 
+## 惜陰軒叢書
+Completion: c1846
+
+See「清代陝西三原藏書家李錫齡家世、生平考略」.
+
 ## 西遊記
 ### 繁本
 Foreword: 壬辰夏端四日, ie 1592
@@ -3094,7 +3104,7 @@ Composition: 康熙四十九年七月, ie 1710 \
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=312002085681
 
-> 惜陰軒叢書本
+> [惜陰軒叢書本](#惜陰軒叢書)
 
 See further「簡述《虛字說》的成書與體例」.
 
