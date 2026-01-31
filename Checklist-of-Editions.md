@@ -3680,6 +3680,19 @@ Foreword: 光緒弍拾壹年孟冬, ie 1895
 
 https://catalog.hathitrust.org/Record/008420253
 
+## 中外舊約章
+
+https://archive.org/details/treatiesconvent01chin
+
+> 1917 edn
+
+https://annas-archive.li/md5/2a646cbeabe2201223a2907b342b3947
+
+> facs. edn
+
+> [!WARNING]
+> The Wang (1957) edn contains translated documents and transcription errors.
+
 ## 中外新報
 寧波: 1854–58
 
