@@ -3088,6 +3088,16 @@ https://books.google.com/books/about/%E7%B9%A1%E5%83%8F%E5%B0%8F%E8%AA%AA.html?i
 
 > i–ix
 
+## 虛字說
+Composition: 康熙四十九年七月, ie 1710 \
+1st edn: 乾隆十一年六月, ie 1746
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=312002085681
+
+> 惜陰軒叢書本
+
+See further「簡述《虛字說》的成書與體例」.
+
 ## 續金瓶梅
 Composition: a1661
 
