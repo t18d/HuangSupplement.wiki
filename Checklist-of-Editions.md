@@ -1484,6 +1484,9 @@ Intermediary: Yamanōchi Masaaki (1905) \
 
 https://commons.wikimedia.org/w/index.php?title=File%253ANLC416-12jh005477-44449_%E7%B6%93%E6%BF%9F%E5%AD%B8%E6%A6%82%E8%AB%96.pdf&page=487
 
+## 精衛石
+Composition: c1906
+
 ## 經義考
 Composition: c1699
 
