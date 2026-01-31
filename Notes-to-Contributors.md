@@ -107,6 +107,11 @@ For Unicode lookalikes, use Latin punctuation in mixed contexts but [CJK punctua
 
 Use corner brackets instead of italics when citing Chinese titles.
 
+## Subject bibliographies
+
+- Hsü, ‘晚清『四書』學著述及其出版研究’, doctoral thesis, 華東師範大學, 2016.
+- Ts’ao, ‘明代中後期四書學研究’, doctoral thesis, 山東大學, 2023, esp. 27.
+
 ## Typography
 
 - Use [FSung and 部件檢索](http://fgwang.blogspot.com/) to reproduce the ideographs as closely as possible.
