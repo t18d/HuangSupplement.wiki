@@ -2,7 +2,7 @@ _Books published after 1900 are not included if the edition cited can be readily
 
 _For works that are first attested in the Ming_ Tao-tsang, _see also_ The Taoist Canon. _For the T’ung numbering of pseudepigrapha, see Appendix 2 of_ 清代文獻辨偽學研究.
 
-_Authorship is only stated in controversial cases or where disambiguation is called for._
+_Authorship is only stated in controversial cases or where disambiguation is called for. HTML-based sources were backed up in archive.today the same day they were accessed_
 
 ## 愛日精廬藏書志
 
