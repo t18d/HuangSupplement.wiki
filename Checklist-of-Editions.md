@@ -1617,15 +1617,17 @@ https://www.shuge.org/view/kun_yu_quan_tu/
 See「南懷仁在華事跡考」.
 
 ## 坤輿萬國全圖
-By Ricci
-
 Publication: 1602
+
+https://www.shuge.org/view/kun_yu_wan_guo_quan_tu/
+
+> 原刻本 + 摹本
 
 https://annas-archive.li/md5/8a21a8ffaa62c857e2e11accc6ab161a
 
-> editio princeps of the text: 2001
+> normalised edn of text
 
-For different versions of the map, see most recently [奧地利藏《坤輿萬國全圖》的版本問題](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf).
+See, most recently,[奧地利藏《坤輿萬國全圖》的版本問題](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf).
 
 ## 困學紀聞
 Composition: 1279–87
