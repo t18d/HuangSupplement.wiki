@@ -1627,7 +1627,7 @@ https://annas-archive.li/md5/8a21a8ffaa62c857e2e11accc6ab161a
 
 > normalised edn of text
 
-See, most recently,[奧地利藏《坤輿萬國全圖》的版本問題](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf).
+See, most recently,「[奧地利藏《坤輿萬國全圖》的版本問題](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/02wangyao.pdf)」27.
 
 ## 困學紀聞
 Composition: 1279–87
