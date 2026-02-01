@@ -1590,6 +1590,15 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「《白氏六帖》及其續書研究」.
 
+## 口鐸日抄
+Compilation: a1647
+
+https://gallica.bnf.fr/ark:/12148/btv1b90062085
+
+> Chinois 7114
+
+See _Kouduo richao. Li Jiubiao’s_ Diary of Oral Admonitions. _A Late Ming Christian Journal_.
+
 ## 快雪堂集
 See「馮夢禎年譜及詩文繫年」in [馮夢禎研究](http://ir.lib.scu.edu.tw:8080/bitstream/987654321/11729/1/104SCU00045015-001.pdf) for dating of individual writings.
 
