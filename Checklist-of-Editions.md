@@ -836,7 +836,7 @@ Publication: 道光十二年, ie c1832
 
 See『基督教傳教士與近現代漢語新詞』120n59.
 
-https://catalogue.nla.gov.au/catalog/386486
+https://catalogue.nla.gov.au/catalog/386486 or https://bible.fhl.net/ob/nob.html?book=121
 
 > LMS 282
 
