@@ -831,6 +831,12 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%8F%A4%E7%B6%93%E8%A7%A3%E5%8C%
 
 > one preface dated 同治十三年八月, ie 1874
 
+## 古聖奉神天啟示道家訓
+
+https://catalogue.nla.gov.au/catalog/386486
+
+> LMS 282
+
 ## 古詩為焦仲卿妻作
 Prototype:『藝文類聚·後漢焦仲卿妻劉氏為姑所遣時人傷之作詩』  
 Composition: 422–583
