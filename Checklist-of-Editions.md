@@ -3706,6 +3706,10 @@ https://commons.wikimedia.org/w/index.php?title=File%253ANLC416-14jh005190-68784
 
 See further「章士釗《中等國文典》考述」.
 
+## 中國教會新報
+
+See「耶儒對話與融合——《教會新報》（1868–1874）研究」.
+
 ## 中國新報
 Publication: 1907–8
 
