@@ -3306,6 +3306,13 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 
 See further [衛三畏在漢語語言學上的貢獻](https://kansai-u.repo.nii.ac.jp/record/12373/files/KU-1100-20130327-02.pdf).
 
+## 𠸄咭唎國新出種痘竒書
+Publication: 嘉慶十年六月, ie 1805
+
+https://catalogue.nla.gov.au/catalog/1897203
+
+> LMS 257
+
 ## 英文書翰鑰
 Preface: July 1910
 
