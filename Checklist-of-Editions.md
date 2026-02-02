@@ -2,7 +2,7 @@ _Books published after 1900 are not included if the edition cited can be readily
 
 _For works that are first attested in the Ming_ Tao-tsang, _see also_ The Taoist Canon. _For the T’ung numbering of pseudepigrapha, see Appendix 2 of_ 清代文獻辨偽學研究.
 
-_Authorship is only stated in controversial cases or where disambiguation is called for. HTML-based sources were backed up in archive.today the same day they were accessed_
+_Authorship is only stated in controversial cases or where disambiguation is called for. HTML-based sources were backed up in archive.today the same day they were recorded._
 
 ## 愛日精廬藏書志
 
@@ -2817,6 +2817,13 @@ https://www.digital.archives.go.jp/file/1084514.html
 > 子130-0001 萬曆癸丑二月敘刋本: 1613
 
 See further「章潢《圖書編》研究」&「章潢《圖書編》研究 ——明中晚期的經世著作與西學東漸圖像交流」(two dissertations from 2017!).
+
+## 萬國地理全集
+Composition: a1844
+
+https://annas-archive.li/md5/f3433dd979e7cdad8729d40c64c655bb
+
+> normalised edn
 
 ## 萬國公報
 Publication: 1868–1907
