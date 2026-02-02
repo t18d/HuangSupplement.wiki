@@ -538,7 +538,7 @@ https://www.google.com/books/edition/A_Dictionary_of_the_Chinese_Language_Eng/Xo
 
 > 1822
 
-See, most recently,『馬禮遜《華英字典》詞彙研究』&「馬禮遜《華英字典》收釋習語俗諺探略」.
+See, most recently,「馬禮遜《華英字典》研究」&「馬禮遜《華英字典》收釋習語俗諺探略」.
 
 ## 狄公案
 q.v. [武則天四大奇案](#武則天四大奇案)
