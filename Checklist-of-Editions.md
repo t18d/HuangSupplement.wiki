@@ -832,6 +832,9 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%8F%A4%E7%B6%93%E8%A7%A3%E5%8C%
 > one preface dated 同治十三年八月, ie 1874
 
 ## 古聖奉神天啟示道家訓
+Publication: 道光十二年, ie c1832
+
+See『基督教傳教士與近現代漢語新詞』120n59.
 
 https://catalogue.nla.gov.au/catalog/386486
 
