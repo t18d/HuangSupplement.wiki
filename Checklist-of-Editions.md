@@ -2223,7 +2223,7 @@ See further「清季一個外交家的西洋社會觀」.
 
 https://commons.m.wikimedia.org/wiki/Category:Scans_from_the_Seikado_Bunko_Library
 
-> Seikado’s 220+ deletion requests were discussed at https://commons.m.wikimedia.org/wiki/Commons:Village_pump/Copyright/Archive/2023/03#Scans_of_ancient_books.
+> Seikado’s 220+ deletion requests were discussed [here](https://commons.m.wikimedia.org/wiki/Commons:Village_pump/Copyright/Archive/2023/03#Scans_of_ancient_books).
 
 ## 商務書館華英音韻字典集成
 https://www.google.com/books/edition/%E8%8F%AF%E8%8B%B1%E9%9F%B3%E9%9F%BB%E5%AD%97%E5%85%B8%E9%9B%86%E6%88%90/NItDAQAAMAAJ
@@ -3107,6 +3107,13 @@ Publication: 1915–26 (monthly/quarterly/randomly)
 https://commons.wikimedia.org/wiki/Category:La_Jeunesse
 
 See「《新青年》雜誌編輯出版史實考略」.
+
+## 新唐書
+Completion: 嘉祐五年六月, ie 1060
+
+[静嘉堂本](#静嘉堂文庫)
+
+> S035 南宋初刋、南宋前期修本
 
 ## 新文化辭書
 1st edn: 民國十二年十月, ie 1923  
