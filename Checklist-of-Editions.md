@@ -2297,7 +2297,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 https://annas-archive.li/md5/635008b8f07f2b20e8cba394b3a9b2cf
 
-> 消閒居修訂本十二樓: a1680
+> 消閒居修訂本十二樓（闕卷四葉十七）: a1680
 
 See「李漁生卒年考證補苴」&『李漁全集』ix「點校說明」.
 
