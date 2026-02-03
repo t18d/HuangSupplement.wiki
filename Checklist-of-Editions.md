@@ -2741,6 +2741,11 @@ https://gallica.bnf.fr/ark:/12148/btv1b90061720
 
 > Chinois 6709
 
+## 天主降生言行紀像
+Publication: c1634
+
+https://bible.fhl.net/ob/nob.html?book=273
+
 ## 天主教要
 Rev. edn: 1605
 
@@ -2767,9 +2772,8 @@ https://annas-archive.li/md5/18c4d8c78c55639efaedee9b9cfa49ec
 > Borgia Cinese 336.5
 
 ## 天主實錄
-By Ruggieri
-
-Preface dated 萬曆甲申八月望後三日, ie 1584-9-21
+Author: Ruggieri \
+Preface: 萬曆甲申八月望後三日, ie 1584-9-21
 
 https://archive.org/stream/JSI189/JS-I-189#page/n0/mode/1up
 
