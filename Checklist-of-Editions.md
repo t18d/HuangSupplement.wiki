@@ -757,6 +757,15 @@ https://www.digital.archives.go.jp/file/1079060.html
 ## 改造
 q.v. [解放與改造](#解放與改造)
 
+## 高厚蒙求
+三集: 嘉慶己巳鐫, ie c1809
+
+https://www.digital.archives.go.jp/file/1075987.html
+
+> 305-0229
+
+See further「近代科技先驅徐朝俊之《高厚蒙求》」.
+
 ## 格物入門
 Author: WAP Martin
 
@@ -1003,7 +1012,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 See further「王大海《海島逸志》研究」.
 
 ## 海國圖志
-By 林&魏
+Authors: 林&魏
 
 First preface dated 道光二十有二載嘉平月, ie 1843-1, but Wei was getting ahead of himself; see [《海國圖志》初刻本刊行年代新考](https://www2.kansai-u.ac.jp/shkky/wakumon/no-46/04zhuangqinyong.pdf), 53–4.
 
@@ -1030,7 +1039,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 Each edition saw multiple revised(?) reprints; see  [『海国図志』版問題続考 : 新たな版区別の発見と諸 版間の継承関係](https://doi.org/10.18910/94805), p. 229 (the author, however, doesn’t distinguish between substantive readings and accidentals).
 
 ## 海國聞見錄
-Preface dated 雍正八年仲冬望日, ie 1730-12-24
+Preface: 雍正八年仲冬望日, ie 1730-12-24
 
 ## 海錄
 
@@ -1073,9 +1082,8 @@ https://commons.m.wikimedia.org/wiki/File:NCL-00988_%E6%BC%A2%E9%9A%B8%E5%AD%97%
 See further「《漢隸字源》版本考」.
 
 ## 漢洋合字彙
-By J. A. Gonçalves
-
-Publication: 1833  
+Author: J. A. Gonçalves \
+Publication: 1833 \
 Phonology: M3 (Peking)
 
 https://bibliotecadigital.bnp.gob.pe/items/78d32da6-0fb4-4609-a523-7a4207b8ffbd  
