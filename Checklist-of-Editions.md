@@ -2288,6 +2288,18 @@ https://commons.m.wikimedia.org/wiki/File:NLC416-09jh004289-40837_%E6%96%BD%E5%8
 
 > 廣益書局民國三十六年三月新二版, ie 1947
 
+## 十二樓
+Alias: 覺世名言 \
+Foreword: 順治戊戌中秋日, ie 1658
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412000001068
+
+> A00920 順治戊戌序刋本覺世名言
+
+https://annas-archive.li/md5/635008b8f07f2b20e8cba394b3a9b2cf
+
+> 消閒居修訂(?)本十二樓
+
 ## 十七國憲法正文彙纂
 Publication: 光緒三十三年正月, ie 1907
 
