@@ -2248,6 +2248,15 @@ Publication: 1919–24
 ## 神相全編
 Pseudepigrapha: Ming
 
+## 聖朝破邪集
+Compilation: c1640
+
+See「《聖朝破邪集》研究」.
+
+https://www.digital.archives.go.jp/file/1077798.html
+
+> 307-0094 安政乙卯冬刋本: c1855
+
 ## 聖經約錄
 Author: Ricci \
 Publication: 1605
