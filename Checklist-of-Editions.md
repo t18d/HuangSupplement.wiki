@@ -3358,7 +3358,7 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=18
 
 > 1st edn, 1908
 
-## 英華韵府歷階
+## 英華韵府歴階
 Author: S. Wells Williams \
 Phonology: M1
 
@@ -3368,7 +3368,7 @@ https://www.library.gov.mo/chnoldbook/#/book/b34kdhxeaza42su/0-1
 
 https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 
-> searchable by lemma
+> searchable
 
 See further [衛三畏在漢語語言學上的貢獻](https://kansai-u.repo.nii.ac.jp/record/12373/files/KU-1100-20130327-02.pdf).
 
