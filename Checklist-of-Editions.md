@@ -228,6 +228,19 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「《冊府元龜》研究」.
 
+## 測量法義
+Translation: c1607
+
+https://commons.wikimedia.org/w/index.php?title=File:Shanghai_%E5%BE%90%E6%96%87%E5%AE%9A%E9%9B%9C%E8%91%97%E4%B8%8D%E5%88%86%E5%8D%B7.pdf&page=32
+
+> 342031–35 徐文定雜著本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999011140
+
+> 05200 天學初函本: c1629
+
+See further「《測量法義》在中國：翻譯、傳播與發展」.
+
 ## 插增田虎王慶忠義水滸傳
 古本小說集成：萬曆二十二年（1594）前
 
