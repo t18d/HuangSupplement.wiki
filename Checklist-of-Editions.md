@@ -1750,6 +1750,11 @@ Composition: a1238
 
 See「錢時及其《兩漢筆記》研究」.
 
+## 列子
+Composition: Chin
+
+See now『《列子》的語言與編著年代』.
+
 ## 柳河東集
 Composition: a819
 
