@@ -3377,6 +3377,14 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 
 See further [衛三畏在漢語語言學上的貢獻](https://kansai-u.repo.nii.ac.jp/record/12373/files/KU-1100-20130327-02.pdf).
 
+## 英華字典
+Author: I. M. Condit \
+Publication: 1882
+
+https://www.google.com/books/edition/English_and_Chinese_Reader/PS5LAAAAIAAJ
+
+> bound with a Reader
+
 ## 𠸄咭唎國新出種痘竒書
 Publication: 嘉慶十年六月, ie 1805
 
