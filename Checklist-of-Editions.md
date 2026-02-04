@@ -2062,6 +2062,12 @@ https://taiwanebook.ncl.edu.tw/pdfjs/web/viewer.html?file=/ebkFiles/NTUL-9900013
 
 > 民國六年十一月初版, ie 1917
 
+## 清代澳門中文檔案彙編
+
+https://www.macaudata.mo/showbook?bno=b000403
+
+> searchable edn
+
 ## 清代詩文集彙編
 
 https://annas-archive.li/md5/60c8eb2b337ac2523892932bf553278f
