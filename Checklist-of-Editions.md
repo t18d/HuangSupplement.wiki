@@ -3222,6 +3222,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See further「簡述《虛字說》的成書與體例」.
 
+## 徐文定公集
+Publication: 1896
+
+This and 增訂徐文定公集 contain much forgery; see『徐光啓集·凡例』.
+
 ## 續金瓶梅
 Composition: a1661
 
