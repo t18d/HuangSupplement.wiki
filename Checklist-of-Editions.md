@@ -2746,6 +2746,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=&indexName=d
 
 > 09619 詩一卷雜文一卷紹熙三年曾集刻本, ie c1192
 
+## _Technical Terms, English and Chinese_
+Publication: 1904
+
+https://www.google.com/books/edition/Technical_Terms/KqNjrcvLb6cC
+
 ## 天方至聖實錄
 Composition: 甲辰正月, ie 1724
 
