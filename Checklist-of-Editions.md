@@ -748,6 +748,16 @@ https://commons.wikimedia.org/wiki/Category:%E5%A9%A6%E5%A5%B3%E9%9B%9C%E8%AA%8C
 
 > 1915–25
 
+## 噶喇吧紀略
+Composition: c1744 \
+Publication: 乾隆戊辰孟秋, ie 1748
+
+See [清代前期吧地華僑游記概觀](https://www.world10k.com/blog/?p=2964).
+
+https://annas-archive.li/md5/9f9e9f0fee203d82c6d294c4d9e4c7ba
+
+> normalised edn
+
 ## 陔餘叢考
 
 https://www.digital.archives.go.jp/file/1079060.html
