@@ -1589,6 +1589,13 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 
 > 305-0269 天啟二年刋本
 
+## 可經堂集
+Composition: a1645
+
+https://commons.wikimedia.org/w/index.php?title=File%253A%E5%9B%9B%E5%BA%AB%E7%A6%81%E7%87%AC%E6%9B%B8%E5%8F%A2%E5%88%8A_%E9%9B%86%E9%83%A8_%E7%AC%AC072%E5%86%8A.pdf&page=38
+
+> SB/810.69/2813 順治刋本
+
 ## 可齋類稿
 雜稿: 淳祐壬子夏, ie 1252 \
 續稿: 寶祐甲寅四月, ie 1254
