@@ -3304,11 +3304,17 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=
 See further「新發現《野叟曝言》同治抄本考述」.
 
 ## 一層樓
-Composition: c1865  
-Editio princeps: 1938  
+Composition: c1865 \
+Editio princeps: 1938 \
 Translation: 1963
 
 See「尹湛納希小說傳播研究」.
+
+## 醫學英華字釋
+Alias: _A Medical Vocabulary in English and Chinese_ \
+Publication: 1858
+
+https://www.google.com/books/edition/A_medical_vocabulary_in_English_and_Chin/d4KHeOFWUrAC
 
 ## 譯書彙編
 Publication: 1900–3
