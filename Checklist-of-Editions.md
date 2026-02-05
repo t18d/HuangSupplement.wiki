@@ -3113,6 +3113,10 @@ https://annas-archive.li/md5/49f00397df680a44c34f558362469ea7
 
 ## 小方壺齋輿地叢鈔
 
+kanji.zinbun.kyoto-u.ac.jp/kanseki?record=data/FA001379/tagged/0223015.dat
+
+> TOC
+
 https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0019416_%E5%B0%8F%E6%96%B9%E5%A3%BA%E9%BD%8B%E8%BC%BF%E5%9C%B0%E5%8F%A2%E9%88%94%E5%8D%81%E4%BA%8C%E5%B8%99_%E6%B8%85%E7%8E%8B%E9%8C%AB%E7%A5%BA%E7%B7%A8_%E6%B8%85%E5%85%89%E7%B7%92%E9%89%9B%E5%8D%B0%E6%9C%AC.pdf
 
 > 朱續0640 正編初刻本: c1891
