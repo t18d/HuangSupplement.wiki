@@ -1105,7 +1105,7 @@ See further「《漢隸字源》版本考」.
 https://annas-archive.li/md5/8c5004d7ab527a3509cc16faed77bd98 \
 https://annas-archive.li/md5/bbe15c5dea444ca5b367270686665a31
 
-> 9592 北宋末南宋初刋南宋前期修本
+> 9592 紹興間刋南宋前期修本: a1162
 
 See further『《漢書》顏師古注研究』.
 
