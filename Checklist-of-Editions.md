@@ -1261,6 +1261,11 @@ https://commons.wikimedia.org/wiki/Category:%E5%8D%8E%E5%8C%97%E6%9C%88%E6%8A%A5
 
 See further「首次發現的《華北月報》與華北一詞的濫觴」.
 
+## 華英通用雜話
+Publication: 1843
+
+https://www.google.com/books/edition/Hua_Ying_tongyong_zahua_Shang_juan/LxVaAAAAcAAJ
+
 ## 華英字典集成
 
 https://www.google.com/books/edition/An_English_and_Chinese_Dictionary/xhcXAAAAYAAJ
