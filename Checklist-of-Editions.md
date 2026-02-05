@@ -41,6 +41,18 @@ See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b
 
 https://annas-archive.li/md5/6e2221ee0fb8e732519a4a405d9ffaa3
 
+## 澳門新聞紙
+
+https://commons.wikimedia.org/w/index.php?title=File:Shanghai_%E6%BE%B3%E9%96%80%E6%96%B0%E8%81%9E%E7%B4%99%E4%B8%8D%E5%88%86%E5%8D%B7.pdf
+
+> T03982–87 鄧邦述跋鈔本: c1917
+
+https://annas-archive.li/md5/bdbbdde80356ce260bd18fadd618c441
+
+> normalised edn with English originals
+
+See『林則徐看見的世界：《澳門新聞紙》的原文與譯文』.
+
 ## _Arte de la lengua chio chiu_
 Phonology: mixed Hokkien
 
