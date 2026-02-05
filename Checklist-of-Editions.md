@@ -34,6 +34,13 @@ https://books.google.com/books?id=cNhxjiU7yxMC
 
 See [《澳門記略》版本研究](https://www.macaudata.mo/books/detail?bno=b000771).
 
+## 澳門憲報
+1867–1896: 澳門地捫憲報 \
+1896–1927: 澳門憲報 \
+1928–: 澳門政府公報
+
+https://annas-archive.li/md5/6e2221ee0fb8e732519a4a405d9ffaa3
+
 ## _Arte de la lengua chio chiu_
 Phonology: mixed Hokkien
 
