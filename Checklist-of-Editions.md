@@ -2,7 +2,7 @@ _Books published after 1900 are not included if the edition cited can be readily
 
 _For works that are first attested in the Ming_ Tao-tsang, _see also_ The Taoist Canon. _For the T’ung numbering of pseudepigrapha, see Appendix 2 of_ 清代文獻辨偽學研究.
 
-_Authorship is only stated in controversial cases or where disambiguation is called for. HTML-based sources were backed up in archive.today the same day they were recorded._
+_Authorship is only stated in controversial cases or where disambiguation is called for. Links were backed up in archive.today (for HTML) or the Wayback Machine (for PDFs) the same day they were cited._
 
 ## 愛日精廬藏書志
 
@@ -720,8 +720,7 @@ https://www.google.com/books/edition/An_American_Dictionary_of_the_English_La/NT
 See further ‘The encounter of English and Chinese lexicographical traditions: A genealogical study of Wilhelm Lobscheid’s _English and Chinese Dictionary_ (1866–1869)’.
 
 ## _English and Chinese Dictionary_
-Author: W. H. Medhurst
-
+Author: W. H. Medhurst \
 Phonology: M1
 
 https://www.google.com/books/edition/English_and_Chinese_dictionary/dFM3AQAAIAAJ
@@ -738,6 +737,8 @@ See「19世紀以來西人文獻中的南北官話規範音」.
 Publication: 1826
 
 https://www.google.com/books/edition/The_English_and_Chinese_Students_Assista/-zhXAAAAcAAJ
+
+See further [袁德輝其人其事考論](https://www.icm.gov.mo/rc/viewer/pdfViewerParts/10107/3958).
 
 ## 兒女英雄傳
 Composition: a1878
@@ -832,21 +833,6 @@ Publication: 1876–92
 https://commons.wikimedia.org/wiki/Category:%E6%A0%BC%E8%87%B4%E5%BD%99%E7%B7%A8
 
 See further「《格致匯編》創刊和停刊的緣由」.
-
-## _A Grammar of the Chinese Colloquial Language_
-… _Commonly Called the Mandarin Dialect_
-
-By Joseph Edkins
-
-Phonology: M3 (Nanking/Peking/Western)
-
-https://books.google.com/books?id=kRpEAQAAMAAJ
-
-> 1st edn, 1857
-
-https://books.google.com/books?id=Ka0yXAH5vowC
-
-> 2nd edn, 1864
 
 ## 古今情海
 
