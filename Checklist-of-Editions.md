@@ -1832,6 +1832,12 @@ See「[《六合丛谈》之缘起](http://www2.kansai-u.ac.jp/shkky/wakumon/no-
 
 https://annas-archive.li/md5/3407f789f63c42bddbe1c3b2bfdb1543
 
+## Lond. Or. 7418
+
+「上海開埠初期的華商外貿業——英國收藏的敦利商棧等簿冊文書並考釋」
+
+> normalised edn
+
 ## 龍龕手鏡
 Preface: 統和十五年七月一日, ie 997-8-6 \
 Phonology: mixed
@@ -1865,7 +1871,7 @@ See [壺山黃氏傳誌錄](http://www.zzszx.gov.cn/cms/html/zxzzswyh/2022-05-07
 q.v. [小方壺齋輿地叢鈔正編](#小方壺齋輿地叢鈔)
 
 ## 履齋示兒編
-Composition: preface dated 開禧元祀九月上浣, ie 1205
+Preface: 開禧元祀九月上浣, ie 1205
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000885
 
