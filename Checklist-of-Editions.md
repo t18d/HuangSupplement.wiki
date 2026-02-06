@@ -682,7 +682,7 @@ https://idp.bl.uk/references/PelliotChinois_V/
 For IV and V, the dating of the editors is followed. For the other volumes, the dating in _Tunhuang hsüeh ta tz’u tien_ is used.
 
 ## 俄漢合璧字彙
-By Попов
+Author: Попов
 
 https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA%D0%B8%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D1%96%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2/BWouAAAAYAAJ
 
@@ -690,11 +690,9 @@ https://www.google.com/books/edition/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%BE_%D0%BA
 
 See [俄羅斯漢學家記錄的清末官話](https://nccur.lib.nccu.edu.tw/handle/140.119/78081).
 
-### 俄漢合璧増補字彙
-
 https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ
 
-> 2nd edn, 1896
+> 2nd edn (俄漢合璧増補字彙), 1896
 
 ## _English and Chinese Dictionary_
 Author: Lobscheid
@@ -735,6 +733,11 @@ https://www.google.com/books/edition/English_and_Chinese_Dictionary/DVQ3AQAAIAAJ
 > ii: 1848
 
 See「19世紀以來西人文獻中的南北官話規範音」.
+
+## _The English and Chinese Student’s Assistant_
+Publication: 1826
+
+https://www.google.com/books/edition/The_English_and_Chinese_Students_Assista/-zhXAAAAcAAJ
 
 ## 兒女英雄傳
 Composition: a1878
