@@ -2264,6 +2264,19 @@ https://annas-archive.li/md5/3704aa7166512b7b17de4089a1314fb1
 
 > 至治新刋, ie a1323
 
+## 三山論學紀
+Composition: c1627
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412000001494
+
+> A01391 絳州本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999026326
+
+> 15638 杭州本
+
+See「艾儒略中文天主教著作版本綜考」.
+
 ## 三俠劍
 Composition: c1916 \
 Serialisation: 1928–1940s
