@@ -62,6 +62,14 @@ https://bipadi.ub.edu/digital/collection/manuscrits/id/29704
 
 See _The Language of the Sangleys: A Chinese Vernacular in Missionary Sources of the Seventeenth Century_.
 
+## 八閩通誌
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412000001463
+
+> 01359 弘治四年十一月序刋本: 1491
+
+See further「《八閩通誌》弘治萬曆版本考略」.
+
 ## 八旗通志
 八旗通志初集:
 
