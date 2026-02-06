@@ -276,6 +276,12 @@ Cutting: 光緒七年十月, ie 1881
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10023&showType=1&indexName=data_892&fid=GBZX0301014093
 
+## 池北偶談
+
+https://dl.ndl.go.jp/pid/2609534
+
+> 049.2-O153t 康熙辛巳書序刋本: c1701
+
 ## _Chinese and English Dictionary_
 Author: Medhurst
 
