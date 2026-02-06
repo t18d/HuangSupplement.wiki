@@ -3006,6 +3006,14 @@ https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E8%91%AF%E6%96%B9/tN09AQ
 
 > reprint, 1915
 
+## 王端毅奏議
+
+https://commons.wikimedia.org/w/index.php?title=File%253ANJlib-0110410-0001_%E5%A4%AA%E5%B8%AB%E7%8E%8B%E7%AB%AF%E6%AF%85%E5%85%AC%E5%A5%8F%E8%AD%B0%E5%8D%81%E4%BA%94%E5%8D%B7.pdf&page=9
+
+> 110410 正德辛巳九月序刋本: 1521
+
+See further「明王恕奏議集版本源流考」.
+
 ## 王雲五大辭典
 Publication: 1930
 
