@@ -3891,6 +3891,15 @@ https://annas-archive.li/md5/1f845c77b84e22a181e294344f5ec0a6
 
 See further「西夏文《貞觀政要》底本來源考」&「《貞觀政要》元、明刻本比較」.
 
+## 貞素齋集
+Composition: a1377
+
+https://commons.wikimedia.org/w/index.php?title=File%253AShanghai_%E8%8F%AF%E9%99%BD%E8%B2%9E%E7%B4%A0%E9%BD%8B%E9%9B%86%E5%85%AB%E5%8D%B7_copy_1.pdf
+
+> 790774–5 明鈔本華陽貞素集
+
+See further「《四庫全書》之《貞素齋集》“提要”辨正」.
+
 ## 偵探談二
 光緒二十九年十二月發行, ie 1904
 
