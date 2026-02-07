@@ -658,9 +658,9 @@ https://annas-archive.li/md5/fdd1400c26bc8d07076829bf72db6a0c
 
 > the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues: 癸巳年六月 – 戊戌年九月
 
-https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ
+https://ctext.org/wiki.pl?if=en&res=260921
 
-> 癸巳年九月 – 甲午年四月 (乙未刋)
+> with OCR layer
 
 ## 東遊叢錄
 Publication: 1902
@@ -3584,6 +3584,10 @@ Title page: 光緒十五年冬, ie c1889
 http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001071772
 
 > 地980/895
+
+https://www.shidianguji.com/zh/book/NLG312001071772
+
+> with OCR layer
 
 See further『傅雲龍日記』.
 
