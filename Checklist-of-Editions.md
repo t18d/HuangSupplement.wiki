@@ -829,6 +829,10 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 > 科10 9956 戊辰仲春月刋本: 1868
 
+https://catalog.hathitrust.org/Record/100066239
+
+> 184@34@2–6 searchable edn
+
 ## 格致草
 1st edn: 1635–40s \
 Rev. edn: 1648
