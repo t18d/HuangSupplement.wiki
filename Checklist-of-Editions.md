@@ -653,7 +653,7 @@ Publication: 民國61, ie 1972
 https://commons.m.wikimedia.org/w/index.php?title=File:SSID-10483965_%E8%BF%91%E4%BB%A3%E4%B8%AD%E5%9C%8B%E5%8F%B2%E6%96%99%E5%8F%A2%E5%88%8A_762_%E6%9D%B1%E5%A1%BE%E7%BA%8C%E9%9B%86.pdf&page=242
 
 ## 東西洋考
-Foreword dated 萬曆丁巳嘉平月之廿日, ie 1618
+Foreword: 萬曆丁巳嘉平月之廿日, ie 1618
 
 https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F1000000000000097754&ID=&NO=1&TYPE=JPEG&DL_TYPE=pdf
 
@@ -662,18 +662,22 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 See「四庫本《東西洋考》版本考述」.
 
 ## 東西洋考每月統記傳
-Publication: 1833–39
-
-See now「《察世俗每月統記傳》《東西洋考每月統記傳》最後三期之發現」.
+Editors: Gützlaff (1833–5); Gützlaff et al. (1837–)
 
 https://www.harvard-yenching.org/research/eastern-western-monthly-magazine/  
 https://annas-archive.li/md5/fdd1400c26bc8d07076829bf72db6a0c
 
-> the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues: 癸巳年六月 – 戊戌年九月
+> 39 issues (癸巳年六月 ～ 戊戌年九月)
 
 https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ
 
-> 癸巳年九月 ～ 甲午年四月 (乙未刋)
+> with OCR layer (癸巳年九月 ～ 甲午年四月)
+
+https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%BB%9F%E8%AE%B0%E5%82%B3/WpS6AAAAIAAJ
+
+> with OCR layer (39 issues; snippet view)
+
+See now「《察世俗每月統記傳》《東西洋考每月統記傳》最後三期之發現」.
 
 ## 東遊叢錄
 Publication: 1902
