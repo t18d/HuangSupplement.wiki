@@ -310,6 +310,11 @@ https://www.google.com/books/edition/A_Chinese_and_English_Dictionary/v-id2N1huH
 
 > 1871
 
+## _A Chinese Chrestomathy in the Canton Dialect_
+Publication: 1841
+
+https://www.google.com/books/edition/A_Chinese_Chrestomathy_in_the_Canton_Dia/ypNTAAAAcAAJ
+
 ## _A Chinese–English Dictionary_
 Author: Giles \
 Phonology: 13 dialects
