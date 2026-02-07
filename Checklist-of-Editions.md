@@ -2866,6 +2866,10 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 > 05200 理編+器編
 
+https://www.shidianguji.com/ens/book/NGJ89241199901114020669
+
+> with OCR layer
+
 ## 天演論
 MS: ?1895 \
 Publication: 1898
