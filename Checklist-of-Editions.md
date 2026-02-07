@@ -532,6 +532,12 @@ Phonology: early General Sung
 
 See「《磧砂藏》隨函音義的注音面貌及其成因」.
 
+## 代疑續篇
+
+https://gallica.bnf.fr/ark:/12148/btv1b90064758
+
+> Chinois 7111 崇禎乙亥孟秋跋刋本: 1635
+
 ## 蕩寇志
 Composition: c1851 \
 1st edn: c1853
