@@ -671,9 +671,9 @@ https://annas-archive.li/md5/fdd1400c26bc8d07076829bf72db6a0c
 
 > the most complete existing “Eastern Western Monthly Magazine” with a total of 39 issues: 癸巳年六月 – 戊戌年九月
 
-https://ctext.org/wiki.pl?if=en&res=260921
+https://www.google.com/books/edition/%E6%9D%B1%E8%A5%BF%E6%B4%8B%E8%80%83%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3/jhRaAAAAcAAJ
 
-> with OCR layer
+> 癸巳年九月 ～ 甲午年四月 (乙未刋)
 
 ## 東遊叢錄
 Publication: 1902
