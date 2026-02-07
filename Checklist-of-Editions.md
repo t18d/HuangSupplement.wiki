@@ -3810,6 +3810,22 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
 
 See『《增修互注禮部韻略》研究』&「三部宋刻《增修互注禮部韻略》的版本考論」.
 
+## 湛然居士文集
+Composition: a1236
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9406-=rtRIy
+
+> 003538–45 明鈔本
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999020081
+
+> 11411 朱之赤鈔本: 1687
+
+See「耶律楚材《湛然居士文集》版本源流考」.
+
+>[!WARNING]
+> Using taboo characters and scribal errors to judge the worth of a copy is unreliable.
+
 ## 張文襄公奏議
 Publication: 1928
 
