@@ -315,6 +315,8 @@ Publication: 1841
 
 https://www.google.com/books/edition/A_Chinese_Chrestomathy_in_the_Canton_Dia/ypNTAAAAcAAJ
 
+See further「裨治文的《廣州方言中文文選》研究」.
+
 ## _A Chinese–English Dictionary_
 Author: Giles \
 Phonology: 13 dialects
