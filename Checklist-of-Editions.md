@@ -2860,6 +2860,12 @@ Composition: 甲辰正月, ie 1724
 
 See「『天方至聖實錄』概述」.
 
+## 天學初函
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999011140
+
+> 05200 理編+器編
+
 ## 天演論
 MS: ?1895 \
 Publication: 1898
