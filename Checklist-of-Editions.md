@@ -178,6 +178,11 @@ https://commons.wikimedia.org/wiki/File:Tianyige-330000-1705-0002202_%E5%82%99%E
 
 See「孫思邈《備急千金要方》的版本考查」.
 
+## 本草綱目拾遺
+Completion: 嘉慶癸亥, ie c1803
+
+See「《本草綱目拾遺》成書紀年考」.
+
 ## 璧水群英待問會元
 Composition: s.xiii med.
 
