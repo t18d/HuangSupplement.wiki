@@ -1,8 +1,8 @@
 _Books published after 1900 are not included if the edition cited can be readily located through Wikimedia Commons, HathiTrust or the Han-wen database. Local gazetteers are not included since they tend to be easier to date and are already covered elsewhere._
 
-_For works that are first attested in the Ming_ Tao-tsang, _see also_ The Taoist Canon. _For the T’ung numbering of pseudepigrapha, see Appendix 2 of_ 清代文獻辨偽學研究.
-
 _Authorship is only stated in controversial cases or where disambiguation is called for. Links were backed up in archive.today (for HTML) or the Wayback Machine (for PDFs) the same day they were cited._
+
+_For the T’ung numbering of pseudepigrapha, see Appendix 2 of_ 清代文獻辨偽學研究. _For works not found here, try the [subject bibliographies](https://github.com/t18d/HuangSupplement/wiki/Notes-to-Contributors#subject-bibliographies)._
 
 ## 愛日精廬藏書志
 
