@@ -610,6 +610,12 @@ https://commons.wikimedia.org/wiki/Category:%E5%9C%B0%E7%90%86%E5%A4%A7%E5%85%A8
 
 > 崇禎三多齋刻本
 
+## 地理全志
+上編: 1853 \
+下編: 1854
+
+https://www.shidianguji.com/zh/book/HY3985
+
 ## 點石齋畫報
 Publication: 1884–98
 
