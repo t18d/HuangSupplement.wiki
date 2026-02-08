@@ -1313,6 +1313,12 @@ See「《湖海樓叢書》研究」.
 
 See「清代《戶部則例》的百年編纂與演變」.
 
+https://annas-archive.li/md5/d6ebb90fd3d788bd3b1db173ee5fdbc6 \
+https://annas-archive.li/md5/0a685df9d238916ebc54cf81610e20f1 \
+https://annas-archive.li/md5/1661e178eb5844683d82e4815593a062
+
+> 殿12146–85 乾隆四十六年刋本
+
 ## 華北月報
 
 https://commons.wikimedia.org/wiki/Category:%E5%8D%8E%E5%8C%97%E6%9C%88%E6%8A%A5
