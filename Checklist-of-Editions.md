@@ -3091,6 +3091,13 @@ See 「《溫病條辨》著成年代考」.
 
 See「《翁文恭公日記》稿本與刊本之比較——兼論翁同龢對日記的刪改」.
 
+## 文房肆考圖說
+Preface: 乾隆乙未仲秋, ie 1775
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/10223XaPz_jI
+
+> 故觀007998–8001 乾隆四十三年竹映山莊重刊本: c1778
+
 ## 文館詞林
 Compilation: 顯慶三年十月二日, ie 658-11-2 \
 Konin MS: c823
