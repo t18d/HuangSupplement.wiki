@@ -1069,6 +1069,17 @@ Publication: 1947
 
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
+## 哈氏生理學
+1st edn: 1906
+
+https://commons.wikimedia.org/w/index.php?title=File:NLC416-08jh016074-38537_%E5%93%88%E6%B0%8F%E9%AB%94%E5%8A%9F%E5%AD%B8.pdf&page=3
+
+> 5th edn (哈氏體功學), 1912
+
+https://commons.wikimedia.org/w/index.php?title=File%253ANLC416-13jh007854-59338_%E5%93%88%E6%B0%8F%E7%94%9F%E7%90%86%E5%AD%B8.pdf&page=3
+
+> 7th edn, 1919
+
 ## 海島逸誌
 Preface: 乾隆五十六年八月, ie 1791
 
