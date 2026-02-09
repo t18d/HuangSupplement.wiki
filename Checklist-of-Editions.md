@@ -286,6 +286,12 @@ Publication: 1815–22
 
 https://commons.wikimedia.org/wiki/Category:%E5%AF%9F%E4%B8%96%E4%BF%97%E6%AF%8F%E6%9C%88%E7%B5%B1%E8%A8%88%E5%82%B3
 
+> the Harvard copy
+
+https://annas-archive.li/md5/e83b22f8f0aa3f115b1d59b9decd90d9
+
+> full normalised edn
+
 See「《察世俗每月統記傳》《東西洋考每月統記傳》最後三期之發現」.
 
 ## 昌言報
