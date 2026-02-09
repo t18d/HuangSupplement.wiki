@@ -293,6 +293,15 @@ Publication: 1898-8-17 ~ 11-19
 
 See「“張之洞檔案”閲讀筆記之四：張之洞與《時務報》、《昌言報》——兼論張之洞與黄遵憲的關係」.
 
+## 常税則例
+
+https://www.shidianguji.com/zh/book/CADAL02089227
+
+> 雍正五年古香齋刋本
+
+> [!NOTE]
+> This is for the Min customs station.
+
 ## 檉華館全集
 Cutting: 光緒七年十月, ie 1881
 
