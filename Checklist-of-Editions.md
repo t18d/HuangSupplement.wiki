@@ -494,6 +494,13 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「『大明清類天文分野之書』的體例特點和資料來源」.
 
+## 大淸律集解附例
+_chüan_ i–x: 順治肆年參月, ie 1647 (臣等謹將刋完大淸律集解附例拾卷具疏奏進)
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999002950
+
+> 00972 清初刋本
+
 ## 大清民律草案
 總則、債權、物權: 1911 \
 親屬、繼承: 1912
