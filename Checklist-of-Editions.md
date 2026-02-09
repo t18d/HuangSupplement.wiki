@@ -2625,8 +2625,17 @@ https://commons.m.wikimedia.org/wiki/Category:Wenyuange_Siku_Quanshu
 
 > 文淵閣四庫全書
 
+## 四庫全書存目叢書
+
+https://zh.wikisource.org/wiki/%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E5%AD%98%E7%9B%AE%E5%8F%A2%E6%9B%B8
+
+See「《四庫全書存目叢書》成書始末」.
+
+> [!NOTE]
+> Liu, the project’s managing director, was to become the editor of Erudition.
+
 ## 四庫全書總目
-浙本：乾隆六十年十月, ie 1795  
+浙本：乾隆六十年十月, ie 1795 \
 殿本：乾隆六十年十一月十六, ie 1795-12-26
 
 https://annas-archive.li/md5/527dbe3e8a3621e508764d7ec440d593  
@@ -2688,10 +2697,10 @@ See further[《四聲篇海》研究](https://hdl.handle.net/11296/tuvjyt).
 See「試論葉向高之《四夷考》內容、版本和史料價值」.
 
 ## 四洲志
-By 林則徐 et al.
+Authors: 林則徐 et al. \
+Composition: 道光二十一年前, ie a1841 \
 
-Composition: 道光二十一年前, ie a1841  
-Publication: q.v. [海國圖志](#海國圖志)
+q.v. [海國圖志](#海國圖志)
 
 ## 笥河詩集
 http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/html/D002menu.html
@@ -2705,8 +2714,8 @@ https://annas-archive.li/md5/938aee1cedecf7410854139ad839741e
 See further「清朱筠《嶰谷集》手稿考述」.
 
 ## 宋朝事實
-1–30 _chüan_: a1125 \
-31–60 _chüan_: a1155
+_chüan_ 1–30: a1125 \
+_chüan_ 31–60: a1155
 
 https://www.shidianguji.com/ens/book/SK1140
 
