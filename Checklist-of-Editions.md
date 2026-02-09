@@ -3101,9 +3101,17 @@ Publication: 1930
 
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
-## 溫病條辨
-By 吳瑭 (style 鞠通)
+## 維楨錄
+Composition: a1538
 
+https://commons.wikimedia.org/w/index.php?title=File:%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E5%AD%98%E7%9B%AE%E5%8F%A2%E6%9B%B8%E5%8F%B2%E9%83%A8047%E5%86%8A.pdf&page=224
+
+> 舊鈔本
+
+See further「陳沂詩文研究」.
+
+## 溫病條辨
+Author: 吳瑭 (style 鞠通) \
 Composition: a1811
 
 https://annas-archive.li/md5/94ee75a2aa74850fd50807a62a09f470
