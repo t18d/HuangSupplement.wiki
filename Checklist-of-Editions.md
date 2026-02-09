@@ -183,6 +183,15 @@ Completion: 嘉慶癸亥, ie c1803
 
 See「《本草綱目拾遺》成書紀年考」.
 
+## 畢方濟奏折
+Date: 崇禎十七年十二月初六日, ie 1645
+
+See「關於明末意大利耶穌會士畢方濟奏折的幾個問題」.
+
+https://www.macaudata.mo/macaubook/book256/html/042501.htm
+
+> normalised edn
+
 ## 璧水群英待問會元
 Composition: s.xiii med.
 
