@@ -1176,9 +1176,11 @@ https://annas-archive.li/md5/e79b49cfed6dbef18611d4d4b333d3fb
 
 > 光緒三十年石印本: c1904
 
-## _Hand Book of New Terms and Newspaper Chinese_
-By Mateer
+## 海上花列傳
+Completion: 光緒甲午孟春, ie 1894
 
+## _Hand Book of New Terms and Newspaper Chinese_
+Author: Mateer \
 Publication: 1917
 
 https://catalog.hathitrust.org/Record/001194337
@@ -1193,7 +1195,7 @@ https://hdl.loc.gov/loc.wdl/wdl.17857
 See further「《韓非子》“乾道本”流傳始末」.
 
 ## 漢隸字源
-Preface dated 慶元三年十二月朔旦, ie 1198-1-9
+Preface: 慶元三年十二月朔旦, ie 1198-1-9
 
 https://commons.m.wikimedia.org/wiki/File:NCL-00988_%E6%BC%A2%E9%9A%B8%E5%AD%97%E6%BA%90.pdf
 
