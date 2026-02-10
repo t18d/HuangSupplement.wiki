@@ -2473,7 +2473,7 @@ https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301015216-294926_%E7%9B%9B%E
 See further「《盛世危言》版本考」.
 
 ## 施案奇聞
-q.v. [施公案](#九十七回)
+q.v. [施公案](#施公案)
 
 ## 施公案
 90-_hui_ edn: preface dated 嘉慶戊午年孟冬月, ie 1798
@@ -2521,6 +2521,15 @@ https://m.ncpssd.cn/Literature/articleinfo?id=GJ2158361&type=Ancient&typename=%E
 > 史720/1040 光緒二十三年點石齋刻本
 
 See further「清末百科全書初探」「清末百科全書新探」.
+
+## 時鐘表匠言行略論
+Cutting: 道光九年仲秋, ie 1829
+
+https://explore.library.leeds.ac.uk/special-collections-explore/346165
+
+> Chinese R.A.S. 576
+
+See「最早新教傳教士翻譯小說《時鐘錶匠言行略論》版本述略」.
 
 ## 使德日記
 Composition: 1878-10-27 ~ 1879-1-21
