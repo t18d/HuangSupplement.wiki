@@ -2452,9 +2452,9 @@ https://www.digital.archives.go.jp/file/1077798.html
 Author: Ricci \
 Publication: 1605
 
-https://annas-archive.li/md5/55fc37dbf7cae5f62176145d8b66fc21
+https://annas-archive.li/md5/6df54f8524a1f28b607fb3fe064be5fe
 
-> normalised
+> Jap. Sin. I-126
 
 ## 聖經直解
 Author: Manuel Dias Jr. \
