@@ -3841,15 +3841,15 @@ Sung and Tu (2022) wrote
 See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及“三十種”的分類和分期」.
 
 ## 遠西奇器圖說錄最
+Alias: 惠世奇器圖說錄最, 奇器圖說錄最 \
+Authors: Wang and Schreck (遠西奇器圖說錄最); Wang (新製諸器圖說) \
+Afterword: 崇禎改元中秋日, ie 1628 
 
-> 又稱“惠世奇器圖說錄最”、“奇器圖說錄最”
+https://www.shidianguji.com/book/NGJ892411999026617157435
 
-> 第一部分，《遠西奇器圖說錄最》，三卷，王氏和鄧氏合著 ；
-第二部分，《新製諸器圖說》，一卷，王徵獨著。
+> 15845 崇禎元年刋本
 
-> 定稿於天啟七年（1627），始刊時間當為武位中〈奇器圖後序〉所言的“崇禎改元”之歲，即崇禎元年（1628）；刊刻者為新安汪應魁。  
-
-[轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf)
+See [轉輪藏和轉書輪：17世紀西方天主教與東方佛教交流的實例之一](https://buddhism.lib.ntu.edu.tw/FULLTEXT/JR-MAG/mag606947.pdf).
 
 ## 月令廣義
 Forewords: 萬曆壬寅仲秋前, ie 1602
