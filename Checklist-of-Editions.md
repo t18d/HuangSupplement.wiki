@@ -532,6 +532,18 @@ Composition: a663
 
 See further『大唐衆經音義校注·前言』.
 
+## 大英國統志
+
+https://www.shidianguji.com/book/HY4848
+
+> ‘Yenching edn’: 1834
+
+https://explore.library.leeds.ac.uk/special-collections-explore/345826
+
+> ‘Leeds edn’: c1839
+
+See『“無上”文明古國：郭實獵筆下的大英』.
+
 ## 大元聖政國朝典章
 q.v. [元典章](#元典章)
 
