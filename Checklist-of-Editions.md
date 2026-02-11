@@ -3419,8 +3419,18 @@ https://dl.ndl.go.jp/pid/870138
 
 > 1901
 
+## 行在陽秋
+Author: 戴笠 \
+Composition: a1682
+
+See「明末清初戴笠及其史學研究」.
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999018894
+
+> 10791 明季野史三十四種鈔本
+
 ## 醒世姻緣傳
-Composition: a1661  
+Composition: a1661 \
 Phonology: Shantung
 
 https://pan.quark.cn/s/6cb3c916e3fd
