@@ -1900,6 +1900,16 @@ Composition: Chin
 
 See now『《列子》的語言與編著年代』.
 
+## 臨川吳文正公集
+正集: 永樂四年十一月既望, ie 1406 \
+補刻: 宣德乙卯十月, ie 1435
+
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/97015wgDDI=#6aJ
+
+> 故善014478–501 永樂+宣德刋本
+
+See now「吳澄《臨川吳文正公集》永樂刻本考述」.
+
 ## 柳河東集
 Composition: a819
 
