@@ -3226,6 +3226,11 @@ https://commons.wikimedia.org/w/index.php?title=File:NCL-14585_%E6%96%B0%E5%88%8
 
 See「《文筌》：構建科舉背景下的文體學體系」.
 
+## 文獻叢編
+i–x: 掌故叢編
+
+https://commons.wikimedia.org/wiki/Category:%E6%96%87%E7%8D%BB%E5%8F%A2%E7%B7%A8
+
 ## 文選
 Compilation: a528 \
 Commentary: a690
