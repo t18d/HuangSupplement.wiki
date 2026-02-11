@@ -2000,9 +2000,12 @@ Publication: 1914-11 ~ 1916-5
 See「民初小說期刊《眉語》刊行情況考述」.
 
 ## 美理哥合省國志畧
+Author: E. C. Bridgman \
 Preface: 道光十八年孟夏, ie 1838
 
-https://commons.wikimedia.org/wiki/File:Harvard_drs_430577263_%E7%BE%8E%E7%90%86%E5%93%A5%E5%90%88%E7%9C%81%E5%9C%8B%E5%BF%97%E7%95%A5.pdf
+https://www.shidianguji.com/ens/book/HY4849
+
+See further「裨治文與他的《美理哥合省國志略》」.
 
 ## 秘書省續編到四庫闕書目
 Rev. edn: a1162
