@@ -332,13 +332,6 @@ https://www.google.com/books/edition/Chinese_and_English_dictionary/-CiYHTlXmKQC
 
 See further ‘A remarkable compilation shift: A genealogical study of Medhurst’s _Chinese and English Dictionary_ (1842–1843)’.
 
-## _A Chinese and English Dictionary_
-Author: Lobscheid
-
-https://www.google.com/books/edition/A_Chinese_and_English_Dictionary/v-id2N1huHkC
-
-> 1871
-
 ## _A Chinese Chrestomathy in the Canton Dialect_
 Publication: 1841
 
@@ -784,31 +777,6 @@ https://www.google.com/books/edition/Russko_Kitaiskii_slovar%CA%B9/7oQrAAAAYAAJ
 > 2nd edn (俄漢合璧増補字彙), 1896
 
 ## _English and Chinese Dictionary_
-Author: Lobscheid
-
-https://www.google.com/books/edition/English_and_Chinese_dictionary/jDyYYhtnHeoC
-
-> A–C: 1866
-
-https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC
-
-> D–H: 1867
-
-https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC
-
-> I–Q: 1868
-
-https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C
-
-> R–Z: 1869
-
-https://www.google.com/books/edition/An_American_Dictionary_of_the_English_La/NTDHtWHX9woC
-
-> Webster’s Revised and Enlarged edn: 1849
-
-See further ‘The encounter of English and Chinese lexicographical traditions: A genealogical study of Wilhelm Lobscheid’s _English and Chinese Dictionary_ (1866–1869)’.
-
-## _English and Chinese Dictionary_
 Author: W. H. Medhurst \
 Phonology: M1
 
@@ -1243,6 +1211,13 @@ https://bibliotecadigital.bnp.gob.pe/items/78d32da6-0fb4-4609-a523-7a4207b8ffbd
 https://www.google.com/books/edition/Diccionario_china_portuguez/roE-AQAAIAAJ
 
 See [江沙維《漢洋合字彙》音系性質探討](https://fah.um.edu.mo/wp-content/uploads/2021/06/%E6%BE%B3%E9%96%80%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%88%8A48%E6%9C%9F_2016%E4%B8%8B.pdf).
+
+## 漢英字典
+Author: Lobscheid
+
+https://www.google.com/books/edition/A_Chinese_and_English_Dictionary/v-id2N1huHkC
+
+> 1871
 
 ## 翰苑新書
 Compilation: s.xiii
@@ -3671,6 +3646,31 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=5
 > searchable
 
 See further [衛三畏在漢語語言學上的貢獻](https://kansai-u.repo.nii.ac.jp/record/12373/files/KU-1100-20130327-02.pdf).
+
+## 英華字典
+Author: Lobscheid
+
+https://www.google.com/books/edition/English_and_Chinese_dictionary/jDyYYhtnHeoC
+
+> A–C: 1866
+
+https://www.google.com/books/edition/English_and_Chinese_dictionary/FmBTVh45gqYC
+
+> D–H: 1867
+
+https://www.google.com/books/edition/English_and_Chinese_dictionary/hwn_SfVuZ4gC
+
+> I–Q: 1868
+
+https://www.google.com/books/edition/English_and_Chinese_dictionary/k4Gim-BCHd8C
+
+> R–Z: 1869
+
+https://www.google.com/books/edition/An_American_Dictionary_of_the_English_La/NTDHtWHX9woC
+
+> Webster’s Revised and Enlarged edn: 1849
+
+See further ‘The encounter of English and Chinese lexicographical traditions: A genealogical study of Wilhelm Lobscheid’s _English and Chinese Dictionary_ (1866–1869)’.
 
 ## 英華字典
 Author: I. M. Condit \
