@@ -2458,7 +2458,7 @@ https://www.digital.archives.go.jp/file/1077798.html
 > 307-0094 安政乙卯冬刋本: c1855
 
 ## 聖經約錄
-Author: Ricci \
+Author: \[Ricci] \
 Publication: 1605
 
 https://annas-archive.li/md5/6df54f8524a1f28b607fb3fe064be5fe
