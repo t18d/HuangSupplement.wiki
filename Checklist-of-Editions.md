@@ -440,8 +440,8 @@ https://www.shuge.org/meet/topic/25966/
 For other versions, see 「《崇禎曆書》存本考」.
 
 ## 籌辦夷務始末
-道光: 咸豐六年九月
-咸豐: 同治六年四月
+道光: 咸豐六年九月 \
+咸豐: 同治六年四月 \
 同治: 光緒六年八月, ie 1880
 
 https://commons.m.wikimedia.org/wiki/Category:%E7%B1%8C%E8%BE%A6%E5%A4%B7%E5%8B%99%E5%A7%8B%E6%9C%AB
@@ -495,6 +495,16 @@ See further「文廷式《純常子枝語》61冊本考論」.
 https://annas-archive.li/md5/073091ac2527c3a6940722540fafa1e2
 
 > 戊寅筆話19－己卯筆話－庚辰筆話3
+
+## 大明會典
+
+萬曆十五年本：
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=CBM0714
+
+> 明內府鈔本
+
+See further「《大明會典》版本考述」.
 
 ## 大明清類天文分野之書
 Composition: 洪武十七年十月, ie 1384
