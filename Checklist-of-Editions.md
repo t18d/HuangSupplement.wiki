@@ -3056,6 +3056,15 @@ https://archive.org/stream/JapSin-1-54/Js1-54-web#page/n0/mode/1up
 
 See [《天主實錄》各版本情況及創作源流淺析](https://journal.ipm.edu.mo/images/journal_c/2016_4/201604-081-090.pdf).
 
+## 天主實義
+Completion: 1603
+
+See「《天主實義》之成書過程再考辨」.
+
+https://www.digital.archives.go.jp/file/3610615.html
+
+> 307-0112 萬曆三十一年序刋本
+
 ## 條麓堂集
 Composition: a1585
 
