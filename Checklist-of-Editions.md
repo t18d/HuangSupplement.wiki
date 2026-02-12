@@ -504,11 +504,11 @@ https://annas-archive.li/md5/073091ac2527c3a6940722540fafa1e2
 
 ## 大明會典
 
-萬曆十五年本：
+萬曆十五年本: 二月十六日, ie 1587
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=CBM0714
 
-> 明內府鈔本
+> 明內府鈔本 (「稿成於萬曆乙酉」): c1585
 
 See further「《大明會典》版本考述」.
 
