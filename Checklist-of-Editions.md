@@ -2999,6 +2999,10 @@ https://gallica.bnf.fr/ark:/12148/btv1b9006374h
 
 > Chinois 6750 晉江景敎堂刋本: 1637
 
+https://books.google.com/books?id=2wc0mwEACAAJ
+
+> 58圖本
+
 https://www.shidianguji.com/book/SDZJ0512
 
 > 清刋本
