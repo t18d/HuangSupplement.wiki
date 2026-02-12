@@ -2007,6 +2007,15 @@ https://commons.m.wikimedia.org/w/index.php?title=File%253AHarvard_drs_428495829
 
 See, most recently,「《毛詩草木鳥獸蟲魚疏》創作年代考」.
 
+## 貿易通志
+Publication: 1840
+
+https://digital.bodleian.ox.ac.uk/objects/335d67f5-ab5d-4d7a-9bf1-960c8bd568a4/
+
+> Sinica 1814
+
+Later condensed & rewritten by Wei in the 100-_chüan_ edn of [海國圖志](#海國圖志).
+
 ## 眉語
 Publication: 1914-11 ~ 1916-5
 
