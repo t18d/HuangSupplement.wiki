@@ -3854,6 +3854,15 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3ANCPSSD-71020365_%E6%BE%
 
 > 張氏澤存堂刊本: preface dated 康熙四十有三年六月既望, ie 1704-7-17
 
+## 玉髓眞經
+發揮序: 紹熙, ie a1194
+
+http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/html/C029menu.html
+
+> 嘉靖庚戌孟冬序刋本: 1550
+
+See further「宋代風水文獻研究」.
+
 ## 玉台新詠
 Compilation: a583
 
