@@ -1155,7 +1155,7 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 > 地900/875.3 道光二十九年六十卷本：c1849
 
-http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001063009
+http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=data_403&fid=312001063009 or https://www.shidianguji.com/ens/book/NLG312001063009
 
 > 地900/875.5 咸豐二年一百卷本：c1852
 
@@ -3122,6 +3122,13 @@ https://www.digital.archives.go.jp/file/1084514.html
 > 子130-0001 萬曆癸丑二月敘刋本: 1613
 
 See further「章潢《圖書編》研究」&「章潢《圖書編》研究 ——明中晚期的經世著作與西學東漸圖像交流」(two dissertations from 2017!).
+
+## 外國史略
+Author: the Morrisons
+
+q.v. the 100-_chüan_ edn of [海國圖志](#海國圖志)
+
+See「《外國史略》及其作者問題新探」.
 
 ## 萬國地理全集
 Composition: a1844
