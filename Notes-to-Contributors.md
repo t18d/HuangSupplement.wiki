@@ -113,6 +113,7 @@ Use corner brackets instead of italics when citing Chinese titles.
 - Schipper and Verellen, _The Taoist Canon_ (Chicago, 2004).
 - Ts’ao, ‘明代中後期四書學研究’, doctoral thesis, 山東大學, 2023, esp. 27.
 - Yang, ‘歷代則例沿革考’, 中國歷史研究院集刊, 2 (2021): [T’ang–Ming](http://archive.today/cUIWh) | [Ch’ing](http://archive.today/PjbB7)
+- Yü, ‘宋代風水文獻研究’, doctoral thesis, 浙江大學, 2016.
 
 ## Typography
 
