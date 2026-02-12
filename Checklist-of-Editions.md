@@ -152,6 +152,19 @@ https://commons.m.wikimedia.org/wiki/Category:%E5%AF%B6%E9%A1%8F%E5%A0%82%E7%A7%
 
 See further「《寶顏堂秘笈》編校研究」.
 
+## Basset, Jean
+1662–1707
+
+https://cudl.lib.cam.ac.uk/view/MS-ADD-10067
+
+> MS Add.10067
+
+https://bible.fhl.net/ob/nob.html?book=444
+
+> Sloane 3599 (四史攸編 only)
+
+See further [白日昇譯本](https://translatebible.com/basset/) &「近代漢訳聖書原典資料及研究文献目録（初稿）」.
+
 ## 北溪字義
 Composition: a1223
 
