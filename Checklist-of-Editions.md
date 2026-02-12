@@ -2999,11 +2999,18 @@ https://gallica.bnf.fr/ark:/12148/btv1b90061720
 
 > Chinois 6709
 
-## 天主降生言行紀像
-Alias: 天主降生出像經解 \
-Publication: c1634
+## 天主降生出像經解
+Alias: 天主降生言行紀像 (Ch’ing)
 
-https://www.shidianguji.com/book/SDZJ0512 or https://bible.fhl.net/ob/nob.html?book=273
+https://gallica.bnf.fr/ark:/12148/btv1b9006374h
+
+> Chinois 6750: 1637
+
+https://www.shidianguji.com/book/SDZJ0512
+
+> 清刋本
+
+See「艾儒略中文天主教著作版本綜考」.
 
 ## 天主教要
 Rev. edn: 1605
