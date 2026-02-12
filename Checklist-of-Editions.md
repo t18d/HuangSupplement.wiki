@@ -2597,6 +2597,12 @@ https://annas-archive.li/md5/32bbb330e4effe750bf0d620de895fb9
 
 See「《事林廣記》版本考略」&「《事林廣記》版本述略」.
 
+## 書隱叢說
+
+https://www.digital.archives.go.jp/file/1079692.html
+
+> 子075-0006 乾隆己巳立夏序刋本: 1749
+
 ## 菽園雜記
 Composition: a1494
 
