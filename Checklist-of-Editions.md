@@ -2992,25 +2992,25 @@ https://annas-archive.li/md5/b0cbd44a0fc6ac2d61c9aaa9973e1ff2
 
 See further「1895—1898年嚴復思想的演進——基於《天演論》版本差異的考察」.
 
-## 天主降生言行紀略
-Cutting: 崇禎八祀乙亥孟秋, ie 1635
-
-https://gallica.bnf.fr/ark:/12148/btv1b90061720
-
-> Chinois 6709
-
 ## 天主降生出像經解
 Alias: 天主降生言行紀像 (Ch’ing)
 
 https://gallica.bnf.fr/ark:/12148/btv1b9006374h
 
-> Chinois 6750: 1637
+> Chinois 6750 晉江景敎堂刋本: 1637
 
 https://www.shidianguji.com/book/SDZJ0512
 
 > 清刋本
 
 See「艾儒略中文天主教著作版本綜考」.
+
+## 天主降生言行紀略
+Cutting: 崇禎八祀乙亥孟秋, ie 1635
+
+https://gallica.bnf.fr/ark:/12148/btv1b90061720
+
+> Chinois 6709
 
 ## 天主教要
 Rev. edn: 1605
