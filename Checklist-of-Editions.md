@@ -3041,6 +3041,10 @@ https://gallica.bnf.fr/ark:/12148/btv1b90061720
 
 > Chinois 6709
 
+https://ctext.org/wiki.pl?if=gb&res=804348
+
+> searchable text
+
 ## 天主教要
 Rev. edn: 1605
 
