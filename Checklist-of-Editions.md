@@ -3211,6 +3211,12 @@ https://commons.wikimedia.org/w/index.php?title=File:%E5%9B%9B%E5%BA%AB%E5%85%A8
 
 See further「陳沂詩文研究」.
 
+## 魏氏家藏方
+
+https://www.shidianguji.com/book/SDZJ0471
+
+> 寳慶丁亥中和莭刋本: 1227
+
 ## 溫病條辨
 Author: 吳瑭 (style 鞠通) \
 Composition: a1811
