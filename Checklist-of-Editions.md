@@ -3215,7 +3215,9 @@ See further「陳沂詩文研究」.
 
 https://www.shidianguji.com/book/SDZJ0471
 
-> 寳慶丁亥中和莭刋本: 1227
+> 寳慶丁亥中和莭序刋本: 1227
+
+See further「《魏氏家藏方》版本流傳考述」.
 
 ## 溫病條辨
 Author: 吳瑭 (style 鞠通) \
