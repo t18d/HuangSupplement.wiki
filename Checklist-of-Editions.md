@@ -3337,7 +3337,9 @@ https://commons.wikimedia.org/w/index.php?title=File:NCPSSD-71020920_%E8%A5%BF%E
 
 ## 西洋新法曆書
 Completion: 順治二年十一月十九日, ie 1646 \
-Ssu-k’u: 新法算書
+Alias: 新法算書 (_Ssu k’u_ edn)
+
+q.v. [崇禎曆書](#崇禎曆書)
 
 ## 惜陰軒叢書
 Completion: c1846
@@ -3429,6 +3431,9 @@ See「《新傳理性元雅》琴譜研究」.
 Publication: 光緒二十九年七月, ie 1903
 
 https://www.google.com/books/edition/%E6%96%B0%E7%88%BE%E9%9B%85/N8pHAAAAMAAJ
+
+## 新法算書
+q.v. [西洋新法曆書](#西洋新法曆書)
 
 ## 新箋決科古今源流至論
 Finalisation: 1237
