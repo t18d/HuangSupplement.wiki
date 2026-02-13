@@ -3034,7 +3034,7 @@ https://www.shidianguji.com/book/SDZJ0512
 
 See「艾儒略中文天主教著作版本綜考」.
 
-## 天主降生言行紀略
+## 天主降生言行紀畧
 Cutting: 崇禎八祀乙亥孟秋, ie 1635
 
 https://gallica.bnf.fr/ark:/12148/btv1b90061720
