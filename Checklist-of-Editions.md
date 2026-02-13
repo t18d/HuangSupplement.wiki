@@ -3641,6 +3641,21 @@ Publication: 1858
 
 https://www.google.com/books/edition/A_medical_vocabulary_in_English_and_Chin/d4KHeOFWUrAC
 
+## 夷堅志
+丁志: c1177
+
+See「洪邁著作系年考證」.
+
+https://commons.wikimedia.org/w/index.php?title=File:SBL084_%E5%A4%B7%E5%A0%85%E5%BF%97.pdf
+
+> SBL084 甲乙丙丁四志宋刻元修本: c1360
+
+For successive owners of this copy, see「《夷堅志》的版本研究」.
+
+https://commons.wikimedia.org/w/index.php?title=File:%E7%BA%8C%E4%BF%AE%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E7%AC%AC1264%E5%86%8A.pdf&page=650
+
+> 828608–61 黃丕烈抄補宋刻元修本
+
 ## 譯書彙編
 Publication: 1900–3
 
