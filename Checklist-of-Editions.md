@@ -3501,6 +3501,13 @@ https://dl.ndl.go.jp/pid/870138
 
 > 1901
 
+## 新約全書
+Publication: 1852
+
+https://nla.gov.au/nla.obj-46906507
+
+> LMS 583
+
 ## 行在陽秋
 Author: 戴笠 \
 Composition: a1682
