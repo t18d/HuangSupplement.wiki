@@ -3892,6 +3892,11 @@ https://annas-archive.li/md5/f3e7a366459d2006032e45ebbcd910e5
 
 See[《酉陽雜俎》明初刊本考](https://ir.pku.edu.cn/handle/20.500.11897/278681).
 
+## 㓜學淺解問答
+Cutting: 嘉慶丙子年, ie c1816
+
+https://www.shidianguji.com/book/HY3723
+
 ## 語絲
 Publication: 1924–30
 
