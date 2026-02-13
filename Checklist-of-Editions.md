@@ -1011,6 +1011,12 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 See further「《廣東新語》水天閣本考」.
 
+## 廣方言館全案
+
+https://www.google.com/books/edition/%E5%BB%A3%E6%96%B9%E8%A8%80%E9%A4%A8%E5%85%A8%E6%A1%88/oxpkce15A4AC
+
+> searchable snippets
+
 ## 廣陽雜記
 Composition: a1695
 
