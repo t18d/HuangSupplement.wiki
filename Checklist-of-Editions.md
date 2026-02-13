@@ -2751,6 +2751,8 @@ Composition: 道光二十一年前, ie a1841
 
 q.v. [海國圖志](#海國圖志)
 
+See further「輿地智環：近代中國最早編譯的百科全書《四洲志》」.
+
 ## 笥河詩集
 http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/html/D002menu.html
 
