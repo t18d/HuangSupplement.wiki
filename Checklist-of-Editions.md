@@ -2889,7 +2889,7 @@ https://gallica.bnf.fr/ark:/12148/btv1b9002913n
 
 > Chinois 5130 明(?)鈔本
 
-http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999004214
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999004214 or https://www.shidianguji.com/ens/book/NGJ89241199900421487317
 
 > 01741 清鈔本 (‘錯漏較多’)
 
