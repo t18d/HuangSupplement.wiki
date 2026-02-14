@@ -4,6 +4,12 @@ _Authorship is only stated in controversial cases or where disambiguation is cal
 
 _For the T’ung numbering of pseudepigrapha, see Appendix 2 of_ 清代文獻辨偽學研究. _For works not found here, try the [subject bibliographies](https://github.com/t18d/HuangSupplement/wiki/Notes-to-Contributors#subject-bibliographies)._
 
+## 哀矜行詮
+
+https://gallica.bnf.fr/ark:/12148/btv1b9006309x
+
+> Chinois 6869 崇禎癸酉孟秋引刋本: 1633
+
 ## 愛日精廬藏書志
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999025104
