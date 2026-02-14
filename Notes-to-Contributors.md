@@ -22,13 +22,16 @@ Use Fang and Fang (2013) to convert years from the Chinese calendar.
 - Fang and Fang, 中國歷史紀年表 (Shanghai, 2013).
 
 > [!WARNING]
-> Do not confuse it with the similarly titled Wan, Wan and Ch’en (1978 and repr.), which is deliberately inaccurate, or Ch’en (2019), a mere compendium of monarchs.
+> Do not confuse it with the similarly titled Wan, Wan and Ch’en (1978 and repr.), which was deliberately inaccurate, or Ch’en (2019), a mere compendium of monarchs.
 
 ### day to day
 - [兩千年中西曆轉換](https://sinocal.sinica.edu.tw/) 
 
 > [!TIP]
-> See further Chang, ‘古代紀時考述’, 儒家典籍與思想研究, 9 (2017), 221–301.
+> Make sure you understand everything in Chang, ‘古代紀時考述’, 儒家典籍與思想研究, 9 (2017), 221–301.
+
+### era names
+See Li, 中國歷代年號考 (Peking, 2001) and the bibliography [here](https://github.com/t18d/HuangSupplement/wiki/The-Semantics-of-Era-Names).
 
 ## Chinese, pre-modern
 
