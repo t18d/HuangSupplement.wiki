@@ -948,7 +948,7 @@ See further「古今圖書集成館纂修人員考實」.
 ## 古今萬國綱鑑
 Cutting: 1838
 
-https://www.google.com/books/edition/Gujin_wanguo_gangjian/6xRaAAAAcAAJ
+https://www.shidianguji.com/book/HY3980 or https://www.google.com/books/edition/Gujin_wanguo_gangjian/6xRaAAAAcAAJ
 
 ## 古經解彙函
 同治十二年粵東書局刋, ie c1873
