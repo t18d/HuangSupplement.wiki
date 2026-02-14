@@ -322,7 +322,7 @@ See「“張之洞檔案”閲讀筆記之四：張之洞與《時務報》、�
 
 https://www.shidianguji.com/zh/book/CADAL02089227
 
-> 雍正五年古香齋刋本
+> PKU369.52/9028 雍正五年古香齋刋本: c1727
 
 > [!NOTE]
 > This is for the Min customs station.
