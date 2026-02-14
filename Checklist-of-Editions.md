@@ -3315,6 +3315,17 @@ https://annas-archive.li/md5/0c0c9e9647719f3a5cd197e122f0540f
 9647: https://annas-archive.li/md5/d0f7830f9b5b8beccd4f55554b10096d
 > 淳熙八年（1181）尤刻本
 
+## 無文印
+Composition: a1271
+
+See「釋道璨年譜簡編」for the dates of individual pieces.
+
+https://dl.ndl.go.jp/en/pid/2545284
+
+> WA35-5 淳熙九年刋本 (鈔配語錄): 1273
+
+See「《無文印》之流傳及其文獻價值」.
+
 ## 五經蠡測
 Preface dated 洪武庚戌八月甲子, ie 1370-8-29
 
