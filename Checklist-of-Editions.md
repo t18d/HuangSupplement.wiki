@@ -4116,7 +4116,7 @@ NB Some letters are only available in a modernised orthography via 曾國藩全�
 
 https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/zv3qjm487w46zw44
 
-> Sung editions to be scanned
+> 754016–21 宋刻元印本
 
 https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
 
