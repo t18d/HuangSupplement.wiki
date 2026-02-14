@@ -3681,6 +3681,15 @@ Translation: 1963
 
 See「尹湛納希小說傳播研究」.
 
+## 醫經正本書
+Preface: 淳熙丙申十月, ie 1176
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999004723
+
+> 02049 明初刋本: a1424
+
+See further「《醫經正本書》與《傷寒論》文獻研究的密切關係」.
+
 ## 醫學英華字釋
 Alias: _A Medical Vocabulary in English and Chinese_ \
 Publication: 1858
