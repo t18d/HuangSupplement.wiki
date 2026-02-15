@@ -318,6 +318,13 @@ Publication: 1898-8-17 ~ 11-19
 
 See「“張之洞檔案”閲讀筆記之四：張之洞與《時務報》、《昌言報》——兼論張之洞與黄遵憲的關係」.
 
+## 常活之道傳
+Publication: 1834
+
+https://digital.bodleian.ox.ac.uk/objects/17e46d05-0f0a-4b17-ab1e-04624ede7c57
+
+> Sinica 1638
+
 ## 常税則例
 
 https://www.shidianguji.com/zh/book/CADAL02089227
