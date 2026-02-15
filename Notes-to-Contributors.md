@@ -82,7 +82,7 @@ When a lemma is attested in a later edition of a dictionary, see if you can trac
 
 ## Names
 
-Record the surname of western authors, not the fancy Chinese name they assumed:
+Record the surname of western authors, not [the fancy Chinese name](https://github.com/t18d/HuangSupplement/wiki/The-Chinese-names-of-foreign-writers) they assumed:
 
 ```
 …,Ruggieri『天主聖教實錄』20+ (Jap. Sin. I-54),
