@@ -2250,9 +2250,9 @@ https://taiwanebook.ncl.edu.tw/pdfjs/web/viewer.html?file=/ebkFiles/NTUL-9900013
 
 ## 清代澳門中文檔案彙編
 
-https://www.macaudata.mo/showbook?bno=b000403
+https://www.macaudata.mo/showbook?bno=b000403 & https://www.macaudata.mo/showbook?bno=b000404
 
-> searchable edn
+> searchable (normalised?) edn
 
 ## 清代詩文集彙編
 
