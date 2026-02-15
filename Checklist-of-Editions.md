@@ -3107,6 +3107,12 @@ https://annas-archive.li/md5/18c4d8c78c55639efaedee9b9cfa49ec
 
 > Borgia Cinese 336.5
 
+## 天主聖教入門問答
+
+https://annas-archive.li/md5/e77dea06621f5f025f225c2e5339607c
+
+> Borgia Cinese 344.1 崇禎壬午識刋本: c1642
+
 ## 天主實錄
 Author: Ruggieri \
 Preface: 萬曆甲申八月望後三日, ie 1584-9-21
