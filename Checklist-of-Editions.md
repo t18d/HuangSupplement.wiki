@@ -1052,6 +1052,19 @@ See「劉獻廷《廣陽雜記》抄刻本研究」.
 成書：1007  
 定名『大宋重修廣韻』：1008
 
+## 龜巢藁
+Composition: a1392
+
+https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/instance/bg0qn8hali2jgdpc
+
+> 線善830627–38 清初鈔本
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=598bde9139e548d392c0a424024ada33fDQ0MDEy0.vBI8qBCum0vGZYfCgPEyKydtXOL1gqdUdIyhUuslJ44_&page=&SourceID=1&HasImage=
+
+> 11033 雙劍樓藏清鈔本
+
+See further「謝應芳別集《龜巢稿》版本考辨」.
+
 ## 圭齋文集
 Composition: 1314–57
 
