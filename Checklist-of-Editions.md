@@ -149,6 +149,11 @@ https://www.digital.archives.go.jp/file/1084373.html
 
 See further「商濬《稗海》研究」.
 
+## 保羅言行錄
+Publication: 1837
+
+https://www.shidianguji.com/book/HY3937
+
 ## 寶顏堂秘笈
 
 https://listview.lib.harvard.edu/lists/drs-53344703  
