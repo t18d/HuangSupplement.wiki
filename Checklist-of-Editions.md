@@ -1796,9 +1796,7 @@ https://dglb01.ninjal.ac.jp/ninjaldl/bunken.php?title=kokuminnotomo
 ## 孔氏六帖
 Compilation: a1134
 
-https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9695HfKmTlS \
-+ \
-http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000908
+https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9695HfKmTlS + http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=412004000908
 
 > 014256–74+12363 乾道二年韓仲通泉州初刻本, ie c1166
 
