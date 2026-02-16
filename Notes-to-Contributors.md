@@ -73,7 +73,7 @@ When a lemma is attested in a later edition of a dictionary, see if you can trac
 
 ## Incunabula & manuscripts
 
-The largest online collections are indexed in [典津](https://guji.cckb.cn/). Its coverage of Oxon. Sinica and Paris. Chinois, however, is still incomplete.
+The larger online collections are indexed in [典津](https://guji.cckb.cn/). Its coverage of Oxon. Sinica and Paris. Chinois, however, is still incomplete.
 
 > [!TIP]
 > Wikimedia Commons backs up most items in these collections.
