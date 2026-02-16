@@ -71,6 +71,17 @@ To consult native speakers’ intuitions, the first port of call is:
 
 When a lemma is attested in a later edition of a dictionary, see if you can trace it to an earlier edition. Use [Uchida (2013)](http://hdl.handle.net/10112/7597) as a guide.
 
+## Incunabula & manuscripts
+
+The largest online collections are indexed in [典津](https://guji.cckb.cn/). Its coverage of Oxon. Sinica and Paris. Chinois, however, is still incomplete.
+
+> [!TIP]
+> Wikimedia Commons backs up most items in these collections.
+
+Facsimiles of the Vatican’s holdings are published in 梵蒂岡圖書館藏明清中西文化交流史文獻叢刊: [1st series](https://book.douban.com/subject/25961801/), [2nd series](https://book.douban.com/subject/34853350/), [3rd series](https://book.douban.com/subject/36362415/).
+
+The Jap. Sin. I-IV collection in the Roman Jesuit Archives is [partially digitised](https://arsi.jesuits.global/en/digital-arsi/chinese-books/). Its facsimile edition (耶穌會羅馬檔案館明清天主教文獻) is less accessible than the Vatican’s.
+
 ## Japanese lexicography, earlier
 
 [_Genkai_](https://catalog.hathitrust.org/Record/008399961) | [Web _Genkai_](https://www.babelbible.net/genkai/genkai.cgi?mode=help&no=1)
