@@ -2051,6 +2051,14 @@ https://digital.bodleian.ox.ac.uk/objects/335d67f5-ab5d-4d7a-9bf1-960c8bd568a4/
 
 Later condensed & rewritten by Wei in the 100-_chüan_ edn of [海國圖志](#海國圖志).
 
+## Marshman–Lassar
+
+https://www.google.com/books/edition/Jiu_xin_yue_quanshu/eQ5aAAAAcAAJ
+
+> iv: 1821
+
+See further「19世紀初駐印新教傳教士之中文印刷出版——馬士曼與塞蘭坡傳道出版社」260.
+
 ## 眉語
 Publication: 1914-11 ~ 1916-5
 
