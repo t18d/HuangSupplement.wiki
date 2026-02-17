@@ -3135,6 +3135,10 @@ https://archive.org/stream/JapSin-1-54/Js1-54-web#page/n0/mode/1up
 
 > Jap. Sin. I-54 天主聖教實錄: a1641
 
+https://ctext.org/wiki.pl?if=gb&chapter=370298
+
+> OCR’ed text
+
 See [《天主實錄》各版本情況及創作源流淺析](https://journal.ipm.edu.mo/images/journal_c/2016_4/201604-081-090.pdf).
 
 ## 天主實義
