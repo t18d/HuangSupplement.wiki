@@ -2222,6 +2222,10 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=885acd85f3814bdba5a8
 
 > 09283-0001 崇禎刋本（存四卷）
 
+https://www.shidianguji.com/ens/book/CADAL02056234
+
+> searchable edn
+
 See further『梵蒂岡圖書館藏明清中西文化交流史文獻叢刊（第1輯）』vi.
 
 ## 七十家賦鈔
