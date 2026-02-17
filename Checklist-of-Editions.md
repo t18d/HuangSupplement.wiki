@@ -3074,6 +3074,14 @@ Composition: 甲辰正月, ie 1724
 
 See「『天方至聖實錄』概述」.
 
+## 天文畧論
+Author: Hobson \
+Cutting: 道光二十九年, ie c1849
+
+https://nla.gov.au/nla.obj-48006043
+
+> LMS 197-2
+
 ## 天學初函
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999011140
