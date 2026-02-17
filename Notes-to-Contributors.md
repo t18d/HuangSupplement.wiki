@@ -14,6 +14,13 @@ You are encouraged to start by picking an [open issue](https://github.com/t18d/H
 
 For things not covered here or in the Conventions, follow the _New Hart’s Rules_.
 
+## Bibles, Chinese 
+
+The [BibliaTodo Concordancia](https://www.bibliatodo.com/concordancia-biblica), under the ‘idioma’ 文言, offers full-text search for some of the earliest Chinese Bibles.
+
+> [!TIP]
+> The ‘Otras versiones’ button on each verse can be used to antedate a word.
+
 ## Calendars
 
 ### year to year
@@ -75,7 +82,7 @@ When a lemma is attested in a later edition of a dictionary, see if you can trac
 
 The larger online collections are indexed in [典津](https://guji.cckb.cn/). Its coverage of Oxon. Sinica and Paris. Chinois, however, is still incomplete.
 
-> [!TIP]
+> [!NOTE]
 > Wikimedia Commons backs up most items in these collections.
 
 Facsimiles of the Vatican’s holdings are published in 梵蒂岡圖書館藏明清中西文化交流史文獻叢刊: [1st series](https://book.douban.com/subject/25961801/), [2nd series](https://book.douban.com/subject/34853350/), [3rd series](https://book.douban.com/subject/36362415/).
