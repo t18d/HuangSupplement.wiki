@@ -87,7 +87,7 @@ The larger online collections are indexed in [典津](https://guji.cckb.cn/). It
 
 Facsimiles of the Vatican’s holdings are published in 梵蒂岡圖書館藏明清中西文化交流史文獻叢刊: [1st series](https://book.douban.com/subject/25961801/), [2nd series](https://book.douban.com/subject/34853350/), [3rd series](https://book.douban.com/subject/36362415/).
 
-The Jap. Sin. I-IV collection of the Roman Jesuit Archives is [partially digitised](https://arsi.jesuits.global/en/digital-arsi/chinese-books/). Its facsimile edition (耶穌會羅馬檔案館明清天主教文獻) is less accessible than the Vatican’s.
+The Jap. Sin. I-IV collection of the Roman Jesuit Archives is [partially digitised](https://arsi.jesuits.global/en/digital-arsi/chinese-books/). Its [facsimile edition](https://chinesecs.cn/912.html#_Toc389832258) (耶穌會羅馬檔案館明清天主教文獻) is less accessible than the Vatican’s.
 
 ## Japanese lexicography, earlier
 
