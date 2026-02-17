@@ -2210,6 +2210,20 @@ https://commons.m.wikimedia.org/wiki/File:NCL-02251_2_%E5%B9%B3%E6%92%AD%E5%85%A
 
 > NCL-02251: c1601
 
+## 七克
+Author: Diego de Pantoja \
+1st edn: c1614
+
+https://annas-archive.li/md5/fd74dd06172b680e7a1f1f09b373c33a
+
+> Borgia Cinese 332.3–4 明末刋本
+
+https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=885acd85f3814bdba5a8d2acf7371cd9fDQyMzQ40.JsGl2H_lv2uwCvMSM6xphFWM15bZAoFPnCg2ocuK870_&page=&SourceID=1&HasImage=
+
+> 09283-0001 崇禎刋本（存四卷）
+
+See further『梵蒂岡圖書館藏明清中西文化交流史文獻叢刊（第1輯）』vi.
+
 ## 七十家賦鈔
 
 https://annas-archive.li/md5/6befb5f28c7de140f5b156dbc294e457
