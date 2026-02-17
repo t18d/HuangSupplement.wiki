@@ -1532,6 +1532,18 @@ https://www.google.com/books/edition/_/LNHQy3fWWZQC
 
 See further「漢譯《幾何原本》的版本整理與翻譯研究」.
 
+## 記法
+Alias: 西國記法 \
+Composition: 萬曆二十三年, ie c1595
+
+https://gallica.bnf.fr/ark:/12148/btv1b9006393v
+
+> Chinois 5656
+
+https://ctext.org/wiki.pl?if=gb&res=3106342
+
+> OCR’ed text
+
 ## 佳人奇遇
 清議報 edn (chs. 1–11.5): 1898–1900 \
 飲冰室合集 edn: 1936
