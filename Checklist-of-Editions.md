@@ -2960,6 +2960,10 @@ https://nla.gov.au/nla.obj-58442622
 
 > LMS 5 咸豐己未仲秋刋本: 1859
 
+https://catalog.hathitrust.org/Record/100066241
+
+> searchable 1874 edn
+
 See further「晚清天文學譯著《談天》版本考」.
 
 ## 唐大詔令集
