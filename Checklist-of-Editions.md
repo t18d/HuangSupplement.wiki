@@ -2956,7 +2956,7 @@ https://commons.m.wikimedia.org/w/index.php?title=File%3ACADAL3000833_%E6%B3%B0%
 
 ## 談天
 
-https://nla.gov.au/nla.obj-58442665
+https://nla.gov.au/nla.obj-58442622
 
 > LMS 5 咸豐己未仲秋刋本: 1859
 
