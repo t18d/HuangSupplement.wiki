@@ -1447,8 +1447,9 @@ Corrected edn: 〃 〃 戊戌三月, ie 1898
 
 See further「關於『經世文編』」&「清『經世文編』研究」.
 
-## 皇朝文鑒
-Compilation: 淳熙六年正月, ie 1179
+## 皇朝文鑑
+Compilation: 淳熙六年正月, ie 1179 \
+Alias: 大宋文鑑 (1518), 宋文鑑 (1526)
 
 https://annas-archive.li/md5/d5e8cc0da6ba574815f00c173b4c97b7  
 https://annas-archive.li/md5/5ec541690718b7f40b3dc68b65d78765
@@ -1458,9 +1459,9 @@ https://annas-archive.li/md5/5ec541690718b7f40b3dc68b65d78765
 https://annas-archive.li/md5/348bd9b03d0fb612ec73dd1ee1d4e374  
 https://annas-archive.li/md5/fed238575db1fde80e99014230a9bf12  
 https://annas-archive.li/md5/0e1d3af70aa89b6c6f635abcc9d055b7  
-https://annas-archive.li/md5/8381611224e3eaf8f166ca02f47299f1
+https://annas-archive.li/md5/8381611224e3eaf8f166ca02f47299f1 or https://www.shidianguji.com/book/SBCK310
 
-> 6664 嘉泰四年新安郡齋刻本: c1204
+> 6664 嘉泰四年新安郡齋刻本: 1204
 
 See『宋人總集敘錄』.
 
