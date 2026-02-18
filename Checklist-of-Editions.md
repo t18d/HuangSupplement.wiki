@@ -3201,6 +3201,17 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 
 See further「張四維年譜」.
 
+## 通典
+1st draft: 貞元十七年, ie c801
+
+See「《通典》的撰述和流傳」.
+
+https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=006766
+
+> 400･1 北宋刋本: a1033
+
+See further『北宋版通典·別卷』.
+
 ## 通志
 Composition: 紹興三十一年, ie c1161
 
