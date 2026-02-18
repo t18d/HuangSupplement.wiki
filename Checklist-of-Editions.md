@@ -2108,6 +2108,9 @@ Translation: 義熙十四年二月, ie 418
 
 See「摩訶僧祇律私記」in xl.
 
+## Morrison, Robert
+Bibliography: [馬禮遜譯本版本考](ccsana.org/library/china/9_1_71.html)
+
 ## 牡丹亭
 Composition: 萬曆戊戌秋, ie 1598
 
