@@ -1756,6 +1756,11 @@ Cutting: 道光甲午年夏, ie 1834
 
 https://www.google.com/books/edition/%E6%95%91%E4%B8%96%E4%B8%BB%E8%80%B6%E7%A9%8C%E5%9F%BA%E7%9D%A3%E8%A1%8C%E8%AB%96%E4%B9%8B%E8%A6%81%E7%95%A7%E5%82%B3/B_UraWMGW_YC
 
+## 救世主耶穌新遺詔書
+Publication: ?1839
+
+https://www.shidianguji.com/ens/book/HY3520
+
 ## 郡齋讀書志
 四卷本: a1162 \
 二十卷本: a1170
