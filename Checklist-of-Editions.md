@@ -1151,6 +1151,9 @@ Publication: 1947
 
 https://commons.m.wikimedia.org/wiki/Category:%E5%9C%8B%E8%AA%9E%E8%BE%AD%E5%85%B8
 
+## Gützlaff, Carl
+Bibliography: [新嘉坡堅夏書院及其中文書刊對晚清經世學者之影響](https://annas-archive.li/md5/d55581f6c8115a5f7d39f553228c5806)
+
 ## 哈氏生理學
 1st edn: 1906
 
