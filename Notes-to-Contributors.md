@@ -14,6 +14,13 @@ You are encouraged to start by picking an [open issue](https://github.com/t18d/H
 
 For things not covered here or in the Conventions, follow the _New Hart’s Rules_.
 
+## Authorship, Jesuit
+### 共訂
+
+Chng (2022):
+
+> 衆修士審定的重點是內容，至於書中的譯詞並不是他們所關注的範圍。
+
 ## Bibles, Chinese 
 
 The [BibliaTodo Concordancia](https://www.bibliatodo.com/concordancia-biblica), under the ‘idioma’ 文言, offers full-text search for some of the earliest Chinese Bibles.
