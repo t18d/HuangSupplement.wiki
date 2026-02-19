@@ -614,6 +614,13 @@ Phonology: early General Sung
 
 See「《磧砂藏》隨函音義的注音面貌及其成因」.
 
+## 代疑篇
+Composition: a1621
+
+https://annas-archive.li/md5/9e11d5b5e3966d32858bcd3ad9944624
+
+> R.G.Or. III 219.9 天啓刋本
+
 ## 代疑續篇
 
 https://gallica.bnf.fr/ark:/12148/btv1b90064758
