@@ -3251,11 +3251,6 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=54&showType=1&indexName=dat
 
 See 王樹民『通志二十略·前言』.
 
-## 桐城吳先生全書
-Publication: 1904–?1928
-
-https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
-
 ## 童溪易傳
 六十四卦經傳: c1178 \
 Full edn: c1186
@@ -3434,6 +3429,17 @@ https://annas-archive.li/md5/0c0c9e9647719f3a5cd197e122f0540f
 
 9647: https://annas-archive.li/md5/d0f7830f9b5b8beccd4f55554b10096d
 > 淳熙八年（1181）尤刻本
+
+## 吳汝綸
+
+桐城吳先生全書:
+
+https://commons.m.wikimedia.org/wiki/Category:%E6%A1%90%E5%9F%8E%E5%90%B3%E5%85%88%E7%94%9F%E5%85%A8%E6%9B%B8
+
+> 18-_chüan_ edn (NCPSSD): c1904 \
+38-_chüan_ edn (CADAL): 1928
+
+See further『桐城派文集敘錄』.
 
 ## 無文印
 Composition: a1271
