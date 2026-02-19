@@ -1461,7 +1461,7 @@ https://annas-archive.li/md5/fed238575db1fde80e99014230a9bf12
 https://annas-archive.li/md5/0e1d3af70aa89b6c6f635abcc9d055b7  
 https://annas-archive.li/md5/8381611224e3eaf8f166ca02f47299f1 or https://www.shidianguji.com/book/SBCK310
 
-> 6664 嘉泰四年新安郡齋刻本: 1204
+> 6664 嘉泰四年新安郡齋刻本 (+清鈔配): 1204
 
 See『宋人總集敘錄』.
 
