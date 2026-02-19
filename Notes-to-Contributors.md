@@ -130,6 +130,8 @@ Use corner brackets instead of italics when citing Chinese titles.
 
 ## Subject bibliographies
 
+- Chu, 宋人別集敘錄 (Peking, 1999).
+- Chu, 宋人總集敘錄 (Peking, 2004).
 - Hsü, ‘晚清『四書』學著述及其出版研究’, doctoral thesis, 華東師範大學, 2016.
 - Schipper and Verellen, _The Taoist Canon_ (Chicago, 2004).
 - Ts’ao, ‘明代中後期四書學研究’, doctoral thesis, 山東大學, 2023, esp. 27.
