@@ -2107,6 +2107,9 @@ Publication: 1905–10
 
 https://archive.org/search?query=subject%3A%22Min+Pao%22&sort=title
 
+## 名臣碑傳琬琰集
+Compilation: c1194
+
 ## 摩訶僧祇律
 Translation: 義熙十四年二月, ie 418
 
