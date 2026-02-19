@@ -96,6 +96,11 @@ Facsimiles of the Vatican’s holdings are published in 梵蒂岡圖書館藏明
 
 The Jap. Sin. I-IV collection of the Roman Jesuit Archives is [partially digitised](https://arsi.jesuits.global/en/digital-arsi/chinese-books/). Its [facsimile edition](https://chinesecs.cn/912.html#_Toc389832258) (耶穌會羅馬檔案館明清天主教文獻) is less accessible than the Vatican’s.
 
+[Some of these texts](https://book.douban.com/subject/25741445/) are searchable in [a normalised edition](https://ctext.org/wiki.pl?if=gb&res=804348).
+
+> [!NOTE]
+> An earlier facsimile series that’s readily available today is 天主教東傳文獻.
+
 ## Japanese lexicography, earlier
 
 [_Genkai_](https://catalog.hathitrust.org/Record/008399961) | [Web _Genkai_](https://www.babelbible.net/genkai/genkai.cgi?mode=help&no=1)
