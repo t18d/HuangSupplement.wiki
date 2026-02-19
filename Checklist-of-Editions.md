@@ -2867,6 +2867,20 @@ https://gj.library.sh.cn/org/info/shl?uri=http://data.library.sh.cn/gj/resource/
 
 See further「《宋季三朝政要》版本略考」.
 
+## 宋祁
+Composition: a1061 \
+Dating: 宋祁年譜長編
+
+https://catalog.hathitrust.org/Record/012391376
+
+> 佚存叢書刋宋槧殘卷: c1810
+
+https://db2.sido.keio.ac.jp/kanseki/bib_detail?bibid=007218
+
+> 500･7 宋槧殘卷之殘卷: a1224
+
+See further『宋人別集敘錄』.
+
 ## 宋史
 Composition: c1345
 
