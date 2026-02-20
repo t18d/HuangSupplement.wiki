@@ -3342,7 +3342,10 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 See「《萬國公法》版本考述——兼談清末漢籍的東傳與回流」.
 
 ## 萬國史記
-1st China edn: 1880
+
+https://kyudb.snu.ac.kr/book/view.do?book_cd=GC06497_00
+
+> 奎中6497 申報館仿聚珎版印本: c1880
 
 https://www.google.com/books/edition/%E8%90%AC%E5%9C%8B%E5%8F%B2%E8%A8%98/uqQpAAAAYAAJ
 
