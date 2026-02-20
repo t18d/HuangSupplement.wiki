@@ -2224,6 +2224,22 @@ https://commons.m.wikimedia.org/wiki/File:NLC511-023031404011742-30833_%E5%BD%AD
 
 See further「《彭公案》研究」.
 
+## 平安通書
+
+https://digital.bodleian.ox.ac.uk/objects/5d0f9168-7374-46c7-ba18-b34ce9d00b40/
+
+> Sinica 1310: 1850
+
+https://digital.bodleian.ox.ac.uk/objects/5ec6a0c0-5b7b-42e7-aba1-101ea316fbe6/
+
+> Sinica 1771: 1851
+
+https://digital.bodleian.ox.ac.uk/objects/8e28238e-cb36-406a-a95b-7f898c6a9143/
+
+> Sinica 1772: 1852
+
+See further「麥嘉締《平安通書》及其中的漢語新詞」.
+
 ## 平播全書
 Preface: 萬曆辛丑孟秋, ie 1601
 
