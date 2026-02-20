@@ -2601,6 +2601,11 @@ https://commons.wikimedia.org/wiki/File:NLC892-GBZX0301015216-294926_%E7%9B%9B%E
 
 See further「《盛世危言》版本考」.
 
+## 聖書註疏
+Cutting: 道光十九年, ie c1839
+
+https://www.shidianguji.com/zh/book/HY3432
+
 ## 施案奇聞
 q.v. [施公案](#施公案)
 
