@@ -2593,6 +2593,13 @@ https://www.digital.archives.go.jp/file/1077798.html
 
 > 307-0094 安政乙卯冬刋本: c1855
 
+## 聖教源流
+Publication: ?1635
+
+https://gallica.bnf.fr/ark:/12148/btv1b90063340
+
+> Chinois 6882 鈔本
+
 ## 聖經約錄
 Author: \[Ricci] \
 Publication: 1605
