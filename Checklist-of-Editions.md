@@ -2594,11 +2594,13 @@ https://www.digital.archives.go.jp/file/1077798.html
 > 307-0094 安政乙卯冬刋本: c1855
 
 ## 聖教源流
-Publication: ?1635
+Composition: 1636
+
+See _Chinese Books and Documents in the Jesuit Archives in Rome, 14th-20th Centuries: A Descriptive Catalogue_, 188.
 
 https://gallica.bnf.fr/ark:/12148/btv1b90063340
 
-> Chinois 6882 鈔本
+> Chinois 6882
 
 ## 聖經約錄
 Author: \[Ricci] \
