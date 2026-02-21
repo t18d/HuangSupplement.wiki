@@ -3504,12 +3504,12 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZJLib-6284d02ed8147868cc5
 > 善000735 嘉靖十七年（1538）蔣宗雨刻本
 
 ## 五經文字
-Preface dated 大曆十一年六月七日, ie 776-6-27
+Preface: 大曆十一年六月七日, ie 776-6-27
 
-> 然張參五經文字並不諱反,則知凡此之類必起於大曆以後矣。（音學五書）
+See further「《五經文字》《九經字樣》石經系統和刻本系統研究」.
 
 ## 武則天四大奇案
-Editio princeps: 光緒二十八年上海耕石書局石印本, ie c1902
+1st edn: 光緒二十八年上海耕石書局石印本, ie c1902
 
 ## 物理小識
 Finalisation: c1664 \
