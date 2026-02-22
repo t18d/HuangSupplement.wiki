@@ -54,14 +54,20 @@ One can’t do serious work on Mandarin Chinese without mastering the classical 
 - the standard grammars, viz. Yang and He (2001), Pulleyblank (1995) and Chou (1959–62).
 - Meng, 之乎者也非口語論 (Nanking, 2017).
 - Herforth, [Basic references for pre-Han and Han Chinese](https://github.com/t18d/HuangSupplement/blob/main/assets/Basic%20references%20for%20pre-Han%20and%20Han%20Chinese.pdf), 2013.
-- Kung, 中國歷代職官別名大辭典 (Peking, 2019).
-- Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250) (Stockholm, 1954).
 
 > [!TIP]
-> These single-volume dictionaries cover the same ground. Chang was responsible for two fascicles in Wang et al. so the other fascicles may offer better analysis than Chang (2023).
+> These single-volume dictionaries cover less ground than 漢語大字典:
 > 
 > - Wang et al., 王力古漢語字典 (Peking, 2000).
 > - Chang, 古漢語大字典 (Peking, 2023).
+> 
+> Chang was responsible for two fascicles in Wang et al. so the other fascicles may offer better analysis than Chang (2023).
+
+- Kung, 中國歷代職官別名大辭典 (Peking, 2019).
+- Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250) (Stockholm, 1954).
+
+> [!WARNING]
+> P’an, 漢語古音手冊 (Shanghai, 2023) should be used with caution as it’s surprisingly uninformed about the non-phonetic aspects of the language.
 
 To consult native speakers’ intuitions, the first port of call is:
 
