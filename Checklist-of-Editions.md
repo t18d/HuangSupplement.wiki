@@ -2665,6 +2665,9 @@ Publication: 光緒三十三年正月, ie 1907
 
 https://commons.wikimedia.org/w/index.php?title=File%253ANLC511-027031202010729-73417_%E5%8D%81%E4%B8%83%E5%9C%8B%E6%86%B2%E6%B3%95%E6%AD%A3%E6%96%87%E5%BD%99%E7%BA%82.pdf&page=429
 
+## 十三經
+Titles: see「正經注疏合刻早期進程蠡測」.
+
 ## 時務報
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%99%82%E5%8B%99%E5%A0%B1
