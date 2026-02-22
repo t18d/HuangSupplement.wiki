@@ -58,7 +58,7 @@ One can’t do serious work on Mandarin Chinese without mastering the classical 
 - Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250) (Stockholm, 1954).
 
 > [!TIP]
-> The following items cover the same ground. Chang was responsible for two fascicles in Wang et al. so the other fascicles may offer better analysis than Chang (2023).
+> These single-volume dictionaries cover the same ground. Chang was responsible for two fascicles in Wang et al. so the other fascicles may offer better analysis than Chang (2023).
 > 
 > - Wang et al., 王力古漢語字典 (Peking, 2000).
 > - Chang, 古漢語大字典 (Peking, 2023).
