@@ -3555,6 +3555,15 @@ Completion: c1846
 
 See「清代陝西三原藏書家李錫齡家世、生平考略」.
 
+## 西遊地球聞見畧傳
+Publication: 1819
+
+https://archives.soas.ac.uk/books/h-419543627
+
+> RM c.157.h.1
+
+See further [1819 年的兩本西方地理書](https://www2.kansai-u.ac.jp/shkky/wakumon/no-08/wakumon8_12_shen%20guowei.pdf).
+
 ## 西遊記
 ### 繁本
 Foreword: 壬辰夏端四日, ie 1592
