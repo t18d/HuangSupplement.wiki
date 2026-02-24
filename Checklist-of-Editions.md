@@ -642,7 +642,7 @@ https://mhdb.mh.sinica.edu.tw/dictionary/intro.php?book=19
 ## _Dicionário Português-Chinês_
 Composition: 1583-6-19 (Zamponi)
 
-See [Per una nuova immagine del dizionario portoghese-cinese attribuito a Ricci e Ruggieri](https://www.academia.edu/18469660/Zamponi_R_2012_Per_una_nuova_immagine_del_dizionario_portoghese_cinese_attribuito_a_Matteo_Ricci_e_Michele_Ruggieri_In_Humanitas_Attualit%C3%A0_di_Ricci_Testi_fortuna_interpretazioni_ed_by_F_Mignini_Quodlibet_Macerata_pp_65_101?source=swp_share).
+See [Per una nuova immagine del dizionario portoghese-cinese attribuito a Ricci e Ruggieri](https://www.academia.edu/18469660/Zamponi_R_2012_Per_una_nuova_immagine_del_dizionario_portoghese_cinese_attribuito_a_Matteo_Ricci_e_Michele_Ruggieri_In_Humanitas_Attualit%C3%A0_di_Ricci_Testi_fortuna_interpretazioni_ed_by_F_Mignini_Quodlibet_Macerata_pp_65_101).
 
 ## _A Dictionary of the Chinese Language_
 Author: Morrison \
@@ -699,6 +699,13 @@ https://commons.wikimedia.org/wiki/Category:%E5%9C%B0%E7%90%86%E5%A4%A7%E5%85%A8
 下編: 1854
 
 https://www.shidianguji.com/zh/book/HY3985
+
+## 地理質學啟蒙
+Printing: 光緒丙戌仲冬, ie 1886
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=312001045535
+
+> 線02355
 
 ## 點石齋畫報
 Publication: 1884–98
