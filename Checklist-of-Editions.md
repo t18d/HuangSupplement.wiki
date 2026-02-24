@@ -2248,6 +2248,11 @@ https://commons.m.wikimedia.org/wiki/File:NCL-02251_2_%E5%B9%B3%E6%92%AD%E5%85%A
 
 > NCL-02251: c1601
 
+## 普通百科新大詞典
+Publication: 1911
+
+https://commons.wikimedia.org/wiki/Category:%E6%99%AE%E9%80%9A%E7%99%BE%E7%A7%91%E6%96%B0%E5%A4%A7%E8%A9%9E%E5%85%B8
+
 ## 七克
 Author: Diego de Pantoja \
 1st edn: c1614
