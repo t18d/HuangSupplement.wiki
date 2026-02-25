@@ -2593,6 +2593,12 @@ See「《少年世界》的社會調查述論」.
 ## 少年中國
 Publication: 1919–24
 
+## 社會心理學新論
+
+https://commons.wikimedia.org/w/index.php?title=File:SSID-12443099_%E7%A4%BE%E6%9C%83%E5%BF%83%E7%90%86%E5%AD%B8%E6%96%B0%E8%AB%96.pdf&page=3
+
+> 1st edn: 1924
+
 ## 神相全編
 Pseudepigrapha: Ming
 
