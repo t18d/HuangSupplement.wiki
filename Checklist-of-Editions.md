@@ -4251,6 +4251,22 @@ Sung and Tu (2022) wrote
 
 See, most recently, 「《元刊雜劇三十種》版本問題新論——兼及“三十種”的分類和分期」.
 
+## 遠鏡說
+Preface: 天啓六年八月, ie 1626
+
+https://kyudb.snu.ac.kr/book/view.do?book_cd=GC03418_00
+
+> Ming edn
+
+Shih Yün-li (2026) communicated:
+
+> The reasons why I determined that copy being a Ming version are:
+> 
+> 1. All copies used to belong to parts of the Chongzhenglishu still keep the original Chongzhenlishu title page without any Change, although the handwritten titles on the book-cases have been changed into Xiyangxinfalishu.
+> 2. The pages listing all authors in these copies do not change, especially the official title of Xu Guangqi is not changed.
+> 3. The by lines of the Yuanjingshuo do not change either, where the Chinese name of Schall is Tang Ruwang 湯如望, similar to the name used in his Ceshilue 測食略 printed in 1625, rather than Tang Ruowang 湯若望 as in the Qing version of the Yuanjingshuo.
+> 4. Several additional paragraphs to both the table of contents and end of the whole book in the Qing version do not appear anywhere in the copy.
+
 ## 遠西奇器圖說錄最
 Authors: Schreck and Wang (遠西奇器圖說錄最); Wang (新製諸器圖說) \
 Cutting: 崇禎改元中秋日, ie 1628 
