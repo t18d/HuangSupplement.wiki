@@ -64,6 +64,10 @@ One can’t do serious work on Mandarin Chinese without mastering the classical 
 > Chang was responsible for two fascicles in Wang et al. so the other fascicles may offer better analysis than Chang (2023).
 
 - Kung, 中國歷代職官別名大辭典 (Peking, 2019).
+
+> [!TIP]
+> When in doubt about a suspected taboo substitute, look for existing scholarship on the relevant word in [A Concordance of Taboo](https://t18d.github.io/taboo-concordance/).
+
 - Karlgren, [Compendium of Phonetics in Ancient and Archaic Chinese](https://archive.org/details/Bulletin26/page/n250) (Stockholm, 1954).
 
 > [!WARNING]
