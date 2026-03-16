@@ -799,6 +799,9 @@ https://annas-archive.li/md5/e6e5a49c033d26111d8ed15607502592
 > 敦煌本
 
 ## 敦煌
+
+https://idp.bl.uk
+
 ### Pelliot chinois
 https://idp.bl.uk/references/PelliotChinois_I/  
 https://idp.bl.uk/references/PelliotChinois_II/  
@@ -876,6 +879,20 @@ See「祝穆與《方輿勝覽》散論」.
 Composition: 1688-5-30 ~ 1688-9-7
 
 See「張鵬翮年譜」.
+
+## 佛名經
+20-_chüan_ edn: c665 \
+16-_chüan_ edn: c799
+
+https://annas-archive.gl/md5/055501c62886c58e29b4844b18fd5bd8
+
+> S.6511
+
+https://idp.bl.uk/collection/B8632887D6224F718E95CC9B67D1921A/
+
+> BD01836
+
+See now「敦煌本《馬頭羅刹經》輯校與研究」.
 
 ## 婦女時報
 Publication: 1911–7
