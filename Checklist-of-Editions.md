@@ -3651,6 +3651,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=12&showType=1&indexName=dat
 
 See「王錫祺《小方壺齋輿地叢鈔》編輯出版理念述論」.
 
+## 小說新報
+Publication: 1915–23
+
+https://commons.wikimedia.org/wiki/Category:%E5%B0%8F%E8%AA%AA%E6%96%B0%E5%A0%B1
+
 ## 小五義
 http://read.nlc.cn/allSearch/searchDetail?searchType=all&showType=1&indexName=data_466&fid=D8690500
 
