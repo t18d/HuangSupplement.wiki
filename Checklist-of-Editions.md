@@ -302,9 +302,6 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See further「《測量法義》在中國：翻譯、傳播與發展」.
 
-## 插增田虎王慶忠義水滸傳
-古本小說集成：萬曆二十二年（1594）前
-
 ## 察世俗每月統記傳
 Publication: 1815–22
 
@@ -2803,6 +2800,15 @@ See「《數書九章》流傳新考——趙琦美鈔本初探」.
 https://dl.ndl.go.jp/pid/2938262
 
 > 2nd edn, 1892
+
+## 水滸傳
+繁本：
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999029357
+
+> 17358 容與堂本: 1610
+
+See『水滸傳版本知見錄』.
 
 ## 說岳全傳
 Composition: 乾隆九年, ie c1744
