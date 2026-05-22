@@ -2802,6 +2802,10 @@ https://dl.ndl.go.jp/pid/2938262
 > 2nd edn, 1892
 
 ## 水滸傳
+Composition: a1524
+
+See『「水滸傳」成書時間研究』.
+
 繁本：
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999029357
