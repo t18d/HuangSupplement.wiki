@@ -2530,6 +2530,11 @@ https://annas-archive.gl/md5/3704aa7166512b7b17de4089a1314fb1
 
 > 至治新刋, ie a1323
 
+## 三國志演義
+Composition: a1494
+
+See now「《三國志演義》成書時間百年論爭之我見」.
+
 ## 三山論學紀
 Composition: c1627
 
