@@ -1077,8 +1077,10 @@ https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=54b79607f58c18983e91
 See「劉獻廷《廣陽雜記》抄刻本研究」.
 
 ## 廣韻
-成書：1007  
-定名『大宋重修廣韻』：1008
+Compilation: 1007  
+Named 大宋重修廣韻: 1008
+
+See「略論元泰定本《廣韻》」.
 
 ## 龜巢藁
 Composition: a1392
