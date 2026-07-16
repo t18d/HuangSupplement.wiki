@@ -3381,6 +3381,11 @@ q.v. the 100-_chüan_ edn of [海國圖志](#海國圖志)
 
 See「《外國史略》及其作者問題新探」.
 
+## 宛如約
+Printing: early Ch’ing
+
+See「《宛如約》研究」.
+
 ## 萬國地理全集
 Composition: a1844
 
@@ -4397,6 +4402,11 @@ https://rarebooks-maps.npm.edu.tw/index.php?act=Display/image/9652WJIPyT=#e1l
 > 012275–9 至正四年余氏勤德堂刊本: c1344
 
 See『《增修互注禮部韻略》研究』&「三部宋刻《增修互注禮部韻略》的版本考論」.
+
+## 斬鬼傳
+Composition: a1688
+
+See「《斬鬼傳》的版本源流及其刊行過程」.
 
 ## 湛然居士文集
 Composition: a1236
