@@ -2021,6 +2021,11 @@ See「[《六合丛谈》之缘起](http://www2.kansai-u.ac.jp/shkky/wakumon/no-
 
 https://annas-archive.gl/md5/3407f789f63c42bddbe1c3b2bfdb1543
 
+## 六書通
+Publication: c1720
+
+See further「《六書通》所錄古文來源考」.
+
 ## Lond. Or. 7418
 
 「上海開埠初期的華商外貿業——英國收藏的敦利商棧等簿冊文書並考釋」
