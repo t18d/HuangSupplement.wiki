@@ -2153,6 +2153,15 @@ See「摩訶僧祇律私記」in xl.
 ## Morrison, Robert
 Bibliography: [馬禮遜譯本版本考](ccsana.org/library/china/9_1_71.html)
 
+## 脈望館鈔校本古今雜劇
+Compilation: 1614–7
+
+https://commons.wikimedia.org/wiki/Category:%E8%84%88%E6%9C%9B%E9%A4%A8%E9%88%94%E6%A0%A1%E6%9C%AC%E5%8F%A4%E4%BB%8A%E9%9B%9C%E5%8A%87
+
+> 古本戲曲叢刊
+
+See now「《脈望館鈔校本古今雜劇》目錄、冊籍的整理及其價值」.
+
 ## 牡丹亭
 Composition: 萬曆戊戌秋, ie 1598
 
