@@ -149,6 +149,15 @@ https://www.digital.archives.go.jp/file/1084373.html
 
 See further「商濬《稗海》研究」.
 
+## 包待制智斬魯齋郎
+Alias: 魯齋郎
+
+https://commons.wikimedia.org/w/index.php?title=File%3ACADAL06386514_%E8%84%88%E6%9C%9B%E9%A4%A8%E9%88%94%E6%A0%A1%E6%9C%AC%E5%8F%A4%E4%BB%8A%E9%9B%9C%E5%8A%87_32.djvu&page=63
+
+> 古名家本: c1616
+
+See further『元雜劇版本研究』.
+
 ## 保羅言行錄
 Publication: 1837
 
@@ -2159,6 +2168,10 @@ Compilation: 1614–7
 https://commons.wikimedia.org/wiki/Category:%E8%84%88%E6%9C%9B%E9%A4%A8%E9%88%94%E6%A0%A1%E6%9C%AC%E5%8F%A4%E4%BB%8A%E9%9B%9C%E5%8A%87
 
 > 古本戲曲叢刊
+
+https://luckysafe.pixnet.net/blog/posts/11405200527
+
+> ToC
 
 See now「《脈望館鈔校本古今雜劇》目錄、冊籍的整理及其價值」.
 
