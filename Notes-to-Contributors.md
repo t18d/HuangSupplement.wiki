@@ -95,6 +95,12 @@ When a lemma is attested in a later edition of a dictionary, see if you can trac
 
 ## Incunabula & manuscripts
 
+> [!TIP]
+> The following treatises are essential to the correct interpretation of evidence:
+>
+> - Kuo, 中國古籍原刻翻刻與初印後印研究, 3 vols (Shanghai, 2015).
+> - Wang, 古籍書名考 (Peking, 2021).
+
 The larger online collections are indexed in [典津](https://guji.cckb.cn/). Its coverage of Oxon. Sinica and Paris. Chinois, however, is still incomplete.
 
 > [!NOTE]
