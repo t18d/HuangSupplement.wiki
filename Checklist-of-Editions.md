@@ -2554,6 +2554,9 @@ https://commons.wikimedia.org/wiki/File:Harvard_drs_430433744_%E4%B8%89%E6%9C%9D
 Erudition’s dating of the PKU copy came from 毀禁書叢刊. See further「《三朝要典》研究」.
 
 ## 三國志平話
+Composition: Yüan
+
+See「古人名字辨正」116.
 
 https://annas-archive.gl/md5/3704aa7166512b7b17de4089a1314fb1
 
