@@ -4256,10 +4256,10 @@ http://kanji.zinbun.kyoto-u.ac.jp/db-machine/toho/html/C029menu.html
 
 See further「宋代風水文獻研究」.
 
-## 玉台新詠
+## 玉臺新詠
 Compilation: a583
 
-See「《玉台新詠》的編者與梁陳文學思想的實際」.
+See「《玉臺新詠》的編者與梁陳文學思想的實際」, which isn’t superseded by『「玉臺新詠」成書研究』.
 
 ## 余師錄
 Preface: 紹熙四年冬至日, ie 1193
