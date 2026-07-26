@@ -2274,6 +2274,11 @@ https://commons.m.wikimedia.org/wiki/File:NLC511-023031404011742-30833_%E5%BD%AD
 
 See further「《彭公案》研究」.
 
+## 品花寶鑒
+Completion: 1836
+
+See now「《品花寶鑒》成書時間新證」.
+
 ## 平安通書
 
 https://digital.bodleian.ox.ac.uk/objects/5d0f9168-7374-46c7-ba18-b34ce9d00b40/
