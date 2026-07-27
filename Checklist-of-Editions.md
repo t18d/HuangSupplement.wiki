@@ -1973,6 +1973,19 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000601_%E5%90%8F%E5%A
 
 > 2194 元德安府穆虎彬刻本
 
+## 連城璧
+Alias: 無聲戲 (a1661)
+
+<img width="1087" height="933" alt="回目次序對比" src="https://github.com/user-attachments/assets/4fd978dd-a881-467a-a808-8fc2ea76b3cf" />
+
+https://www.dl-library.net.cn/book/book.php?id=721411 \
+https://annas-archive.gl/md5/4800ffedd81dea4676c1af476f5c28df \
+https://annas-archive.gl/md5/9e48784893b9f003d2c71ee61856334b
+
+> 721411 日本鈔本: a1680
+
+See「大連圖書館藏《連城璧》的版本價值」&「李漁生卒年考證補苴」.
+
 ## 兩般秋雨盦隨筆
 Composition: a1834 \
 Foreword: 道光十七年五月初一, ie 1837-6-3
