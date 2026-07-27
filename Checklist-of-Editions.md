@@ -1976,7 +1976,7 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZHSY000601_%E5%90%8F%E5%A
 ## 連城璧
 Alias: 無聲戲 (a1661)
 
-<img width="1087" height="933" alt="回目次序對比" src="https://github.com/user-attachments/assets/4fd978dd-a881-467a-a808-8fc2ea76b3cf" />
+<img width="50%" alt="回目次序對比" src="https://github.com/user-attachments/assets/4fd978dd-a881-467a-a808-8fc2ea76b3cf" />
 
 https://www.dl-library.net.cn/book/book.php?id=721411 \
 https://annas-archive.gl/md5/4800ffedd81dea4676c1af476f5c28df \
