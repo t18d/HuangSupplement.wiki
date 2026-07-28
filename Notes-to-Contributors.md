@@ -160,6 +160,7 @@ Use corner brackets instead of italics when citing Chinese titles.
 - Chu, 宋人總集敘錄 (Peking, 2004).
 - Hsü, ‘晚清『四書』學著述及其出版研究’, doctoral thesis, 華東師範大學, 2016.
 - Hsü–Wang, 桐城派文集敘錄 (Lüchow, 2016).
+- Kuo, 明清傳奇總錄 (Shihmen, 1997).
 - Schipper–Verellen, _The Taoist Canon_ (Chicago, 2004).
 - Ts’ao, ‘明代中後期四書學研究’, doctoral thesis, 山東大學, 2023, esp. 27.
 - Yang, ‘歷代則例沿革考’, 中國歷史研究院集刊, 2 (2021): [T’ang–Ming](http://archive.today/cUIWh) | [Ch’ing](http://archive.today/PjbB7)
