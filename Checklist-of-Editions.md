@@ -3698,7 +3698,7 @@ https://annas-archive.gl/md5/4bd857b1f07f72c1102b7e4d71042fb3
 https://digital.staatsbibliothek-berlin.de/werkansicht?PPN=PPN3343673390&PHYSID=PHYS_0001&view=overview-info \
 https://rbook.ncl.edu.tw/NCLSearch/Search/SearchDetail?item=a1a2167b68d84cf69359989c9d17c1f9fDg5ODU3MQ2.MdSb7YB6baotrJbuNGOy0dIA_084Az14UwV6uPKUdK8_&page=&SourceID=1&HasImage=
 
-> Libri sin. N.S. 951 廣慶堂刋本: c1610
+> Libri sin. N.S. 9515 廣慶堂刋本: c1610
 
 See further『明清傳奇總錄』.
 
