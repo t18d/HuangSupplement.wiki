@@ -963,6 +963,15 @@ https://commons.wikimedia.org/wiki/Category:%E6%A0%BC%E8%87%B4%E5%BD%99%E7%B7%A8
 
 See further「《格致匯編》創刊和停刊的緣由」.
 
+## 姑妄言
+Preface: 雍正庚戌中元之次日, ie 1730
+
+https://annas-archive.gl/md5/fe660c26a50ae6723a048c7c133ea10a
+
+> 二十四回鈔本: a1735
+
+See「《姑妄言》的發現與研究述評」.
+
 ## 古今情海
 
 http://read.nlc.cn/allSearch/searchDetail?searchType=&showType=1&indexName=data_511&fid=023031404020243  
