@@ -1461,6 +1461,17 @@ https://annas-archive.gl/md5/1661e178eb5844683d82e4815593a062
 
 > 殿12146–85 乾隆四十六年刋本
 
+## 花陣綺言
+Composition: a1587
+
+See the foreword in 古本小說集成.
+
+https://annas-archive.gl/md5/b45bf4d461a6bcb9050b6e62e4dc8af1 \
+https://annas-archive.gl/md5/cc6c513325be6bc980527901e18ccf46
+
+> [!WARNING]
+> Not to be confused with the Mandarin paraphrase 金瓶奇緣 (Nanning, 1995).
+
 ## 華北月報
 
 https://commons.wikimedia.org/wiki/Category:%E5%8D%8E%E5%8C%97%E6%9C%88%E6%8A%A5
