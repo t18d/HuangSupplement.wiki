@@ -3768,6 +3768,17 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=54&showType=1&indexName=dat
 
 See further「正續《小五義》作者考論」.
 
+## 新編事文類聚翰墨全書
+Alias: 新編事文類聚翰墨大全 \
+Compilation: 1307 (大德本), 1324 (泰定本), a1435 (明初本)
+
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999005508 \
+https://www.shidianguji.com/book/NGJ89241199900550817051
+
+> 02334 明初本
+
+See『《新編事文類聚翰墨全書》研究』.
+
 ## 新潮
 Publication: 1919–22
 
