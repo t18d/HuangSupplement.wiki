@@ -3908,6 +3908,11 @@ Publication: 1896
 
 This and 增訂徐文定公集 contain much forgery; see『徐光啓集·凡例』.
 
+## 許國公奏議
+Composition: 1231–62
+
+See further「從《許國公奏議》看吳潛的海防思想」n. 2.
+
 ## 續金瓶梅
 Composition: a1661
 
