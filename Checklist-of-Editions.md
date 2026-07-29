@@ -2178,6 +2178,11 @@ https://www.shidianguji.com/ens/book/HY4849
 
 See further「裨治文與他的《美理哥合省國志略》」.
 
+## 捫蝨新話
+Revision: 1157
+
+See「去偽存真:《捫蝨新話》作者考」.
+
 ## 秘書省續編到四庫闕書目
 Rev. edn: a1162
 
