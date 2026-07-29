@@ -2179,9 +2179,14 @@ https://www.shidianguji.com/ens/book/HY4849
 See further「裨治文與他的《美理哥合省國志略》」.
 
 ## 捫蝨新話
-Revision: 1157
+Finalisation: 1178
 
-See「去偽存真:《捫蝨新話》作者考」.
+http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999022802 \
+https://www.shidianguji.com/book/NGJ892411999022802139650
+
+> 13493 嘉靖十一年儒學警悟鈔本: 1532
+
+See「《捫蝨新話》版本源流考」.
 
 ## 秘書省續編到四庫闕書目
 Rev. edn: a1162
