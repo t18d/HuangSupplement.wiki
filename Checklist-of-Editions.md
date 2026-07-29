@@ -914,6 +914,11 @@ https://commons.wikimedia.org/wiki/Category:%E5%A9%A6%E5%A5%B3%E9%9B%9C%E8%AA%8C
 
 > 1915–25
 
+## 負暄野錄
+Composition: c1219
+
+See further「陳槱《負暄野錄》研究」.
+
 ## 噶喇吧紀略
 Composition: c1744 \
 Publication: 乾隆戊辰孟秋, ie 1748
