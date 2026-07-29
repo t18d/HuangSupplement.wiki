@@ -22,6 +22,9 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=
 
 See「四卷本《愛日精廬藏書志》的文獻學價值」.
 
+## 愛日齋叢抄
+Composition: a1279
+
 ## 安吳四種
 Compilation: c1844 \
 1st edn: c1846
