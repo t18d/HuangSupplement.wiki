@@ -1293,6 +1293,11 @@ https://hdl.loc.gov/loc.wdl/wdl.17857
 
 See further「《韓非子》“乾道本”流傳始末」.
 
+## 漢隸韻要
+Compilation: a1622
+
+See「祝允明、文徵明《漢隸韻要》辨偽」.
+
 ## 漢隸字源
 Preface: 慶元三年十二月朔旦, ie 1198-1-9
 
