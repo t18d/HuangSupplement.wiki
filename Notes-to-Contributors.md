@@ -96,10 +96,11 @@ When a lemma is attested in a later edition of a dictionary, see if you can trac
 ## Incunabula & manuscripts
 
 > [!TIP]
-> The following treatises are essential to the correct interpretation of evidence:
+> The following studies are essential to the correct interpretation of evidence:
 >
 > - Huang, 古籍書名考 (Peking, 2021).
 > - Kuo, 中國古籍原刻翻刻與初印後印研究, 3 vols (Shanghai, 2015).
+> - Lin, ‘古書的編號’, 圖書館雜誌, 37/2 (2018), 120–8.
 
 The larger online collections are indexed in [典津](https://guji.cckb.cn/). Its coverage of Oxon. Sinica and Paris. Chinois, however, is still incomplete.
 
