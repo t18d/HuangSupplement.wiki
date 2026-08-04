@@ -1548,7 +1548,7 @@ See「《黃氏日抄》九十七卷本出版過宋紹定二年本嗎」.
 
 ## 黃繡球
 Serialisation (26 _hui_): 1905–6 (新小說) \
-Publication (30 _hui_): c1907 \
+Publication (30 _hui_): 1907 \
 Author: 湯寶榮
 
 See「《黃繡球》的作者頤瑣考」&「對《黃繡球》作者頤瑣就是湯寶榮的補證」.
