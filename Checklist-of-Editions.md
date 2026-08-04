@@ -1551,6 +1551,9 @@ See「《黃氏日抄》九十七卷本出版過宋紹定二年本嗎」.
 
 https://commons.wikimedia.org/wiki/Category:%E9%81%A0%E7%94%9F%E9%81%BA%E8%91%97
 
+## 活地獄
+1–39 _hui_: a1906
+
 ## Jap. Sin. I-IV
 
 https://arsi.jesuits.global/en/digital-arsi/chinese-books/
