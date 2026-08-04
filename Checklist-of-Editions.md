@@ -3911,9 +3911,11 @@ https://gallica.bnf.fr/ark:/12148/btv1b10885551g
 See「彈詞《倭袍傳》的流傳與諸文本」.
 
 ## 繡像小說
-https://books.google.com/books/about/%E7%B9%A1%E5%83%8F%E5%B0%8F%E8%AA%AA.html?id=BVEtAAAAYAAJ
+Publication: 1903–7
 
-> i–ix
+https://commons.wikimedia.org/wiki/Category:%E7%B9%A1%E5%83%8F%E5%B0%8F%E8%AA%AA
+
+See「關於《繡像小說》的刊行、停刊和編者」&「再議《繡像小說》的停刊時間」.
 
 ## 虛字說
 Composition: 康熙四十九年七月, ie 1710 \
