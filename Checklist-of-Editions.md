@@ -3549,6 +3549,11 @@ Publication: 1930
 
 https://commons.m.wikimedia.org/wiki/Category:%E7%8E%8B%E9%9B%B2%E4%BA%94%E5%A4%A7%E8%BE%AD%E5%85%B8
 
+## 王禎農書
+Composition: a1304
+
+See the editio minor of Sun and Yu (2014), whose editio maior 王禎農書匯校 is forthcoming.
+
 ## 維楨錄
 Composition: a1538
 
