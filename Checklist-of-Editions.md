@@ -2452,6 +2452,16 @@ https://commons.m.wikimedia.org/wiki/Category:1806_books_from_China
 
 > A03226: editio princeps
 
+## 潛州集
+Composition: 1694–7
+
+https://www.shidianguji.com/book/HY7125 \
+https://gj.library.sh.cn/org/info/harvard?uri=http://data.library.sh.cn/gj/resource/instance/junro1ejwk8niwjx
+
+> T/9117/1328 康熙刻後印本
+
+See「張貞事跡著述考略」.
+
 ## 欽定科場條例
 1st edn: 順治二年
 
