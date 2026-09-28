@@ -90,6 +90,11 @@ http://read.nlc.cn/allSearch/searchDetail?searchType=14&showType=1&indexName=dat
 
 See「兩部《八旗通志》比較研究」.
 
+## 八仙得道傳
+Composition: c1868
+
+See「《八仙得道傳》研究」.
+
 ## 白孔六帖
 
 https://commons.m.wikimedia.org/wiki/File:SBL076_%E5%94%90%E5%AE%8B%E7%99%BD%E5%AD%94%E5%85%AD%E5%B8%96.pdf
