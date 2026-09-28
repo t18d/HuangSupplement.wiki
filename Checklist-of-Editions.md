@@ -1443,6 +1443,11 @@ Composition: ?a1837
 ## 後紅樓夢
 Composition: a1796
 
+https://commons.wikimedia.org/wiki/File:CADAL06200311_%E5%8F%A4%E6%9C%AC%E5%B0%8F%E8%AA%AA%E9%9B%86%E6%88%90%EF%BC%9A%E5%BE%8C%E7%B4%85%E6%A8%93%E5%A4%A2%C2%B7%E4%B8%8A.djvu \
+https://commons.wikimedia.org/wiki/File:CADAL06200312_%E5%8F%A4%E6%9C%AC%E5%B0%8F%E8%AA%AA%E9%9B%86%E6%88%90%EF%BC%9A%E5%BE%8C%E7%B4%85%E6%A8%93%E5%A4%A2%C2%B7%E4%B8%8B.djvu
+
+> 清鈔本
+
 See「《紅樓夢》續書的最新統計、類型分梳及創作緣起」.
 
 ## 湖海樓叢書
