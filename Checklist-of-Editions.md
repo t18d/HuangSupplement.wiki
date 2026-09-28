@@ -2564,6 +2564,17 @@ https://www.digital.archives.go.jp/DAS/meta/listPhoto?LANG=default&BID=F10000000
 
 See further「《全邊略記》版本評釋」.
 
+## 全唐詩
+
+read.nlc.cn/allSearch/searchDetail?searchType=10024&showType=1&indexName=data_892&fid=411999031629 \
+https://commons.wikimedia.org/w/index.php?title=Category:%E5%85%A8%E5%94%90%E8%A9%A9&filefrom=CNTS-00047989000+52+%E5%85%A8%E5%94%90%E8%A9%A9.pdf#mw-category-media
+
+> 18904 康熙四十六年揚州書局刋本: 1707
+
+https://zh.wikisource.org/wiki/%E5%85%A8%E5%94%90%E8%A9%A9
+
+> ToC
+
 ## 全體通考
 Preface: 光緒甲申孟夏, ie 1884
 
