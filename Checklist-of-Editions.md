@@ -1440,6 +1440,11 @@ Composition: ?a1837
 
 > ed. pr.: 2005
 
+## 後紅樓夢
+Composition: a1796
+
+See「《紅樓夢》續書的最新統計、類型分梳及創作緣起」.
+
 ## 湖海樓叢書
 
 https://commons.m.wikimedia.org/wiki/Category:%E6%B9%96%E6%B5%B7%E6%A8%93%E5%8F%A2%E6%9B%B8
