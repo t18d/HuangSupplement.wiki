@@ -1843,6 +1843,18 @@ Composition: a1753
 
 See further「北京大學圖書館藏影鈔本《相臺岳氏刊正九經三傳沿革例》發微」.
 
+## 九經字樣
+
+https://guji.nlc.cn/resource/resourceDetail?id=1011107&type=ziyuan
+
+> 席本
+
+https://shuge.hanjihebi.com/%E4%B9%A6%E6%A0%BC%E7%BD%91%E7%AB%99%E8%B5%84%E6%BA%90/%E9%87%91%E7%9F%B3%E4%B9%A6%E6%B3%95/%E4%BA%94%E7%BB%8F%E6%96%87%E5%AD%97.3%E5%8D%B7.%E9%99%84%E6%96%B0%E5%8A%A0%E4%B9%9D%E7%BB%8F%E5%AD%97%E6%A0%B7.%E5%94%90%E5%BC%A0%E5%8F%82%E6%92%B0.%E6%B8%85%E4%B9%BE%E9%9A%86%E6%97%B6%E6%9C%9F%E7%A5%81%E9%97%A8%E9%A9%AC%E6%B0%8F%E4%B8%9B%E4%B9%A6%E6%A5%BC%E5%BD%B1%E5%88%BB%E7%9F%B3%E7%BB%8F%E5%8E%9F%E6%9C%AC.pdf
+
+> 馬本
+
+See further「《五經文字》《九經字樣》石經系統和刻本系統研究」.
+
 ## 九尾龜
 Serialisation: 1906–10
 
@@ -3715,6 +3727,15 @@ https://commons.m.wikimedia.org/w/index.php?title=File:ZJLib-6284d02ed8147868cc5
 
 ## 五經文字
 Preface: 大曆十一年六月七日, ie 776-6-27
+
+https://guji.nlc.cn/resource/resourceDetail?id=1011124&type=ziyuan \
+https://welib.gl/md5/32563452addd72fbbd473c06cd19ab17
+
+> 席本
+
+https://shuge.hanjihebi.com/%E4%B9%A6%E6%A0%BC%E7%BD%91%E7%AB%99%E8%B5%84%E6%BA%90/%E9%87%91%E7%9F%B3%E4%B9%A6%E6%B3%95/%E4%BA%94%E7%BB%8F%E6%96%87%E5%AD%97.3%E5%8D%B7.%E9%99%84%E6%96%B0%E5%8A%A0%E4%B9%9D%E7%BB%8F%E5%AD%97%E6%A0%B7.%E5%94%90%E5%BC%A0%E5%8F%82%E6%92%B0.%E6%B8%85%E4%B9%BE%E9%9A%86%E6%97%B6%E6%9C%9F%E7%A5%81%E9%97%A8%E9%A9%AC%E6%B0%8F%E4%B8%9B%E4%B9%A6%E6%A5%BC%E5%BD%B1%E5%88%BB%E7%9F%B3%E7%BB%8F%E5%8E%9F%E6%9C%AC.pdf
+
+> 馬本
 
 See further「《五經文字》《九經字樣》石經系統和刻本系統研究」.
 
