@@ -943,6 +943,16 @@ https://www.digital.archives.go.jp/file/1079060.html
 ## 改造
 q.v. [解放與改造](#解放與改造)
 
+## 干祿字書
+
+https://welib.gl/md5/8120cf4c747d4fe53ca047d41cb2f155
+
+> 明搨本
+
+https://commons.wikimedia.org/wiki/File:NCL-00975_干祿字書.pdf
+
+> 影宋鈔本
+
 ## 高厚蒙求
 三集: 嘉慶己巳鐫, ie c1809
 
@@ -2124,11 +2134,18 @@ Publication: c1720
 
 See further「《六書通》所錄古文來源考」.
 
-## Lond. Or. 7418
+## Lond. Or.7418
 
 「上海開埠初期的華商外貿業——英國收藏的敦利商棧等簿冊文書並考釋」
 
 > normalised edn
+
+## Lond. Or.8210/S.388
+Alias: [羣書新訂字樣], 正名要錄
+
+https://www.shidianguji.com/book/S00388 \
+https://idp.bl.uk/collection/835AF4522AE74C76B4D302750FB55298/ \
+https://welib.gl/md5/3cb272dd2fac410518689ba131d289e0
 
 ## 龍龕手鏡
 Preface: 統和十五年七月一日, ie 997-8-6 \
